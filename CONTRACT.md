@@ -16764,7 +16764,7 @@ is the behavioral spec.
   with the compiler's temp directory
   under this lane's scratch from the
   start, so no stage touched the /tmp
-  tmpfs. The head gate stands at two
+  tmpfs. The head gate stands at three
   launches: launch 1 launched at
   17:52:16Z on 2026-11-28 on the closure
   as first staged, acquired the slot at
@@ -16784,7 +16784,18 @@ is the behavioral spec.
   test-result lines in the base gate's
   figures, the whole-tree scan at 21 of
   21 files with totals 0 and 0),
-  standing, its launches standing in
+  superseded on the accounting alone;
+  and launch 3, launched on the first
+  accounting staging (stage_a1, the
+  pushed closure tree with the amended
+  CONTRACT.md alone changed, its head
+  checkout blob-verified before it ran
+  at 21 files, bad none, extra none),
+  stands as the standing launch, its
+  figures standing in its banks
+  (gate_head_launch3.log and
+  gate_head_launch3_driver.log), the
+  launches standing in
   gate_head44_status.txt; the accounting
   amendments complete this account if
   any later launch runs, and each later
@@ -16804,8 +16815,10 @@ is the behavioral spec.
   gate_head44_status.txt,
   gate_head_launch1.log,
   gate_head_launch1_driver.log,
-  gate_head_launch2.log, and
-  gate_head_launch2_driver.log; the
+  gate_head_launch2.log,
+  gate_head_launch2_driver.log,
+  gate_head_launch3.log, and
+  gate_head_launch3_driver.log; the
   probe and measurement banks stand
   named in VL-280 and VL-282. Staging
   stands verified in the staging
@@ -17030,51 +17043,74 @@ is the behavioral spec.
   branch-ref and commit-chain read-back
   immediately: the branch
   refine/vl-round44 created at main's
-  head 80a62803 and the slice pushed
-  carrying CONTRACT.md alone, its tree
-  standing in the body's Head bullet;
-  the closure push carrying this item
-  stands with it, and the accounting
-  amendments complete this account with
-  the pushed trees and the later pushes.
-  Step 0 for this round stands in the
-  accounting amendments: the shell
-  stands polled at the PR's opening on
-  the closure head, and its account,
-  with every later head's, stands
-  completed there, and in Round 45's
-  read-back under the standing remedy
-  where a later head's figures cannot
-  stand in the item that ships at that
-  head. The weather of the round: the
-  chain's first launch queued about
-  twenty-five minutes for the build slot
-  and died in a service restart before
-  its probe line, counting nowhere
-  (VL-281); the chain's second launch
-  queued about forty-four minutes and
-  ran whole; head gate launch 1 queued
-  about thirty-three minutes and passed
-  whole, and launch 2 queued about ten
-  minutes and passed whole; the
-  measurement launch took no build slot
-  and ran at its calling; a runtime
-  completion notice for the chain's
-  first launch reported the launch
-  complete while it stood queued, was
-  checked against the disk and the
-  process table, found false, and
-  disregarded, no figure resting on it;
-  and the build slot's holds across the
-  long queues stand unattributed in this
-  record, no other lane's process
-  signaled or disturbed at any point.
-  Item 3 stands PASSING, verified again
-  in its three homes at this round's
-  base (the repository description,
-  README line 3, and the Cargo.toml
-  description field, byte for byte equal
-  at 163 characters, standing in the
-  census at CENSUS44: ALL OK). The three
-  reviews and the merge stand as the
-  owner's acts from here.
+  head 80a62803, the slice 77c9180a
+  (tree 3db6e109, CONTRACT.md alone),
+  and the closure 1d086478 (tree
+  fbc93dc4, CONTRACT.md and README.md),
+  the pushed trees asserted equal to
+  their staged trees blob for blob
+  (assert_trees44.py, TREES44: ALL OK,
+  21 blobs each, mismatches none); a
+  third push, the first accounting
+  commit carrying this completion,
+  stands with it, and its figures stand
+  carried into Round 45's read-back
+  under the standing remedy. Step 0 at
+  the closure head 1d086478 stands
+  polled at the PR's opening: the shell
+  7244062370 banked whole at
+  pr81_shell_closure_v2.md, 10,962 bytes
+  and 10,951 characters, last edited
+  2026-11-28T18:50:09Z, Merge Risk
+  Minimal, no actionable comments
+  generated in its review, no review and
+  no review comment at the head, its
+  earlier form standing banked at
+  pr81_shell_closure_v1.md (5,210
+  bytes), and the hosted checks on the
+  exact head seven runs all success
+  (gate twice, CodeQL, Analyze
+  (actions), Analyze (python), Analyze
+  (rust), and CodeRabbit); the
+  accounting head's step 0 account
+  cannot stand in the item that ships at
+  that head and stands carried into
+  Round 45's read-back under the
+  standing remedy. Head gate launch 3
+  gates the first accounting staging
+  (stage_a1), its head checkout
+  assembled from the pushed closure tree
+  with the amended CONTRACT.md alone
+  changed and blob-verified before it
+  ran (21 files, bad none, extra none).
+  The weather of the round: the chain's
+  first launch queued about twenty-five
+  minutes for the build slot and died in
+  a service restart before its probe
+  line, counting nowhere (VL-281); the
+  chain's second launch queued about
+  forty-four minutes and ran whole; head
+  gate launch 1 queued about
+  thirty-three minutes and passed whole,
+  and launch 2 queued about ten minutes
+  and passed whole; the measurement
+  launch took no build slot and ran at
+  its calling; a runtime completion
+  notice for the chain's first launch
+  reported the launch complete while it
+  stood queued, was checked against the
+  disk and the process table, found
+  false, and disregarded, no figure
+  resting on it; and the build slot's
+  holds across the long queues stand
+  unattributed in this record, no other
+  lane's process signaled or disturbed
+  at any point. Item 3 stands PASSING,
+  verified again in its three homes at
+  this round's base (the repository
+  description, README line 3, and the
+  Cargo.toml description field, byte for
+  byte equal at 163 characters, standing
+  in the census at CENSUS44: ALL OK).
+  The three reviews and the merge stand
+  as the owner's acts from here.
