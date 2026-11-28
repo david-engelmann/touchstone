@@ -16764,7 +16764,7 @@ is the behavioral spec.
   with the compiler's temp directory
   under this lane's scratch from the
   start, so no stage touched the /tmp
-  tmpfs. The head gate stands at three
+  tmpfs. The head gate stands at four
   launches: launch 1 launched at
   17:52:16Z on 2026-11-28 on the closure
   as first staged, acquired the slot at
@@ -16785,25 +16785,28 @@ is the behavioral spec.
   figures, the whole-tree scan at 21 of
   21 files with totals 0 and 0),
   superseded on the accounting alone;
-  and launch 3, launched on the first
-  accounting staging (stage_a1, the
-  pushed closure tree with the amended
-  CONTRACT.md alone changed, its head
-  checkout blob-verified before it ran
-  at 21 files, bad none, extra none),
-  stands as the standing launch, its
-  figures standing in its banks
-  (gate_head_launch3.log and
-  gate_head_launch3_driver.log), the
+  launch 3 launched at 18:53:43Z on the
+  first accounting staging (stage_a1),
+  acquired the slot at 19:16:28Z after
+  about twenty-three minutes queued,
+  probe open at attempt 0 at 19:16:31Z,
+  and passed whole at 19:17:02Z
+  (gate_head_launch3.log, in the same
+  figures), superseded on the accounting
+  alone; and launch 4, launched on the
+  second accounting staging (stage_a2,
+  the pushed first accounting tree with
+  the amended CONTRACT.md alone changed,
+  its head checkout blob-verified before
+  it ran at 21 files, bad none, extra
+  none), stands as the standing launch,
+  its figures standing in its banks
+  (gate_head_launch4.log and
+  gate_head_launch4_driver.log), the
   launches standing in
-  gate_head44_status.txt; the accounting
-  amendments complete this account if
-  any later launch runs, and each later
-  launch's staging stands re-verified
-  against the pushed trees in VL-284's
-  account. The gate banks the round
-  leaves stand named here whole:
-  chain44_status.txt,
+  gate_head44_status.txt. The gate banks
+  the round leaves stand named here
+  whole: chain44_status.txt,
   chain44_launch1_note.txt,
   chain44_launch1_driver.log,
   chain44_launch2_driver.log,
@@ -16817,8 +16820,10 @@ is the behavioral spec.
   gate_head_launch1_driver.log,
   gate_head_launch2.log,
   gate_head_launch2_driver.log,
-  gate_head_launch3.log, and
-  gate_head_launch3_driver.log; the
+  gate_head_launch3.log,
+  gate_head_launch3_driver.log,
+  gate_head_launch4.log, and
+  gate_head_launch4_driver.log; the
   probe and measurement banks stand
   named in VL-280 and VL-282. Staging
   stands verified in the staging
@@ -17036,29 +17041,32 @@ is the behavioral spec.
   outside it on PARSE37's token-error
   ground.
 - VL-284. Closure of the round. The
-  pushes stand at two at this hand, both
-  through the scratch's surrogate over
-  the Git Data API with the complete
-  file list and each verified by
-  branch-ref and commit-chain read-back
-  immediately: the branch
+  pushes stand at three at this hand,
+  all through the scratch's surrogate
+  over the Git Data API with the
+  complete file list and each verified
+  by branch-ref and commit-chain
+  read-back immediately: the branch
   refine/vl-round44 created at main's
   head 80a62803, the slice 77c9180a
   (tree 3db6e109, CONTRACT.md alone),
-  and the closure 1d086478 (tree
-  fbc93dc4, CONTRACT.md and README.md),
-  the pushed trees asserted equal to
-  their staged trees blob for blob
+  the closure 1d086478 (tree fbc93dc4,
+  CONTRACT.md and README.md), the pushed
+  trees asserted equal to their staged
+  trees blob for blob
   (assert_trees44.py, TREES44: ALL OK,
-  21 blobs each, mismatches none); a
-  third push, the first accounting
-  commit carrying this completion,
-  stands with it, and its figures stand
-  carried into Round 45's read-back
-  under the standing remedy. Step 0 at
-  the closure head 1d086478 stands
-  polled at the PR's opening: the shell
-  7244062370 banked whole at
+  21 blobs each, mismatches none), and
+  the first accounting 59fc2c4c (tree
+  e5e86c53, CONTRACT.md alone, its
+  CONTRACT blob read back equal to its
+  staging's); a fourth push, the second
+  accounting commit carrying this
+  completion, stands with it, and its
+  figures stand carried into Round 45's
+  read-back under the standing remedy.
+  Step 0 at the closure head 1d086478
+  stands polled at the PR's opening: the
+  shell 7244062370 banked whole at
   pr81_shell_closure_v2.md, 10,962 bytes
   and 10,951 characters, last edited
   2026-11-28T18:50:09Z, Merge Risk
@@ -17071,7 +17079,16 @@ is the behavioral spec.
   exact head seven runs all success
   (gate twice, CodeQL, Analyze
   (actions), Analyze (python), Analyze
-  (rust), and CodeRabbit); the
+  (rust), and CodeRabbit). Step 0 at the
+  first accounting head 59fc2c4c: the
+  shell 7244062370 in its accounting
+  form banked whole at
+  pr81_shell_a1_v1.md, 13,666 bytes and
+  13,653 characters, last edited
+  2026-11-28T19:18:28Z, Merge Risk
+  Minimal, no actionable comments
+  generated, and no review or review
+  comment at the head; the second
   accounting head's step 0 account
   cannot stand in the item that ships at
   that head and stands carried into
@@ -17082,35 +17099,39 @@ is the behavioral spec.
   assembled from the pushed closure tree
   with the amended CONTRACT.md alone
   changed and blob-verified before it
-  ran (21 files, bad none, extra none).
-  The weather of the round: the chain's
-  first launch queued about twenty-five
-  minutes for the build slot and died in
-  a service restart before its probe
-  line, counting nowhere (VL-281); the
-  chain's second launch queued about
-  forty-four minutes and ran whole; head
-  gate launch 1 queued about
-  thirty-three minutes and passed whole,
-  and launch 2 queued about ten minutes
-  and passed whole; the measurement
-  launch took no build slot and ran at
-  its calling; a runtime completion
-  notice for the chain's first launch
-  reported the launch complete while it
-  stood queued, was checked against the
-  disk and the process table, found
-  false, and disregarded, no figure
-  resting on it; and the build slot's
-  holds across the long queues stand
-  unattributed in this record, no other
-  lane's process signaled or disturbed
-  at any point. Item 3 stands PASSING,
-  verified again in its three homes at
-  this round's base (the repository
-  description, README line 3, and the
-  Cargo.toml description field, byte for
-  byte equal at 163 characters, standing
-  in the census at CENSUS44: ALL OK).
-  The three reviews and the merge stand
-  as the owner's acts from here.
+  ran (21 files, bad none, extra none),
+  and launch 4 gates the second
+  accounting staging (stage_a2) in the
+  same form. The weather of the round:
+  the chain's first launch queued about
+  twenty-five minutes for the build slot
+  and died in a service restart before
+  its probe line, counting nowhere
+  (VL-281); the chain's second launch
+  queued about forty-four minutes and
+  ran whole; head gate launch 1 queued
+  about thirty-three minutes and passed
+  whole, launch 2 queued about ten
+  minutes and passed whole, and launch 3
+  queued about twenty-three minutes and
+  passed whole; the measurement launch
+  took no build slot and ran at its
+  calling; a runtime completion notice
+  for the chain's first launch reported
+  the launch complete while it stood
+  queued, was checked against the disk
+  and the process table, found false,
+  and disregarded, no figure resting on
+  it; and the build slot's holds across
+  the long queues stand unattributed in
+  this record, no other lane's process
+  signaled or disturbed at any point.
+  Item 3 stands PASSING, verified again
+  in its three homes at this round's
+  base (the repository description,
+  README line 3, and the Cargo.toml
+  description field, byte for byte equal
+  at 163 characters, standing in the
+  census at CENSUS44: ALL OK). The three
+  reviews and the merge stand as the
+  owner's acts from here.
