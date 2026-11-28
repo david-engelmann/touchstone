@@ -15878,3 +15878,657 @@ is the behavioral spec.
   this lane's hand before the push.
   Touchstone stands at 42 of 100 closed
   rounds with this round's landing.
+- VL-273. Read-back. PR 77 read back
+  whole at this lane's hand: its body in
+  its final form at 37,043 characters
+  (the lane's 32,843 plus the owner
+  completion record), its four commits,
+  its four issue comments, its one
+  review, and the review's two comments;
+  the charges for this round stand in
+  its landing comment 7235143133. PR 77
+  landed through the merge queue as
+  squash commit
+  f4407268a580a404c6ea2fbbd6b996345365b17c,
+  single parent 90b9f3d3, tree
+  5da453b7bd6c8925e653d339b4afb1aa89f8e99a,
+  identical to the reviewed head's tree;
+  the chain stands slice c6f0a967 (tree
+  58c61b07, CONTRACT.md alone), closure
+  dec11f2b (tree 2cffbac7, CONTRACT.md
+  and README.md, the README moving to 42
+  of 100 in that commit only),
+  accounting 60983f85 (tree 2d1aefc6,
+  CONTRACT.md alone), and final
+  accounting 2d605883 (tree 5da453b7,
+  CONTRACT.md alone) as head, and its
+  items VL-267 to VL-272 stand in the
+  landed CONTRACT as their final texts.
+  Step 0 stands at the first two heads
+  in VL-272 and at the final head here,
+  the final head's account carried into
+  this item under the standing rule
+  because VL-272 omitted it: at the
+  first head the shell 7233854987,
+  banked whole in the Round 42 lane's
+  scratch in three forms
+  (pr77_shell_first_v1.md at 5,210 bytes
+  created 04:15:18Z on 2026-11-28,
+  pr77_shell_first_v2.md at 7,791 bytes
+  last edited 04:18:33Z, and
+  pr77_shell_first_v3.md at 8,713 bytes,
+  8,699 characters, last edited
+  04:18:39Z), Merge Risk Low, its four
+  pre-merge checks passed, its one
+  review COMMENTED (6095757215) with two
+  review comments standing as two valid
+  Minors (4725458097 and 4725458103,
+  charging VL-269's bank list
+  placeholder and VL-272's own step 0
+  and body count placeholders), both
+  fixed in the accounting amendment the
+  items carry, nothing dismissed, and
+  the title check passed with accurate
+  commentary; at the accounting head the
+  shell stands re-rendered, banked whole
+  under the accounting head's own
+  filenames (pr77_shell_acct_v1.md at
+  10,548 bytes, last edited 05:24:38Z,
+  and pr77_shell_acct_v2.md at 11,718
+  bytes, 11,707 characters, last edited
+  05:26:51Z), Merge Risk Minimal, its
+  four pre-merge checks passed, no
+  actionable comments, and no new review
+  or review comment; at the final head
+  the shell stands re-rendered again,
+  banked whole under the final head's
+  own filename (pr77_shell_final_v1.md
+  at 13,553 bytes, 13,543 characters,
+  last edited 05:36:57Z), Merge Risk
+  Minimal, no actionable comments, and
+  no new review or review comment, and
+  the hosted checks on the exact final
+  head stand success (gate twice,
+  CodeQL, Analyze (actions), Analyze
+  (python), and Analyze (rust), the
+  CodeRabbit check completed success,
+  and the Trunk Merge Queue success,
+  re-read at this lane's hand); the
+  shell's live form at the owner's
+  closeout stood at 11,496 characters,
+  last edited 05:42:10Z. The three owner
+  reviews, run as a post-landing
+  re-audit because the queue landed the
+  pull request while they ran, stand:
+  spec fidelity APPROVE with five
+  Minors; standards APPROVE with four
+  Minors; red team APPROVE with two
+  Minors and one carried limitation, its
+  own-hand build standing unrun, its
+  re-runs of PROBE42 and KEYFORMS42,
+  both at 16 of 16 with outputs
+  byte-identical to the banks, and its
+  seven adversarial object-key cells,
+  all agreeing, run against the lane's
+  chain binary re-hashed at its hand to
+  the gate's claim. The round's
+  regression, gate, and census stand as
+  their items contracted them: the
+  battery at 25 of 25 and the walk at 10
+  of 10 against the chain binary of
+  sha256
+  3bb6ae6596642aedb46de945445cd8664ba4f34d366d6c7b7c6089851fabb25f,
+  the pin at 241 passing across 19
+  test-result lines, the chain at four
+  launches (the first dying before its
+  gate while queued, its launching
+  session taken at about 21:35Z after
+  about twenty-seven minutes queued, the
+  second relaunched in-sitting and dying
+  before its gate while queued, its
+  launching session taken at about
+  23:28Z after about one hundred and
+  seven minutes queued, the third
+  launched detached by the first lane as
+  its last act and dying before its gate
+  while queued in the service restart at
+  about 01:19Z on 2026-11-28 after about
+  one hundred and eight minutes queued,
+  each standing on its named evidence
+  note with its driver log at 0 bytes,
+  and the fourth launched in-sitting
+  under the completion lane at
+  01:22:34Z, acquiring the slot at
+  02:08:14Z after about forty-six
+  minutes queued and running whole, the
+  chain done at 02:13:15Z), the head
+  gate at six launches (launches 1, 3,
+  and 5 passing whole on the first,
+  amended, and accounting stagings and
+  superseded on the accounting alone,
+  launches 2 and 4 dying before their
+  gates while queued in the service
+  restarts at about 03:25Z and at about
+  05:12Z and standing on their named
+  notes, and launch 6 standing on the
+  final accounting closure, slot
+  acquired 05:35:21Z after about six
+  minutes queued, done 05:35:50Z),
+  KEYFORMS42 at 16 of 16 cells agree
+  with PROBE42 at 16 of 16 derivations
+  agree and no cell-contract correction,
+  its cell table carrying seven close
+  steps, and CENSUS42: ALL OK. All seven
+  of Round 41's corrections stand
+  discharged in fact in VL-267, and the
+  body's Items section carries the final
+  texts. Six corrections ride into this
+  round, each in one line. First
+  correction: PR 77's body Verified
+  chain bullet states the chain done at
+  02:10:33Z, the base gate's done line,
+  where the chain status bank reads the
+  chain done at 02:13:15Z, and the
+  sentence falsifies VL-272's closing
+  claim that the count-sentence charge
+  stands discharged in fact for the
+  body's Verified bullets. Second
+  correction: VL-272's step 0 account
+  carries the first and accounting heads
+  in full and omits the final head
+  entirely, its figures standing only in
+  the body's step 0 account, where the
+  closure item's own account must cover
+  every head in its own text; the
+  omitted head's account stands carried
+  in this item. Third correction:
+  VL-272's weather enumerates the head
+  gate queues through launch 5 and omits
+  the standing sixth launch's about six
+  minutes queued, which the body's
+  Verified bullet states. Fourth
+  correction:
+  gate_head_launch6_driver.log, the
+  standing launch's driver bank, stands
+  named in no durable text, neither in
+  VL-269's bank list nor in the body,
+  and VL-269's sixth launch sentence
+  carries no queue or times, unlike
+  launches 1 to 5. Fifth correction:
+  VL-272's push sentence stands in its
+  closure-head form, the branch creation
+  and both pushes and the tree assertion
+  on both pushed trees, against the
+  round's four-push chain whose four
+  trees the body's Trees bullet asserts
+  correctly. Sixth correction: each
+  accounting commit, 60983f85 and
+  2d605883, touched VL-268 by one line,
+  the head-gate log citation in its
+  test-lines sentence tracking the
+  standing gate from launch1 to launch5
+  and then from launch5 to launch6,
+  outside the scope the commit messages
+  and the lane record state; no figure
+  or claim in VL-268 changed.
+- VL-274. Standing regression, in the
+  VL-119 form. The local gate's full
+  test lines stand banked at both trees
+  (gate_base_launch2.log at the base and
+  gate_head_launch9.log at the head): 47
+  tests at each, 3 library, 24 judgment,
+  and 20 registry, all passing at both,
+  with clippy and fmt clean at both and
+  the whole-tree codepoint scan at 21 of
+  21 files clean at both, its planted
+  control failing as designed at both.
+  The standing regression stands re-run
+  at this lane's hand against the chain
+  binary of sha256
+  1b305a8d85271dcd2c4fe26131ffe71bd8d86bb39d439a906e5579cc6c69181d,
+  the measurements at one launch
+  (measure43_status.txt, 06:58:39Z to
+  07:00:42Z on 2026-11-28, its three
+  drivers each exiting 0): the judgment
+  battery (pre/battery43_results.txt,
+  byte-identical to its launch's stdout
+  bank whole, battery43_stdout.txt) at
+  25 of 25 under its standing BATTERY28
+  summary, driven by scripted fake
+  judges only over the live transport
+  and the fixture seat (the fake judge's
+  md5 a79ded49ae7285fd2d7b028c8b47dd7f),
+  no live model called, and the
+  cross-surface walk
+  (pre/walk43_results.txt,
+  byte-identical to its launch's stdout
+  bank whole, walk43_stdout.txt) at 10
+  of 10 under its standing WALK13
+  summary. The pin stands re-summed from
+  the chain's own summary bank
+  (pin_summary_l2.txt) at 241 passing
+  across its 19 test-result lines, none
+  failing, and the oracle stands
+  re-verified against its live tree at
+  commit d62e5dc, tree 74394802, 24
+  blobs, in the same census run that
+  returned CENSUS43: ALL OK.
+- VL-275. The local gate at base and
+  head trees, in the VL-119 form. The
+  chain stands at two launches: the
+  first launched at about 06:30:29Z on
+  2026-11-28, acquired the slot at
+  06:43:47Z after about thirteen minutes
+  queued, its writability probe open at
+  attempt 0 (06:43:50Z), and ran through
+  its census, base verified (06:43:54Z),
+  built (06:44:50Z), the base gate done
+  at 06:46:21Z, and the census at
+  06:46:44Z returning CENSUS43: ALL OK,
+  before its pin suite failed at
+  06:47:44Z with exit 101, the pin
+  library's compile refused with No
+  space left on device on the /tmp
+  tmpfs, which this box holds at 512 MB
+  against every lane's temp writes, no
+  pin test line run, the chain done at
+  06:47:44Z, counting nowhere with its
+  banks standing; the second launched
+  in-sitting at 06:51:51Z with the
+  compiler's temp directory moved under
+  this lane's own scratch, acquired the
+  slot at 06:54:40Z after about three
+  minutes queued, its writability probe
+  open at attempt 0 (06:54:44Z), and ran
+  whole: base verified (06:54:51Z),
+  built (06:54:58Z), the base gate done
+  at 06:55:21Z, the census at 06:55:41Z
+  returning CENSUS43: ALL OK, and the
+  pin suite done at 06:57:15Z, the chain
+  done at 06:57:15Z. At the base tree
+  5da453b7 the gate stands
+  (gate_base_launch2.log): 47 tests, 3
+  library, 24 judgment, and 20 registry,
+  all passing, clippy and fmt clean, the
+  whole-tree codepoint scan clean at 21
+  of 21 files with its planted control
+  failing as designed, the pin re-summed
+  at 241 passing across 19, and the
+  chain binary's sha256
+  1b305a8d85271dcd2c4fe26131ffe71bd8d86bb39d439a906e5579cc6c69181d,
+  the same hash the first launch's build
+  produced. The head gate stands at nine
+  launches: the first launched at
+  07:03:10Z on 2026-11-28 on the closure
+  as first staged, queued about
+  twenty-five minutes on the build slot,
+  and died before its gate while queued,
+  its launching session taken by SIGTERM
+  at about 07:27:55Z, the slot never
+  acquired and no gate log standing from
+  it, standing on its named evidence
+  note (gate_head_launch1_note.txt) with
+  its driver log at 0 bytes; the second
+  launched in-sitting at 07:29:33Z,
+  acquired the slot at 07:29:33Z with no
+  queue, its writability probe open at
+  attempt 0 (07:29:37Z), and failed at
+  the head checkout blob check
+  (gate_head_launch2.log, VERIFY_EXIT=1)
+  because the head checkout stood
+  unassembled in this lane's scratch,
+  the gate block never run, counting
+  nowhere; the third launched in-sitting
+  at 07:30:27Z on the closure as first
+  staged with the head checkout
+  assembled, acquired the slot at
+  07:30:45Z after under a minute queued,
+  its writability probe open at attempt
+  0 (07:30:48Z), and passed whole
+  (gate_head_launch3.log, done
+  07:33:11Z) in the same figures as the
+  base gate: 47 tests, 3 library, 24
+  judgment, and 20 registry, all
+  passing, clippy and fmt clean, the
+  whole-tree codepoint scan clean at 21
+  of 21 files with its planted control
+  failing as designed, and the head
+  checkout's blob check clean at 21 of
+  21 files, superseded on the gate
+  citation and the launch accounting
+  alone when the items were completed;
+  the fourth launched in-sitting at
+  07:35:17Z on the closure as completed,
+  queued about two hours and four
+  minutes on the build slot behind the
+  fleet's other lanes, and died before
+  its gate while queued, its launching
+  session taken by SIGTERM at about
+  09:39:14Z, the slot never acquired and
+  no gate log standing from it, standing
+  on its named evidence note
+  (gate_head_launch4_note.txt) with its
+  driver log at 0 bytes; the fifth
+  launched in-sitting at 09:41:01Z on
+  the closure as completed, queued about
+  one hour and forty-four minutes on the
+  build slot behind the fleet's other
+  lanes, and died before its gate while
+  queued, its launching session taken by
+  SIGTERM at about 11:24:56Z, the slot
+  never acquired and no gate log
+  standing from it, standing on its
+  named evidence note
+  (gate_head_launch5_note.txt) with its
+  driver log at 0 bytes; the sixth
+  launched in-sitting at 11:26:25Z on
+  the closure as completed, acquired the
+  slot at 11:45:02Z after about nineteen
+  minutes queued, its writability probe
+  open at attempt 0 (11:45:06Z), and
+  passed whole (gate_head_launch6.log,
+  done 11:45:37Z) in the same figures.
+  The seventh launched in-sitting at
+  about 12:20:25Z on the accounting
+  staging and died before its gate while
+  queued, its launching call taken by a
+  tool dispatch timeout at about
+  12:23:25Z, the slot never acquired and
+  no gate log standing from it, standing
+  on its named evidence note
+  (gate_head_launch7_note.txt) with its
+  driver log at 0 bytes; the eighth
+  launched in-sitting at 12:28:40Z on
+  the accounting staging, queued from
+  12:28:40Z until the service restart
+  took its launching session, and died
+  before its gate while queued, the slot
+  never acquired and no gate log
+  standing from it, standing on its
+  named evidence note
+  (gate_head_launch8_note.txt) with its
+  driver log at 0 bytes; the ninth
+  launched in-sitting at 14:13:04Z on
+  the accounting staging, acquired the
+  slot at 15:33:05Z after about one hour
+  and twenty minutes queued, its
+  writability probe open at attempt 0
+  (15:33:08Z), and passed whole
+  (gate_head_launch9.log, done
+  15:33:47Z) in the same figures. The
+  gate banks this round leaves on disk
+  stand named whole, the list scoped to
+  the chain and head gate banks (the
+  probe and measurement banks stand
+  named in VL-274 and VL-276): the
+  chain's banks
+  chain43_launch1_driver.log,
+  chain43_launch2_driver.log,
+  chain43_status.txt,
+  verify_base_l1.log, build_base_l1.log,
+  gate_base_launch1.log,
+  census43_l1.log, pin_suite_l1.log,
+  pin_summary_l1.txt,
+  chain_binary_l1.sha256,
+  verify_base_l2.log, build_base_l2.log,
+  gate_base_launch2.log,
+  census43_l2.log, pin_suite_l2.log,
+  pin_summary_l2.txt, and
+  chain_binary_l2.sha256, and the head
+  gate's banks
+  gate_head_launch1_driver.log,
+  gate_head_launch1_note.txt,
+  gate_head_launch2.log,
+  gate_head_launch2_driver.log,
+  gate_head_launch3.log,
+  gate_head_launch3_driver.log,
+  gate_head_launch4_driver.log,
+  gate_head_launch4_note.txt,
+  gate_head_launch5_driver.log,
+  gate_head_launch5_note.txt,
+  gate_head_launch6.log,
+  gate_head_launch6_driver.log,
+  gate_head_launch7_driver.log,
+  gate_head_launch7_note.txt,
+  gate_head_launch8_driver.log,
+  gate_head_launch8_note.txt,
+  gate_head_launch9.log,
+  gate_head_launch9_driver.log, and
+  gate_head43_status.txt.Staging stands
+  verified in the staging script's own
+  asserts (STAGE43 OK: the base CONTRACT
+  a byte prefix of both staged
+  CONTRACTs, VL-273 beginning on its own
+  line directly after the base text's
+  final byte, the README's round line
+  moving only in the closure) and by the
+  standing head gate's blob check over
+  the assembled head checkout, and the
+  pushed trees stand verified against
+  the staged trees at 21 of 21 blobs on
+  every tree (assert_trees43.py run
+  against each staging as it stood at
+  its push, TREES43: ALL OK, and the
+  slice and closure CONTRACT blobs read
+  back from the pushed trees against
+  their staged blob ids after the later
+  restagings).
+- VL-276. Fresh surface work, proposed
+  in the lane record before it ran.
+  STRFORMS43, the string escape forms in
+  the JSON arguments: the surface the
+  key-forms round walked past, since
+  KEYFORMS42 celled the order and
+  surplus of the keys within the
+  argument objects while every key and
+  value in its cells stood in plain
+  spelling, and no round celled the
+  escape spellings a string itself can
+  carry. The derivation stands read from
+  the shipped source in both arms before
+  any cell ran: the oracle parses each
+  argument with plain json.loads
+  (verdictloop/cli.py, _parse_json),
+  which decodes every escape spelling to
+  the same string, and records each
+  event with
+  json.dumps(ensure_ascii=False)
+  (verdictloop/registry.py, _append), so
+  the recorded bytes carry the decoded
+  string in its plain form, raw beyond
+  the escapes JSON requires; the port
+  parses through flighttape's string
+  reader (src/json.rs, parse_string),
+  which decodes the same escapes into
+  UTF-16 units, combining a surrogate
+  pair into its scalar and keeping an
+  unpaired unit as a lone unit, and its
+  emitter renders each recorded string
+  in the dumps form (src/emit.rs,
+  escape_string, Strict for files),
+  escaping the quote, the backslash, and
+  the control characters in their short
+  forms where one stands and the
+  four-hex form otherwise, and leaving
+  the solidus and every character at or
+  above U+0020 raw. Both arms therefore
+  record the decoded string and never
+  the spelling offered, so two spellings
+  of one string stand or fall together
+  in every compared byte. Sixteen cells
+  on twin fresh directories: six opens
+  (the solidus escape inside the
+  experiment name; the five short
+  escapes together in the note; the
+  escaped quote and backslash in the
+  name; a hex escape inside the
+  direction word; a raw astral character
+  in the name; a hex-escaped control
+  character in the note), four results
+  (a result whose measures key carries a
+  hex escape; an astral character in the
+  name spelled as a surrogate pair; one
+  name carried in three spellings across
+  the open, the measures, and the
+  result; a decode repeated across an
+  open, an escaped result key, and the
+  close), five judged entries (an entry
+  whose direction is defective only
+  after its hex escape decodes, refused
+  at the open with the snapshot
+  unchanged; an entry whose margin key
+  is spelled with a hex escape, its
+  close revealing the margin; an entry
+  carrying the raw delete character in
+  its name; an entry whose name carries
+  the astral character in pair spelling;
+  an entry closed after its result's
+  measures key stands in escaped
+  spelling), and one lifecycle cell
+  tying the forms together over the
+  reads. Every derivation stands probed
+  against this round's chain binary and
+  oracle extraction before the driver
+  ran (PROBE43, probe43_stdout.txt) at
+  16 of 16 derivations agree with no
+  divergence and no cell-contract
+  correction, and the driver
+  (pre/strforms43.py) cells exactly what
+  the probe probed, its cell table
+  imported from the probe's own. The
+  agreement predicate is byte equality
+  of the exit code, stdout, stderr, and
+  the whole resulting directory
+  snapshot, with registry bytes and any
+  stream carrying a closed line compared
+  under the VL-96 cut taken up in the
+  cell definitions from the start, in
+  the standing Round 16 form, and
+  refusal steps additionally asserted
+  snapshot-unchanged against their
+  setups; the result stands STRFORMS43:
+  16 of 16 cells agree
+  (pre/strforms43_results.txt,
+  byte-identical to its launch's stdout
+  bank whole, strforms43_stdout.txt),
+  its seven executing closes measuring
+  the same k-close posture the earlier
+  surfaces measured. The cut property
+  stands scoped to these cells'
+  selection: the selection is the
+  decoded forms, and a spelling whose
+  decoding itself is the question, the
+  unpaired-surrogate spelling and the
+  raw control character inside a string,
+  stands outside it on the grounds named
+  in the lane record, and no cell
+  configures a judge, so every close
+  that executes lands in one of the two
+  not_consulted bands and no other
+  judgment span can stand in any
+  compared byte.
+- VL-277. Storefront item 3 stands
+  PASSING, verified again and not
+  repaired: the description of 163
+  characters, "An experiment registry
+  for a fleet's setup. Every proposed
+  change becomes a tracked experiment
+  with a hypothesis, a run,
+  measurements, and a verdict, keep or
+  kill.", stands byte-identical in the
+  repository description, in the
+  Cargo.toml description field, and in
+  the README lede, the match re-verified
+  at this round's census against the
+  base tree's own files
+  (census43_l2.log, CENSUS43: ALL OK)
+  and at this lane's hand against the
+  live repository description read
+  through the API.
+- VL-278. Closure. This round's work
+  stands pushed in four pushes (the
+  slice, the closure, the accounting
+  amendment, and the final accounting
+  amendment), the pushed trees verified
+  against the staged trees at 21 of 21
+  blobs on every tree (assert_trees43.py
+  run against each staging as it stood
+  at its push, TREES43: ALL OK), and
+  this closure's own tree carries the
+  README's round line at 43 of 100. The
+  slice head 54a1be26 predates the pull
+  request and carries no shell. Step 0
+  at the closure head 5a77fc34, the
+  first head the pull request stood at:
+  the shell 7238834804 banked whole in
+  this lane's scratch in two forms under
+  the closure head's own filenames
+  (pr79_shell_closure_v1.md at 5,210
+  bytes, last edited
+  2026-11-28T11:52:04Z, and
+  pr79_shell_closure_v2.md at 8,877
+  bytes, 8,863 characters, last edited
+  2026-11-28T11:54:59Z), Merge Risk Low,
+  its four pre-merge checks passed, its
+  one review COMMENTED with one review
+  comment standing as one valid Minor
+  (review comment 4726862386, charging
+  this closure's placeholder tokens),
+  discharged in the accounting
+  amendments the items themselves carry,
+  nothing dismissed, and the title check
+  passed, its commentary noting the
+  title's density and its relation to
+  the changeset. Step 0 at the
+  accounting head 560d2020: the shell
+  7238834804 re-rendered at the
+  accounting head, banked whole under
+  the accounting head's own filenames
+  (pr79_shell_acct_v1.md at 10,712
+  bytes, last edited
+  2026-11-28T15:34:53Z, and
+  pr79_shell_acct_v2.md at 11,911 bytes,
+  11,895 characters, last edited
+  2026-11-28T15:36:15Z), Merge Risk Low,
+  its four pre-merge checks passed, and
+  no new review or review comment at the
+  accounting head. The standing rule
+  carries this closure's own final
+  head's step 0 account into Round 44's
+  read-back item, and this item carries
+  every earlier head in full in its own
+  text. The weather: the chain's first
+  launch queued about thirteen minutes
+  on the build slot before its pin suite
+  met the full /tmp tmpfs, and its
+  second queued about three minutes and
+  ran whole with the compiler's temp
+  directory under this lane's scratch;
+  the head gate's first launch queued
+  about twenty-five minutes and died
+  with its launching session before the
+  slot, its second took the slot with no
+  queue and failed at the unassembled
+  head checkout, its third queued under
+  a minute and passed whole on the
+  closure as first staged, its fourth
+  queued about two hours and four
+  minutes and died with its launching
+  session before the slot, its fifth
+  queued about one hour and forty-four
+  minutes and died with its launching
+  session before the slot, and its sixth
+  queued about nineteen minutes and
+  passed whole on the closure as
+  completed; the head gate's seventh
+  launch died with its launching call
+  before the slot, its eighth died
+  before its gate while queued in the
+  service restart, and its ninth queued
+  about one hour and twenty minutes and
+  passed whole on the accounting
+  staging. Item 3 stands PASSING
+  (VL-277). The three reviews and the
+  merge stand as the owner's acts after
+  this gate, and their verdicts ride
+  into Round 44's read-back.
