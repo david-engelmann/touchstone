@@ -17022,3 +17022,59 @@ is the behavioral spec.
   plus, a bare decimal point) stand
   outside it on PARSE37's token-error
   ground.
+- VL-284. Closure of the round. The
+  pushes stand at two at this hand, both
+  through the scratch's surrogate over
+  the Git Data API with the complete
+  file list and each verified by
+  branch-ref and commit-chain read-back
+  immediately: the branch
+  refine/vl-round44 created at main's
+  head 80a62803 and the slice pushed
+  carrying CONTRACT.md alone, its tree
+  standing in the body's Head bullet;
+  the closure push carrying this item
+  stands with it, and the accounting
+  amendments complete this account with
+  the pushed trees and the later pushes.
+  Step 0 for this round stands in the
+  accounting amendments: the shell
+  stands polled at the PR's opening on
+  the closure head, and its account,
+  with every later head's, stands
+  completed there, and in Round 45's
+  read-back under the standing remedy
+  where a later head's figures cannot
+  stand in the item that ships at that
+  head. The weather of the round: the
+  chain's first launch queued about
+  twenty-five minutes for the build slot
+  and died in a service restart before
+  its probe line, counting nowhere
+  (VL-281); the chain's second launch
+  queued about forty-four minutes and
+  ran whole; head gate launch 1 queued
+  about thirty-three minutes and passed
+  whole, and launch 2 queued about ten
+  minutes and passed whole; the
+  measurement launch took no build slot
+  and ran at its calling; a runtime
+  completion notice for the chain's
+  first launch reported the launch
+  complete while it stood queued, was
+  checked against the disk and the
+  process table, found false, and
+  disregarded, no figure resting on it;
+  and the build slot's holds across the
+  long queues stand unattributed in this
+  record, no other lane's process
+  signaled or disturbed at any point.
+  Item 3 stands PASSING, verified again
+  in its three homes at this round's
+  base (the repository description,
+  README line 3, and the Cargo.toml
+  description field, byte for byte equal
+  at 163 characters, standing in the
+  census at CENSUS44: ALL OK). The three
+  reviews and the merge stand as the
+  owner's acts from here.
