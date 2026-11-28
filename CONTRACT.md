@@ -16075,7 +16075,7 @@ is the behavioral spec.
   VL-119 form. The local gate's full
   test lines stand banked at both trees
   (gate_base_launch2.log at the base and
-  gate_head_launch6.log at the head): 47
+  gate_head_launch9.log at the head): 47
   tests at each, 3 library, 24 judgment,
   and 20 registry, all passing at both,
   with clippy and fmt clean at both and
@@ -16248,13 +16248,19 @@ is the behavioral spec.
   named evidence note
   (gate_head_launch8_note.txt) with its
   driver log at 0 bytes; the ninth
-  passed whole on the accounting staging
-  (gate_head_launch9.log) in the same
-  figures. The gate banks this round
-  leaves on disk stand named whole, the
-  list scoped to the chain and head gate
-  banks (the probe and measurement banks
-  stand named in VL-274 and VL-276): the
+  launched in-sitting at 14:13:04Z on
+  the accounting staging, acquired the
+  slot at 15:33:05Z after about one hour
+  and twenty minutes queued, its
+  writability probe open at attempt 0
+  (15:33:08Z), and passed whole
+  (gate_head_launch9.log, done
+  15:33:47Z) in the same figures. The
+  gate banks this round leaves on disk
+  stand named whole, the list scoped to
+  the chain and head gate banks (the
+  probe and measurement banks stand
+  named in VL-274 and VL-276): the
   chain's banks
   chain43_launch1_driver.log,
   chain43_launch2_driver.log,
@@ -16300,9 +16306,13 @@ is the behavioral spec.
   the assembled head checkout, and the
   pushed trees stand verified against
   the staged trees at 21 of 21 blobs on
-  all four trees (assert_trees43.py,
-  TREES43: ALL OK), the accounting trees
-  verified against their stagings.
+  every tree (assert_trees43.py run
+  against each staging as it stood at
+  its push, TREES43: ALL OK, and the
+  slice and closure CONTRACT blobs read
+  back from the pushed trees against
+  their staged blob ids after the later
+  restagings).
 - VL-276. Fresh surface work, proposed
   in the lane record before it ran.
   STRFORMS43, the string escape forms in
@@ -16441,17 +16451,18 @@ is the behavioral spec.
   amendment, and the final accounting
   amendment), the pushed trees verified
   against the staged trees at 21 of 21
-  blobs on every tree
-  (assert_trees43.py, TREES43: ALL OK),
-  and this closure's own tree carries
-  the README's round line at 43 of 100.
-  The slice head 54a1be26 predates the
-  pull request and carries no shell.
-  Step 0 at the closure head 5a77fc34,
-  the first head the pull request stood
-  at: the shell 7238834804 banked whole
-  in this lane's scratch in two forms
-  under the closure head's own filenames
+  blobs on every tree (assert_trees43.py
+  run against each staging as it stood
+  at its push, TREES43: ALL OK), and
+  this closure's own tree carries the
+  README's round line at 43 of 100. The
+  slice head 54a1be26 predates the pull
+  request and carries no shell. Step 0
+  at the closure head 5a77fc34, the
+  first head the pull request stood at:
+  the shell 7238834804 banked whole in
+  this lane's scratch in two forms under
+  the closure head's own filenames
   (pr79_shell_closure_v1.md at 5,210
   bytes, last edited
   2026-11-28T11:52:04Z, and
@@ -16469,42 +16480,55 @@ is the behavioral spec.
   passed, its commentary noting the
   title's density and its relation to
   the changeset. Step 0 at the
-  accounting head ACCHEAD: STEP0ACC The
-  standing rule carries this closure's
-  own final head's step 0 account into
-  Round 44's read-back item, and this
-  item carries every earlier head in
-  full in its own text. The weather: the
-  chain's first launch queued about
-  thirteen minutes on the build slot
-  before its pin suite met the full /tmp
-  tmpfs, and its second queued about
-  three minutes and ran whole with the
-  compiler's temp directory under this
-  lane's scratch; the head gate's first
-  launch queued about twenty-five
+  accounting head 560d2020: the shell
+  7238834804 re-rendered at the
+  accounting head, banked whole under
+  the accounting head's own filenames
+  (pr79_shell_acct_v1.md at 10,712
+  bytes, last edited
+  2026-11-28T15:34:53Z, and
+  pr79_shell_acct_v2.md at 11,911 bytes,
+  11,895 characters, last edited
+  2026-11-28T15:36:15Z), Merge Risk Low,
+  its four pre-merge checks passed, and
+  no new review or review comment at the
+  accounting head. The standing rule
+  carries this closure's own final
+  head's step 0 account into Round 44's
+  read-back item, and this item carries
+  every earlier head in full in its own
+  text. The weather: the chain's first
+  launch queued about thirteen minutes
+  on the build slot before its pin suite
+  met the full /tmp tmpfs, and its
+  second queued about three minutes and
+  ran whole with the compiler's temp
+  directory under this lane's scratch;
+  the head gate's first launch queued
+  about twenty-five minutes and died
+  with its launching session before the
+  slot, its second took the slot with no
+  queue and failed at the unassembled
+  head checkout, its third queued under
+  a minute and passed whole on the
+  closure as first staged, its fourth
+  queued about two hours and four
   minutes and died with its launching
-  session before the slot, its second
-  took the slot with no queue and failed
-  at the unassembled head checkout, its
-  third queued under a minute and passed
-  whole on the closure as first staged,
-  its fourth queued about two hours and
-  four minutes and died with its
-  launching session before the slot, its
-  fifth queued about one hour and
-  forty-four minutes and died with its
-  launching session before the slot, and
-  its sixth queued about nineteen
-  minutes and passed whole on the
-  closure as completed; the head gate's
-  seventh launch died with its launching
-  call before the slot, its eighth died
+  session before the slot, its fifth
+  queued about one hour and forty-four
+  minutes and died with its launching
+  session before the slot, and its sixth
+  queued about nineteen minutes and
+  passed whole on the closure as
+  completed; the head gate's seventh
+  launch died with its launching call
+  before the slot, its eighth died
   before its gate while queued in the
-  service restart, and its ninth passed
-  whole on the accounting staging. Item
-  3 stands PASSING (VL-277). The three
-  reviews and the merge stand as the
-  owner's acts after this gate, and
-  their verdicts ride into Round 44's
-  read-back.
+  service restart, and its ninth queued
+  about one hour and twenty minutes and
+  passed whole on the accounting
+  staging. Item 3 stands PASSING
+  (VL-277). The three reviews and the
+  merge stand as the owner's acts after
+  this gate, and their verdicts ride
+  into Round 44's read-back.
