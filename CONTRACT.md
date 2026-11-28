@@ -16402,3 +16402,47 @@ is the behavioral spec.
   and at this lane's hand against the
   live repository description read
   through the API.
+- VL-278. Closure. This round's work
+  stands pushed in PUSHCOUNT pushes
+  (PUSHLIST), the pushed trees verified
+  against the staged trees at 21 of 21
+  blobs on every tree
+  (assert_trees43.py, TREES43: ALL OK),
+  and this closure's own tree carries
+  the README's round line at 43 of 100.
+  Step 0 at the slice head SLICEHEAD:
+  STEP0SLICE Step 0 at the closure head
+  CLOSUREHEAD: STEP0CLOSURE Step 0 at
+  the accounting head ACCHEAD: STEP0ACC
+  The standing rule carries this
+  closure's own final head's step 0
+  account into Round 44's read-back
+  item, and this item carries every
+  earlier head in full in its own text.
+  The weather: the chain's first launch
+  queued about thirteen minutes on the
+  build slot before its pin suite met
+  the full /tmp tmpfs, and its second
+  queued about three minutes and ran
+  whole with the compiler's temp
+  directory under this lane's scratch;
+  the head gate's first launch queued
+  about twenty-five minutes and died
+  with its launching session before the
+  slot, its second took the slot with no
+  queue and failed at the unassembled
+  head checkout, its third queued under
+  a minute and passed whole on the
+  closure as first staged, its fourth
+  queued about two hours and four
+  minutes and died with its launching
+  session before the slot, its fifth
+  queued about one hour and forty-four
+  minutes and died with its launching
+  session before the slot, and its sixth
+  passed whole on the closure as
+  completed. Item 3 stands PASSING
+  (VL-277). The three reviews and the
+  merge stand as the owner's acts after
+  this gate, and their verdicts ride
+  into Round 44's read-back.
