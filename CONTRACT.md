@@ -16532,3 +16532,493 @@ is the behavioral spec.
   merge stand as the owner's acts after
   this gate, and their verdicts ride
   into Round 44's read-back.
+- VL-279. Read-back of the previous
+  round, PR 79 read back whole at this
+  lane's hand: its body in its final
+  form at 40,516 characters (the lane's
+  36,324 with the owner completion
+  record appended), its chain slice
+  54a1be26 (tree 15a43632, CONTRACT.md
+  alone), closure 5a77fc34 (tree
+  579e56c8, CONTRACT.md and README.md),
+  accounting 560d2020 (tree 9cd0c76d,
+  CONTRACT.md alone), and final
+  accounting and head b3fc8223 (tree
+  b8d36051, CONTRACT.md alone), landed
+  as squash 80a62803 on the single
+  parent f4407268 with tree b8d36051,
+  the reviewed head tree itself; its
+  census of four issue comments (the
+  Trunk note 7238832783 at 113
+  characters, the CodeRabbit shell
+  7238834804, the merge comment
+  7241677560 at 12 characters, and the
+  landing comment 7242012412 at 3,796
+  characters), one review (6097637785
+  COMMENTED), and the review's one
+  comment (4726862386); the three owner
+  verdicts of its post-landing re-audit
+  (spec fidelity APPROVE with one Minor,
+  standards APPROVE withheld on one
+  Major and four Minors, red team
+  APPROVE with one Minor and one carried
+  limitation); its chain at two launches
+  (the first counting nowhere on the
+  full /tmp tmpfs, the second standing
+  whole, chain done 06:57:15Z on its
+  status bank's own chain-done line),
+  its head gate at nine launches
+  (launches 3, 6, and 9 passing whole
+  with 9 standing, launches 1, 4, and 5
+  dead queued by SIGTERM, launch 2
+  failed at the unassembled head
+  checkout, launch 7 dead on a tool
+  dispatch timeout, launch 8 dead in a
+  service restart), STRFORMS43 at 16 of
+  16 with seven executing closes,
+  PROBE43 at 16 of 16, battery 25 of 25,
+  and walk 10 of 10; all six of Round
+  42's corrections discharged in VL-273,
+  each in one line, and Round 42's final
+  head's step 0 account carried in
+  VL-273's own text under the
+  omitted-head remedy. The hosted checks
+  on the exact final head b3fc8223 stand
+  re-read at this hand: gate success
+  twice, CodeQL success, Analyze
+  (actions) success, Analyze (python)
+  success, Analyze (rust) success,
+  CodeRabbit success, and the Trunk
+  Merge Queue success. Five corrections
+  ride into this round from its
+  verdicts, each discharged here in one
+  line: (a) VL-276's cell enumeration
+  does not enumerate STRFORMS43's cells
+  against the banked cell table (the
+  lane's cells43_fragment.py): five
+  described cells stand in no cell of
+  the table (the five short escapes
+  together in a note; a hex-escaped
+  control character in a note; an entry
+  carrying the raw delete character in
+  its name; one name carried in three
+  spellings across the open, the
+  measures, and the result; and the
+  solidus escape inside the experiment
+  name, the table's solidus standing in
+  a measure name), five cells that ran
+  stand described nowhere
+  (sf-esc-measure, sf-esc-key,
+  sf-esc-tab, sf-esc-nonascii, and
+  sf-raw-nonascii), the surrogate-pair
+  cell stands described twice, and
+  sf-esc-quote and sf-esc-backslash
+  stand merged into one described cell,
+  the count of sixteen and the 16 of 16
+  result standing unaffected, and this
+  round's surface enumeration in VL-283
+  is written from its cell table itself,
+  cell for cell. (b) probe43_status.txt,
+  the probe launch's own status bank,
+  stands named in no durable text,
+  against VL-275's scoping sentence
+  claiming the probe and measurement
+  banks named in VL-274 and VL-276,
+  which name measure43_status.txt and
+  probe43_stdout.txt and neither of them
+  names it; this round's probe status
+  bank stands named in VL-280. (c)
+  VL-278's weather omits head gate
+  launch 7's queue of about three
+  minutes, the launch standing at about
+  12:20:25Z and its launching call taken
+  by a tool dispatch timeout at about
+  12:23:25Z, both instants banked in
+  gate_head_launch7_note.txt and stated
+  in VL-275; this round's closure
+  weather in VL-284 states every
+  launch's queue. (d) PR 79's body
+  Verified Trees bullet ends
+  mid-sentence, its final clause
+  carrying no predicate and no period
+  where VL-275 carries the parallel
+  sentence whole; this round's body
+  bullets stand read whole before the
+  push. (e) VL-275's bank list collapses
+  a sentence boundary at
+  gate_head43_status.txt, the bank name
+  running into the staging sentence with
+  no space or period between; this
+  round's bank lists stand read at their
+  boundaries before the push. And Round
+  43's final head's step 0 account
+  stands carried here under the
+  omitted-head remedy: the shell
+  7238834804 at the final head b3fc8223
+  banked whole at
+  pr79_shell_final_v1.md, 13,746 bytes
+  and 13,731 characters, last edited
+  2026-11-28T15:39:12Z, Merge Risk Low,
+  its four pre-merge checks passed, no
+  new review or review comment at the
+  final head, and the hosted checks on
+  the exact final head seven runs all
+  success (gate twice, CodeQL, Analyze
+  (actions), Analyze (python), Analyze
+  (rust), and CodeRabbit); the shell's
+  live form at the owner's closeout
+  stood at 11,846 characters, last
+  edited 2026-11-28T15:42:26Z.
+- VL-280. Standing regression in the
+  VL-119 form. The base gate's full test
+  lines stand banked at
+  gate_base_launch2.log (running 3
+  tests, test result ok, 3 passed;
+  running 0 tests, test result ok, 0
+  passed; running 24 tests, test result
+  ok, 24 passed; running 20 tests, test
+  result ok, 20 passed; running 0 tests,
+  test result ok, 0 passed; TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0,
+  SCAN_EXIT=0, the whole-tree scan at 21
+  of 21 files with the planted control
+  failing as designed, control U+2014=1
+  and U+2013=1, totals 0 and 0), 47
+  tests passing in the 3 library, 24
+  judgment, 20 registry split, and the
+  head gate's full test lines stand
+  banked at the standing head gate's log
+  in the same figures (VL-281). The
+  census stands at CENSUS44: ALL OK
+  (census44_l2.log): the base tree's 21
+  blobs recomputed against the
+  extraction with bad none, the diff
+  against Round 43's base tree standing
+  at CONTRACT.md and README.md only, the
+  flighttape pin tree at 50 blobs
+  (afd4d7d1) with its commit tree
+  matching, the oracle tree 74394802 at
+  24 blobs re-verified against commit
+  d62e5dc with its blobs recomputed
+  against the saved census with bad
+  none, and storefront item 3 verified
+  in its three homes (VL-284). The pin
+  suite stands at 241 passing across 19
+  test-result lines, 0 failed
+  (pin_summary_l2.txt, from
+  pin_suite_l2.log at exit 0). The
+  judgment battery stands at BATTERY28:
+  25 of 25 cells pass
+  (pre/battery44_results.txt,
+  byte-identical to its launch's stdout
+  bank battery44_stdout.txt whole) and
+  the walk at WALK13: 10 of 10 cells
+  pass (pre/walk44_results.txt,
+  byte-identical to walk44_stdout.txt
+  whole), both against the chain binary
+  (VL-282). The probe before the fresh
+  surface's driver stands at PROBE44: 16
+  of 16 derivations agree, 0 diverge
+  (probe44_stdout.txt), its launch's
+  status banked at probe44_status.txt
+  (start 17:42:54Z, probe44 exit 0, done
+  17:44:05Z), and the cell contract
+  stood as proposed with no correction.
+- VL-281. The local gate at the base and
+  head trees. The base chain stands at
+  two launches: launch 1 launched about
+  16:23Z on 2026-11-28, acquired the
+  slot at 16:48:30Z after about
+  twenty-five minutes queued, and died
+  before its probe line when the service
+  restart took its launching session at
+  about 16:49Z, banking no stage output
+  and counting nowhere, its driver log
+  chain44_launch1_driver.log at 0 bytes
+  and its standing on
+  chain44_launch1_note.txt; launch 2
+  launched about 16:50Z, acquired the
+  slot at 17:34:01Z after about
+  forty-four minutes queued, probe open
+  at attempt 0 at 17:34:04Z, and ran
+  whole, its stage exits standing in
+  chain44_status.txt: verify_base exit 0
+  at 17:34:09Z (the base checkout
+  blob-verified against tree b8d36051,
+  21 blobs, bad none, extra none,
+  verify_base_l2.log), build_base exit 0
+  at 17:35:39Z (build_base_l2.log),
+  gate_base done at 17:37:31Z
+  (gate_base_launch2.log, in VL-280's
+  figures), the chain binary hashed at
+  17:37:31Z (chain_binary_l2.sha256,
+  sha256
+  d0117dc5e3c5803a8b81a100c6b340dd4b5cde7472d7498ea693fc5b861260a9),
+  census exit 0 at 17:37:46Z
+  (census44_l2.log, CENSUS44: ALL OK),
+  pin suite exit 0 at 17:42:01Z
+  (pin_suite_l2.log and
+  pin_summary_l2.txt), and the chain
+  done at 17:42:01Z on the status bank's
+  own chain-done line. The chain ran
+  with the compiler's temp directory
+  under this lane's scratch from the
+  start, so no stage touched the /tmp
+  tmpfs. The head gate stands at two
+  launches: launch 1 launched at
+  17:52:16Z on 2026-11-28 on the closure
+  as first staged, acquired the slot at
+  18:24:53Z after about thirty-three
+  minutes queued, probe open at attempt
+  0 at 18:24:56Z, and passed whole at
+  18:27:26Z (gate_head_launch1.log),
+  superseded on the accounting alone;
+  launch 2 launched at 18:29:22Z on the
+  closure as completed, acquired the
+  slot at 18:39:15Z after about ten
+  minutes queued, probe open at attempt
+  0 at 18:39:18Z, and passed whole at
+  18:39:57Z (gate_head_launch2.log:
+  TEST_EXIT=0, CLIPPY_EXIT=0,
+  FMT_EXIT=0, SCAN_EXIT=0, the five
+  test-result lines in the base gate's
+  figures, the whole-tree scan at 21 of
+  21 files with totals 0 and 0),
+  standing, its launches standing in
+  gate_head44_status.txt; the accounting
+  amendments complete this account if
+  any later launch runs, and each later
+  launch's staging stands re-verified
+  against the pushed trees in VL-284's
+  account. The gate banks the round
+  leaves stand named here whole:
+  chain44_status.txt,
+  chain44_launch1_note.txt,
+  chain44_launch1_driver.log,
+  chain44_launch2_driver.log,
+  verify_base_l2.log, build_base_l2.log,
+  gate_base_launch2.log,
+  chain_binary_l2.sha256,
+  census44_l2.log, pin_suite_l2.log,
+  pin_summary_l2.txt,
+  gate_head44_status.txt,
+  gate_head_launch1.log,
+  gate_head_launch1_driver.log,
+  gate_head_launch2.log, and
+  gate_head_launch2_driver.log; the
+  probe and measurement banks stand
+  named in VL-280 and VL-282. Staging
+  stands verified in the staging
+  script's own asserts (STAGE44 OK: the
+  base CONTRACT a byte prefix of both
+  staged CONTRACTs, VL-279 beginning on
+  its own line directly after the base
+  text's final byte, the README's round
+  line moving only in the closure) and
+  by the standing head gate's blob check
+  of the assembled head checkout before
+  it ran (21 files, bad none, extra
+  none).
+- VL-282. Measurements against the chain
+  binary, one launch whole (17:44:24Z to
+  17:47:13Z on 2026-11-28,
+  measure44_status.txt): battery44 exit
+  0 (BATTERY28: 25 of 25 cells pass),
+  walk44 exit 0 (WALK13: 10 of 10 cells
+  pass), and numforms44 exit 0
+  (NUMFORMS44: 16 of 16 cells agree).
+  The three results banks
+  (pre/battery44_results.txt,
+  pre/walk44_results.txt,
+  pre/numforms44_results.txt) stand
+  byte-identical to their launch's
+  stdout banks (battery44_stdout.txt,
+  walk44_stdout.txt,
+  numforms44_stdout.txt) whole, verified
+  by byte comparison at this hand. The
+  measurement launch ran on the chain
+  binary sha256
+  d0117dc5e3c5803a8b81a100c6b340dd4b5cde7472d7498ea693fc5b861260a9
+  (chain_binary_l2.sha256) and the
+  oracle extraction under this lane's
+  scratch, and it took no build slot,
+  standing outside the gate chains'
+  queues.
+- VL-283. Fresh surface work, proposed
+  in the lane record before it ran.
+  NUMFORMS44, the number forms in the
+  JSON arguments: the surface the
+  string-forms round walked past, since
+  STRFORMS43 celled the escape spellings
+  inside the argument strings while
+  every number in its cells stood in
+  plain integer spelling, and no round
+  celled a number spelling inside a JSON
+  argument or the value form it lands
+  in. The derivation stands read from
+  the shipped source in both arms before
+  any cell ran: the oracle parses each
+  argument with plain json.loads
+  (verdictloop/cli.py, _parse_json),
+  which lands an integer spelling as an
+  arbitrary-precision int and a fraction
+  or exponent spelling as the correctly
+  rounded double, refuses an integer
+  spelling past the interpreter's
+  4300-digit conversion limit as not
+  valid JSON, parses an overflow
+  exponent spelling as the infinite
+  float, and then refuses the event at
+  validation, a measure holding a value
+  that is not a finite number
+  (verdictloop/registry.py,
+  event_defects and _is_number); its
+  verdict arithmetic (suggested_verdict)
+  compares exactly until the one true
+  division, which is correctly rounded,
+  then scales by 100 in the double
+  pipeline, a float anywhere taking the
+  float pipeline whole, and its recorded
+  line renders an int by its digits and
+  a float by repr (registry.py,
+  _append); the port parses the same
+  arguments through flighttape's JSON
+  reader (src/registry.rs,
+  parse_arg_json; flighttape
+  src/json.rs, parse_number), which
+  lands an integer spelling as the digit
+  string itself (a negative zero
+  normalized to 0, a spelling past the
+  same 4300-digit limit refused as too
+  large), a fraction or exponent
+  spelling as the f64 the text parses
+  to, and an overflow spelling as the
+  infinite float refused at the same
+  finite-number defect; its verdict
+  arithmetic mirrors the oracle's form
+  (src/registry.rs, regressed: integers
+  exact in arbitrary precision until the
+  one correctly rounded division, then
+  the double pipeline, the margin
+  compared exactly against an integer
+  margin and directly against a float
+  margin), and its emitter renders an
+  integer by its digits and a float by
+  CPython's repr bands (src/emit.rs with
+  flighttape's repr_float). Both arms
+  therefore land a number spelling in
+  the same value form, govern by the
+  same arithmetic, and record the same
+  rendered form. Sixteen cells on twin
+  fresh directories, enumerated from the
+  cell table itself
+  (cells44_fragment.py): nf-int-boundary
+  (an integer result of 107 against a
+  baseline of 100 at a judged margin_pct
+  of 7, the movement landing above the
+  margin in the shared double pipeline,
+  its close suggesting rerun);
+  nf-float-boundary (the same movement
+  with the result spelled 107.0,
+  recorded in its float form, its close
+  suggesting rerun); nf-exact-boundary
+  (a result of 80 against a baseline of
+  64 at a margin_pct of 25, landing on
+  the margin and not past it, its close
+  keeping); nf-exp-baseline (a baseline
+  spelled 1e2, recorded and governed as
+  the float 100.0, against a result of
+  90, its close keeping); nf-exp-margin
+  (a judged margin_pct spelled 7e0
+  governing as 7.0 at the 7 percent
+  boundary, its close suggesting rerun);
+  nf-neg-zero (a baseline spelled -0
+  recorded as 0 against a result spelled
+  -0.0 recorded as -0.0, the zero-base
+  rule keeping its close);
+  nf-zero-float-base (a baseline spelled
+  0.0 with a result of 5 regressing
+  under the zero-base rule, its close
+  suggesting rerun); nf-big-int
+  (9007199254740993 at baseline and
+  result, past the double's exact
+  integer range, standing verbatim in
+  both arms, its close keeping);
+  nf-digit-limit (a 4300-digit integer,
+  1 followed by 4299 zeros, at baseline
+  and result at the conversion limit,
+  recorded verbatim, its close keeping);
+  nf-digit-over (a 4301-digit integer
+  refused at the open in both arms with
+  the snapshot unchanged); nf-overflow
+  (a measure spelled 1e400 refused at
+  the open as not a finite number in
+  both arms with the snapshot
+  unchanged); nf-underflow (a baseline
+  spelled 1e-400 landing as 0.0 against
+  a result of 0, the zero-base rule
+  keeping its close); nf-subnormal
+  (5e-324 at baseline and result, the
+  smallest subnormal recorded in its
+  scientific form in both arms, its
+  close keeping); nf-fractional
+  (0.30000000000000004 against a
+  baseline of 0.1 regressing at the
+  default margin, its close suggesting
+  rerun); nf-margin-zero
+  (100.00000000000001 against a baseline
+  of 100 at a margin_pct of 0, the
+  smallest representable movement past
+  the base regressing, its close
+  suggesting rerun); and
+  nf-cross-spelling (a baseline cost
+  spelled 1E2 against a result cost
+  spelled 100, the values equal across
+  the spellings, its close keeping).
+  Fourteen of the sixteen cells execute
+  a close. Every derivation stands
+  probed against this round's chain
+  binary and oracle extraction before
+  the driver ran (PROBE44,
+  probe44_stdout.txt) at 16 of 16
+  derivations agree with no divergence
+  and no cell-contract correction, and
+  the driver (pre/numforms44.py) cells
+  exactly what the probe probed, its
+  cell table imported from the probe's
+  own. The agreement predicate is byte
+  equality of the exit code, stdout,
+  stderr, and the whole resulting
+  directory snapshot, with registry
+  bytes and any stream carrying a closed
+  line compared under the VL-96 cut
+  taken up in the cell definitions from
+  the start, in the standing Round 16
+  form, and refusal steps additionally
+  asserted snapshot-unchanged against
+  their setups; the result stands
+  NUMFORMS44: 16 of 16 cells agree
+  (pre/numforms44_results.txt,
+  byte-identical to its launch's stdout
+  bank whole, numforms44_stdout.txt),
+  its fourteen executing closes
+  measuring the same close posture the
+  earlier surfaces measured. The cut
+  property stands scoped to these cells'
+  selection: no cell configures a judge,
+  so every close that executes lands in
+  one of the two not_consulted bands and
+  no other judgment span can stand in
+  any compared byte. The selection
+  stands scoped to the value forms: the
+  quotient-overflow crash class (a small
+  base against an integer result beyond
+  the double range, where the oracle
+  raises at the division and the port
+  takes its named crash class) stands
+  outside it on the crash ground, and
+  the spellings the JSON grammar itself
+  refuses (a leading zero, a leading
+  plus, a bare decimal point) stand
+  outside it on PARSE37's token-error
+  ground.
