@@ -16157,7 +16157,7 @@ is the behavioral spec.
   chain binary's sha256
   1b305a8d85271dcd2c4fe26131ffe71bd8d86bb39d439a906e5579cc6c69181d,
   the same hash the first launch's build
-  produced. The head gate stands at six
+  produced. The head gate stands at nine
   launches: the first launched at
   07:03:10Z on 2026-11-28 on the closure
   as first staged, queued about
@@ -16221,14 +16221,41 @@ is the behavioral spec.
   named evidence note
   (gate_head_launch5_note.txt) with its
   driver log at 0 bytes; the sixth
-  passed whole on the closure as
-  completed (gate_head_launch6.log) in
-  the same figures. The gate banks this
-  round leaves on disk stand named
-  whole, the list scoped to the chain
-  and head gate banks (the probe and
-  measurement banks stand named in
-  VL-274 and VL-276): the chain's banks
+  launched in-sitting at 11:26:25Z on
+  the closure as completed, acquired the
+  slot at 11:45:02Z after about nineteen
+  minutes queued, its writability probe
+  open at attempt 0 (11:45:06Z), and
+  passed whole (gate_head_launch6.log,
+  done 11:45:37Z) in the same figures.
+  The seventh launched in-sitting at
+  about 12:20:25Z on the accounting
+  staging and died before its gate while
+  queued, its launching call taken by a
+  tool dispatch timeout at about
+  12:23:25Z, the slot never acquired and
+  no gate log standing from it, standing
+  on its named evidence note
+  (gate_head_launch7_note.txt) with its
+  driver log at 0 bytes; the eighth
+  launched in-sitting at 12:28:40Z on
+  the accounting staging, queued from
+  12:28:40Z until the service restart
+  took its launching session, and died
+  before its gate while queued, the slot
+  never acquired and no gate log
+  standing from it, standing on its
+  named evidence note
+  (gate_head_launch8_note.txt) with its
+  driver log at 0 bytes; the ninth
+  passed whole on the accounting staging
+  (gate_head_launch9.log) in the same
+  figures. The gate banks this round
+  leaves on disk stand named whole, the
+  list scoped to the chain and head gate
+  banks (the probe and measurement banks
+  stand named in VL-274 and VL-276): the
+  chain's banks
   chain43_launch1_driver.log,
   chain43_launch2_driver.log,
   chain43_status.txt,
@@ -16254,7 +16281,13 @@ is the behavioral spec.
   gate_head_launch5_driver.log,
   gate_head_launch5_note.txt,
   gate_head_launch6.log,
-  gate_head_launch6_driver.log, and
+  gate_head_launch6_driver.log,
+  gate_head_launch7_driver.log,
+  gate_head_launch7_note.txt,
+  gate_head_launch8_driver.log,
+  gate_head_launch8_note.txt,
+  gate_head_launch9.log,
+  gate_head_launch9_driver.log, and
   gate_head43_status.txt.Staging stands
   verified in the staging script's own
   asserts (STAGE43 OK: the base CONTRACT
@@ -16403,46 +16436,75 @@ is the behavioral spec.
   live repository description read
   through the API.
 - VL-278. Closure. This round's work
-  stands pushed in PUSHCOUNT pushes
-  (PUSHLIST), the pushed trees verified
+  stands pushed in four pushes (the
+  slice, the closure, the accounting
+  amendment, and the final accounting
+  amendment), the pushed trees verified
   against the staged trees at 21 of 21
   blobs on every tree
   (assert_trees43.py, TREES43: ALL OK),
   and this closure's own tree carries
   the README's round line at 43 of 100.
-  Step 0 at the slice head SLICEHEAD:
-  STEP0SLICE Step 0 at the closure head
-  CLOSUREHEAD: STEP0CLOSURE Step 0 at
-  the accounting head ACCHEAD: STEP0ACC
-  The standing rule carries this
-  closure's own final head's step 0
-  account into Round 44's read-back
-  item, and this item carries every
-  earlier head in full in its own text.
-  The weather: the chain's first launch
-  queued about thirteen minutes on the
-  build slot before its pin suite met
-  the full /tmp tmpfs, and its second
-  queued about three minutes and ran
-  whole with the compiler's temp
-  directory under this lane's scratch;
-  the head gate's first launch queued
-  about twenty-five minutes and died
-  with its launching session before the
-  slot, its second took the slot with no
-  queue and failed at the unassembled
-  head checkout, its third queued under
-  a minute and passed whole on the
-  closure as first staged, its fourth
-  queued about two hours and four
+  The slice head 54a1be26 predates the
+  pull request and carries no shell.
+  Step 0 at the closure head 5a77fc34,
+  the first head the pull request stood
+  at: the shell 7238834804 banked whole
+  in this lane's scratch in two forms
+  under the closure head's own filenames
+  (pr79_shell_closure_v1.md at 5,210
+  bytes, last edited
+  2026-11-28T11:52:04Z, and
+  pr79_shell_closure_v2.md at 8,877
+  bytes, 8,863 characters, last edited
+  2026-11-28T11:54:59Z), Merge Risk Low,
+  its four pre-merge checks passed, its
+  one review COMMENTED with one review
+  comment standing as one valid Minor
+  (review comment 4726862386, charging
+  this closure's placeholder tokens),
+  discharged in the accounting
+  amendments the items themselves carry,
+  nothing dismissed, and the title check
+  passed, its commentary noting the
+  title's density and its relation to
+  the changeset. Step 0 at the
+  accounting head ACCHEAD: STEP0ACC The
+  standing rule carries this closure's
+  own final head's step 0 account into
+  Round 44's read-back item, and this
+  item carries every earlier head in
+  full in its own text. The weather: the
+  chain's first launch queued about
+  thirteen minutes on the build slot
+  before its pin suite met the full /tmp
+  tmpfs, and its second queued about
+  three minutes and ran whole with the
+  compiler's temp directory under this
+  lane's scratch; the head gate's first
+  launch queued about twenty-five
   minutes and died with its launching
-  session before the slot, its fifth
-  queued about one hour and forty-four
-  minutes and died with its launching
-  session before the slot, and its sixth
-  passed whole on the closure as
-  completed. Item 3 stands PASSING
-  (VL-277). The three reviews and the
-  merge stand as the owner's acts after
-  this gate, and their verdicts ride
-  into Round 44's read-back.
+  session before the slot, its second
+  took the slot with no queue and failed
+  at the unassembled head checkout, its
+  third queued under a minute and passed
+  whole on the closure as first staged,
+  its fourth queued about two hours and
+  four minutes and died with its
+  launching session before the slot, its
+  fifth queued about one hour and
+  forty-four minutes and died with its
+  launching session before the slot, and
+  its sixth queued about nineteen
+  minutes and passed whole on the
+  closure as completed; the head gate's
+  seventh launch died with its launching
+  call before the slot, its eighth died
+  before its gate while queued in the
+  service restart, and its ninth passed
+  whole on the accounting staging. Item
+  3 stands PASSING (VL-277). The three
+  reviews and the merge stand as the
+  owner's acts after this gate, and
+  their verdicts ride into Round 44's
+  read-back.
