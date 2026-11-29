@@ -17327,7 +17327,7 @@ is the behavioral spec.
   with the compiler's temp directory
   under this lane's scratch from the
   start, so no stage touched the /tmp
-  tmpfs. The head gate stands at seven
+  tmpfs. The head gate stands at eight
   launches: launch 1, launched at
   23:12:47Z on the closure as first
   staged (stage_closure), acquired the
@@ -17398,22 +17398,29 @@ is the behavioral spec.
   gate_head_launch6_driver.log at 0
   bytes and its standing on
   gate_head_launch6_note.txt; launch 7,
-  launched on the accounting amendment's
-  staging as re-rendered after launch
-  6's death (stage_a1, never pushed from
-  before this amendment), stands as the
-  standing launch, its figures standing
-  in its banks (gate_head_launch7.log
-  and gate_head_launch7_driver.log), the
+  launched at 06:49:20Z on the
+  accounting amendment's staging as
+  re-rendered after launch 6's death
+  (stage_a1), acquired the slot at
+  07:32:41Z after about forty-three
+  minutes queued, probe open at attempt
+  0 at 07:32:44Z, and finished at
+  07:33:14Z, passing whole in VL-286's
+  figures (gate_head_launch7.log), and
+  stands as the standing launch at the
+  first amendment's push; launch 8,
+  launched on the second accounting
+  amendment's staging (stage_a2), stands
+  as the standing launch, its figures
+  standing in its banks
+  (gate_head_launch8.log and
+  gate_head_launch8_driver.log), the
   launches standing in
-  gate_head45_status.txt; the accounting
-  amendments complete this account if
-  any later launch runs, and each
-  launch's staging stands re-verified
-  against the pushed trees in VL-290's
-  account. The gate banks the round
-  leaves stand named here whole:
-  chain45_status.txt,
+  gate_head45_status.txt. Each launch's
+  staging stands re-verified against the
+  pushed trees in VL-290's account. The
+  gate banks the round leaves stand
+  named here whole: chain45_status.txt,
   chain45_launch1_note.txt,
   chain45_launch1_driver.log,
   chain45_launch2_driver.log,
@@ -17435,8 +17442,10 @@ is the behavioral spec.
   gate_head_launch5_note.txt,
   gate_head_launch6_driver.log,
   gate_head_launch6_note.txt,
-  gate_head_launch7.log, and
-  gate_head_launch7_driver.log; the
+  gate_head_launch7.log,
+  gate_head_launch7_driver.log,
+  gate_head_launch8.log, and
+  gate_head_launch8_driver.log; the
   probe and measurement banks stand
   named in VL-286 and VL-289. Staging
   stands verified in the staging
@@ -17661,7 +17670,7 @@ is the behavioral spec.
   standing outside the gate chains'
   queues.
 - VL-290. Closure of the round. The
-  pushes stand at three at this hand,
+  pushes stand at four at this hand,
   each through the scratch's surrogate
   over the Git Data API with the
   complete file list and each verified
@@ -17672,25 +17681,30 @@ is the behavioral spec.
   013b5fd0 (tree 5f11b890) carrying
   CONTRACT.md alone; the closure pushed
   at 136c7b60 (tree c5f511d1) carrying
-  CONTRACT.md and README.md; and this
-  accounting amendment, the first,
-  standing with it carrying CONTRACT.md
-  alone, its commit standing in the
-  body's Head bullet. The pushed trees
-  stand asserted equal to their staged
-  trees blob for blob
-  (assert_trees45.py, TREES45: ALL OK),
-  the slice and closure CONTRACT blobs
-  standing in their staged files by blob
-  id (ceec4e01 and 1a92156b), the
-  closure README's blob standing at
-  1c46d260 in both its staged file and
-  the pushed closure tree, and this
+  CONTRACT.md and README.md; the first
+  accounting amendment pushed at
+  ace22d29 (tree 70c8b4d1) carrying
+  CONTRACT.md alone; and this accounting
+  amendment, the second, standing with
+  it carrying CONTRACT.md alone, its
+  commit standing in the body's Head
+  bullet. The pushed trees stand
+  asserted equal to their staged trees
+  blob for blob (assert_trees45.py,
+  TREES45: ALL OK), the slice and
+  closure CONTRACT blobs standing in
+  their staged files by blob id
+  (ceec4e01 and 1a92156b), the closure
+  README's blob standing at 1c46d260 in
+  both its staged file and the pushed
+  closure tree, the first amendment's
+  CONTRACT blob standing at cb251acc in
+  its staged file in stage_a1, and this
   amendment's staging standing in
-  stage_a1 against the pushed closure
-  tree at the next amendment's
-  assertion. Step 0 at the closure head
-  136c7b60: the shell (7248586775)
+  stage_a2 against the pushed
+  first-amendment tree at the owner's
+  verification. Step 0 at the closure
+  head 136c7b60: the shell (7248586775)
   stands banked whole at
   pr83_shell_closure_v2.md (8,540 bytes,
   8,528 characters, last edited
@@ -17702,12 +17716,12 @@ is the behavioral spec.
   its one review comment (4729523632,
   Minor) asking for head gate launch 3's
   queue in the closure record, answered
-  at this amendment: VL-287's launch 3
-  entry now states its queue (about
-  fifteen minutes, its slot banked at
-  01:05:03Z in gate_head45_status.txt),
-  and the weather this item carries at
-  the final head states every launch's
+  at the first amendment: VL-287's
+  launch 3 entry now states its queue
+  (about fifteen minutes, its slot
+  banked at 01:05:03Z in
+  gate_head45_status.txt), and the
+  weather below states every launch's
   queue in the same form; no review and
   no review comment stands beyond that
   review and that comment, the Trunk
@@ -17720,22 +17734,75 @@ is the behavioral spec.
   (python), and Analyze (rust) success,
   and the CodeRabbit check run success
   with its review standing in the shell
-  and the review). Step 0 at every later
-  head stands completed in the next
-  accounting amendment, and in Round
-  46's read-back under the standing
-  remedy where a later head's figures
+  and the review). Step 0 at the first
+  amendment's head ace22d29: the shell
+  (7248586775) stands edited in place
+  and banked whole at
+  pr83_shell_a1_v2.md (13,246 bytes,
+  13,234 characters, last edited
+  2026-11-29T07:35:33Z), Merge Risk
+  Minimal, its risk note stating that
+  the previously flagged missing launch
+  3 queue time is now stated in the
+  record, so no actionable merge risk
+  remains, with no new review and no new
+  review comment at that head, and the
+  hosted checks on that head standing at
+  seven runs (gate success twice, CodeQL
+  success, Analyze (actions), Analyze
+  (python), and Analyze (rust) success,
+  and the CodeRabbit check run success).
+  Step 0 at this amendment's own head
   cannot stand in the item that ships at
-  that head. The weather of the round
-  stands completed in the next
-  accounting amendment, composed launch
-  by launch from the status banks. Item
-  3 stands PASSING, verified again in
-  its three homes at this round's base
-  (the repository description, README
-  line 3, and the Cargo.toml description
-  field, byte for byte equal at 163
-  characters, standing in the census at
-  CENSUS45: ALL OK). The three reviews
-  and the merge stand as the owner's
-  acts from here.
+  that head and rides into Round 46's
+  read-back under the standing remedy,
+  stated here in the remedy's standing
+  form. The weather of the round: the
+  base chain's launch 1 queued on the
+  build slot behind another lane's
+  pin-suite hold from its launch at
+  21:07:13Z on 2026-11-28 until the
+  service restart at about 22:49Z took
+  its processes where they stood queued,
+  never acquiring the slot and counting
+  nowhere (VL-287); the chain's launch
+  2, launched in that restart's cleared
+  window, queued about two and a half
+  minutes and ran whole. The head gate's
+  launch 1 queued about nine minutes and
+  ran whole; launch 2 queued for its
+  whole life and died in the restart at
+  about 00:48Z on 2026-11-29, counting
+  nowhere; launch 3 queued about fifteen
+  minutes and ran whole; launches 4, 5,
+  and 6 each queued for their whole
+  lives on the first accounting
+  amendment's staging and died in the
+  restarts at about 02:44Z, about
+  04:31Z, and about 06:47Z, counting
+  nowhere; launch 7 queued about
+  forty-three minutes and ran whole; and
+  launch 8, the standing launch on this
+  amendment's staging (stage_a2), stands
+  at the gate as this item ships, its
+  queue standing in
+  gate_head45_status.txt like the
+  others'. The measurement launches took
+  no build slot and ran at their
+  calling, two launches whole (VL-289).
+  Five service restarts crossed the
+  round, each taking the launch that
+  stood queued at its hand and no banked
+  output; the build slot's holds across
+  the long queues stand unattributed in
+  the status banks, and no other lane's
+  process was signaled or disturbed at
+  any point. Item 3 stands PASSING,
+  verified again in its three homes at
+  this round's base (the repository
+  description, README line 3, and the
+  Cargo.toml description field, byte for
+  byte equal at 163 characters, standing
+  in the census at CENSUS45: ALL OK).
+  The three reviews and the merge stand
+  as the owner's acts from here.
