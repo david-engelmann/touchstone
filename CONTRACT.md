@@ -17603,3 +17603,40 @@ is the behavioral spec.
   scratch, and they took no build slot,
   standing outside the gate chains'
   queues.
+- VL-290. Closure of the round. The
+  pushes stand at two at this hand, both
+  through the scratch's surrogate over
+  the Git Data API with the complete
+  file list and each verified by
+  branch-ref and commit-chain read-back
+  immediately: the branch
+  refine/vl-round45 created at main's
+  head b9a62fe8 and the slice pushed
+  carrying CONTRACT.md alone, its tree
+  standing in the body's Head bullet;
+  the closure push carrying this item
+  stands with it, and the accounting
+  amendments complete this account with
+  the pushed trees and the later pushes.
+  Step 0 for this round stands in the
+  accounting amendments: the shell
+  stands polled at the PR's opening on
+  the closure head, and its account,
+  with every later head's, stands
+  completed there, and in Round 46's
+  read-back under the standing remedy
+  where a later head's figures cannot
+  stand in the item that ships at that
+  head. The weather of the round stands
+  completed in the accounting
+  amendments, composed launch by launch
+  from the status banks. Item 3 stands
+  PASSING, verified again in its three
+  homes at this round's base (the
+  repository description, README line 3,
+  and the Cargo.toml description field,
+  byte for byte equal at 163 characters,
+  standing in the census at CENSUS45:
+  ALL OK). The three reviews and the
+  merge stand as the owner's acts from
+  here.
