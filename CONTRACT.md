@@ -18017,7 +18017,7 @@ is the behavioral spec.
   with the compiler's temp directory
   under this lane's scratch from the
   start, so no stage touched the /tmp
-  tmpfs. The head gate stands at two
+  tmpfs. The head gate stands at three
   launches: launch 1, launched at
   10:13:10Z on the closure as first
   staged (stage_closure), queued on the
@@ -18030,11 +18030,21 @@ is the behavioral spec.
   gate_head_launch1_driver.log at 0
   bytes and its standing on
   gate_head_launch1_note.txt; launch 2,
-  launched on the closure as completed
-  (staging run 2), stands as the
-  standing launch, its figures standing
-  in its banks (gate_head_launch2.log
-  and gate_head_launch2_driver.log), the
+  launched at 10:31:41Z on the closure
+  as completed (staging run 2), acquired
+  the slot at 10:49:40Z after about
+  eighteen minutes queued, probe open at
+  attempt 0 at 10:49:44Z, and finished
+  at 10:55:03Z, passing whole in
+  VL-292's figures
+  (gate_head_launch2.log), and stands as
+  the standing launch at the pushes;
+  launch 3, launched on the first
+  accounting amendment's staging
+  (stage_a1), stands as the standing
+  launch, its figures standing in its
+  banks (gate_head_launch3.log and
+  gate_head_launch3_driver.log), the
   launches standing in
   gate_head46_status.txt. Each launch's
   staging stands re-verified against the
@@ -18050,8 +18060,10 @@ is the behavioral spec.
   gate_head46_status.txt,
   gate_head_launch1_driver.log,
   gate_head_launch1_note.txt,
-  gate_head_launch2.log, and
-  gate_head_launch2_driver.log; the
+  gate_head_launch2.log,
+  gate_head_launch2_driver.log,
+  gate_head_launch3.log, and
+  gate_head_launch3_driver.log; the
   probe and measurement banks stand
   named in VL-292 and VL-295. Staging
   stands verified in the staging
@@ -18060,7 +18072,11 @@ is the behavioral spec.
   staged CONTRACTs, VL-291 beginning on
   its own line directly after the base
   text's final byte, the README's round
-  line moving only in the closure).
+  line moving only in the closure) and
+  by the standing head gate's blob check
+  of the assembled head checkout before
+  it ran (21 files, bad none, extra
+  none).
 - VL-294. Fresh surface work, proposed
   in the lane record before it ran.
   NAMEFORMS46, the result measures' name
@@ -18112,27 +18128,37 @@ is the behavioral spec.
   every result whose measures stand as a
   non-empty object of finite numbers,
   whatever names it carries, and record
-  the same triple at the close. Eighteen
-  cells on twin fresh directories,
-  enumerated from the cell table itself
-  (cells46_fragment.py): nf-full (the
-  result carries exactly the judged
-  names, unmoved); nf-omit-one (the
-  result omits pace); nf-omit-two (the
-  result omits rescue and pace);
-  nf-omit-all (the result carries only a
-  surplus name, other); nf-surplus-new
-  (the result carries the judged names
-  unmoved and a new name, other, at
-  999); nf-surplus-baseline (the
-  opening's baseline carries a fourth
-  name, spare, at 40, no judged entry
-  naming it, and the result carries
-  spare at 400 with the judged names
-  unmoved); nf-surplus-wild (the result
-  carries other at -5000 with the judged
-  names unmoved); nf-case (the result
-  carries Cost in place of cost);
+  the same triple at the close, over the
+  shapes this surface measures; the
+  quotient-overflow crash class named in
+  VL-283 (a small base against an
+  integer result beyond the double
+  range, where the oracle raises at the
+  division and the port takes its named
+  crash class, so the close records no
+  triple) stands outside that claim on
+  its own ground, and no cell in this
+  selection carries a value of that
+  class. Eighteen cells on twin fresh
+  directories, enumerated from the cell
+  table itself (cells46_fragment.py):
+  nf-full (the result carries exactly
+  the judged names, unmoved);
+  nf-omit-one (the result omits pace);
+  nf-omit-two (the result omits rescue
+  and pace); nf-omit-all (the result
+  carries only a surplus name, other);
+  nf-surplus-new (the result carries the
+  judged names unmoved and a new name,
+  other, at 999); nf-surplus-baseline
+  (the opening's baseline carries a
+  fourth name, spare, at 40, no judged
+  entry naming it, and the result
+  carries spare at 400 with the judged
+  names unmoved); nf-surplus-wild (the
+  result carries other at -5000 with the
+  judged names unmoved); nf-case (the
+  result carries Cost in place of cost);
   nf-space (the result carries "cost "
   in place of cost); nf-omit-regress
   (the result omits pace and cost moves
@@ -18247,43 +18273,110 @@ is the behavioral spec.
   standing outside the gate chains'
   queues.
 - VL-296. Closure of the round. The
-  pushes stand in the body's account at
-  the opening and stand completed in
-  this item by the accounting amendments
-  before the merge comment, in the
-  standing form: the branch
-  refine/vl-round46 standing created at
-  main's head f72a6ce5, the slice and
-  closure standing staged (stage_slice,
-  stage_closure) and gated at the head
-  gate's standing launch. Step 0 at the
-  closure head stands in the body's step
-  0 record at the opening and stands
-  completed in this item by the
-  accounting amendments. The weather of
+  pushes stand at three at this hand,
+  each through the scratch's surrogate
+  over the Git Data API with the
+  complete file list and each verified
+  by branch-ref and commit-chain
+  read-back immediately: the branch
+  refine/vl-round46 created at main's
+  head f72a6ce5; the slice pushed at
+  7465dfea (tree c8db71d8) carrying
+  CONTRACT.md alone; the closure pushed
+  at 714a191f (tree 8f67df4c) carrying
+  CONTRACT.md and README.md; and this
+  accounting amendment, the first,
+  standing with it carrying CONTRACT.md
+  alone, its commit standing in the
+  body's Head bullet. The pushed trees
+  stand asserted equal to their staged
+  trees blob for blob
+  (assert_trees46.py, TREES46: ALL OK),
+  the slice and closure CONTRACT blobs
+  standing in their staged files by blob
+  id (188a8bc9 and 4ecba7c7), the
+  closure README's blob standing at
+  52ffef87 in both its staged file and
+  the pushed closure tree, and this
+  amendment's staging standing in
+  stage_a1 against the pushed closure
+  tree at the owner's verification. The
+  survival check stood fresh before the
+  pushes (survival46.py): main's head at
+  f72a6ce5, the staged head tree
+  differing from main's tree in exactly
+  CONTRACT.md and README.md. Step 0 at
+  the closure head 714a191f: the shell
+  (7254875569) stands banked whole at
+  pr85_shell_closure_v2.md (8,447 bytes,
+  8,433 characters, last edited
+  2026-11-29T11:08:44Z; v1 an
+  in-progress form at 5,210 bytes, last
+  edited 11:05:41Z), Merge Risk Low, its
+  review (6102602214, COMMENTED)
+  standing with three review comments,
+  each a Minor and each answered at this
+  amendment: 4731129540, asking that the
+  pushed-tree verification VL-293 refers
+  to stand recorded in this item,
+  answered by the pushes account above;
+  4731129548, asking that VL-294's claim
+  that every accepted result records the
+  same triple at the close stand
+  qualified against the
+  quotient-overflow crash class,
+  answered in VL-294's derivation
+  passage; and 4731129553, asking that
+  the standing launch's queue stand
+  stated or its not-yet-known state
+  stand stated in those words, answered
+  in the weather below; no review and no
+  review comment stands beyond that
+  review and those comments, the Trunk
+  note (7254873599, 403 characters)
+  stands banked at
+  pr85_comment_7254873599.md, and the
+  hosted checks on that head stand at
+  seven runs (gate success twice, CodeQL
+  success, Analyze (actions), Analyze
+  (python), and Analyze (rust) success,
+  and the CodeRabbit check run success
+  with its review standing in the
+  shell). Step 0 at this amendment's own
+  head cannot stand in the item that
+  ships at that head and rides into
+  Round 47's read-back under the
+  standing remedy, stated here in the
+  remedy's standing form. The weather of
   the round: the base chain's launch 1
   queued on the build slot behind other
   lanes' holds from its launch at
   09:12:57Z on 2026-11-29 until its slot
   at 09:45:14Z, about thirty-two
-  minutes, and ran whole (VL-293); the
-  measurement launch took no build slot
-  and ran at its calling, one launch
-  whole (VL-295); the head gate's launch
-  1, launched at 10:13:10Z on the
-  closure as first staged, queued on the
-  build slot for its whole life and died
-  in the service restart at 10:27:32Z,
-  counting nowhere (VL-293); the head
-  gate stands at its second launch on
-  the closure as completed as this item
-  is staged, its queue standing in
-  gate_head46_status.txt as it runs, and
-  this item's weather stands completed
-  launch by launch by the accounting
-  amendments before the merge comment.
-  One service restart crossed the round
-  at this staging, and no other lane's
+  minutes, and ran whole (VL-293). The
+  head gate's launch 1, launched at
+  10:13:10Z on the closure as first
+  staged, queued on the build slot for
+  its whole life and died in the service
+  restart at 10:27:32Z, counting nowhere
+  (VL-293); launch 2, launched at
+  10:31:41Z on the closure as completed,
+  queued about eighteen minutes to its
+  slot at 10:49:40Z and ran whole;
+  launch 3, the standing launch on this
+  amendment's staging (stage_a1), stands
+  at the gate as this item ships and its
+  queue cannot yet be stated in figures,
+  standing in gate_head46_status.txt as
+  it completes. The measurement launch
+  took no build slot and ran at its
+  calling, one launch whole (VL-295).
+  One service restart crossed the round,
+  taking the launch that stood queued at
+  its hand and no banked output; the
+  build slot's holds across the long
+  queues stand unattributed in the
+  status banks, and no other lane's
   process was signaled or disturbed at
   any point. Item 3 stands PASSING,
   verified again in its three homes at
