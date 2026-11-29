@@ -18246,3 +18246,51 @@ is the behavioral spec.
   scratch, and it took no build slot,
   standing outside the gate chains'
   queues.
+- VL-296. Closure of the round. The
+  pushes stand in the body's account at
+  the opening and stand completed in
+  this item by the accounting amendments
+  before the merge comment, in the
+  standing form: the branch
+  refine/vl-round46 standing created at
+  main's head f72a6ce5, the slice and
+  closure standing staged (stage_slice,
+  stage_closure) and gated at the head
+  gate's standing launch. Step 0 at the
+  closure head stands in the body's step
+  0 record at the opening and stands
+  completed in this item by the
+  accounting amendments. The weather of
+  the round: the base chain's launch 1
+  queued on the build slot behind other
+  lanes' holds from its launch at
+  09:12:57Z on 2026-11-29 until its slot
+  at 09:45:14Z, about thirty-two
+  minutes, and ran whole (VL-293); the
+  measurement launch took no build slot
+  and ran at its calling, one launch
+  whole (VL-295); the head gate's launch
+  1, launched at 10:13:10Z on the
+  closure as first staged, queued on the
+  build slot for its whole life and died
+  in the service restart at 10:27:32Z,
+  counting nowhere (VL-293); the head
+  gate stands at its second launch on
+  the closure as completed as this item
+  is staged, its queue standing in
+  gate_head46_status.txt as it runs, and
+  this item's weather stands completed
+  launch by launch by the accounting
+  amendments before the merge comment.
+  One service restart crossed the round
+  at this staging, and no other lane's
+  process was signaled or disturbed at
+  any point. Item 3 stands PASSING,
+  verified again in its three homes at
+  this round's base (the repository
+  description, README line 3, and the
+  Cargo.toml description field, byte for
+  byte equal at 163 characters, standing
+  in the census at CENSUS46: ALL OK).
+  The three reviews and the merge stand
+  as the owner's acts from here.
