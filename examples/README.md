@@ -2,7 +2,7 @@
 
 ## three-verdicts.sh
 
-Three experiments in a fresh registry, one for each suggested verdict, plus an experiment left open. The script records results, closes the experiments, lists them, checks the registry, and shows that a hand edit to a recorded suggestion is caught. The registry lives in a temporary directory that the script removes on exit, so the checkout is left as it was.
+Three experiments in a fresh registry, one for each suggested verdict, plus an experiment left open. The script records results, closes the experiments, lists them, shows one in full, checks the registry, and shows that a hand edit to a recorded suggestion is caught. The registry lives in a temporary directory that the script removes on exit, so the checkout is left as it was.
 
 ```sh
 cargo build
@@ -23,4 +23,5 @@ What the run shows, step by step.
 6. `exp-a` closes as keep and `exp-b` as rerun with the successor `exp-b2`. Both agree with the suggestion, so no judge is consulted.
 7. `exp-c` closes as keep against a kill suggestion. No judge is named, so the close lands and records the judgment as not consulted.
 8. `list` shows all four experiments, with `agrees` false on `exp-c`.
-9. `check` finds the registry sound. A copy with the kill suggestion edited to keep fails the check on line 10 with exit 1.
+9. `show` prints `exp-c` in full, its opening, its result, and its close with `regressed` naming both measures.
+10. `check` finds the registry sound. A copy with the kill suggestion edited to keep fails the check on line 10 with exit 1.

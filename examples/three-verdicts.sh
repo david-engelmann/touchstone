@@ -65,6 +65,7 @@ step close reg.jsonl exp-b --verdict rerun --rationale "cost noise, run again" -
 step close reg.jsonl exp-c --verdict keep --rationale "the team likes it" --at 2026-02-09T10:00:00Z
 
 step list reg.jsonl
+step show reg.jsonl exp-c
 step check reg.jsonl
 
 # Hand-editing a recorded suggestion is caught on the next read.

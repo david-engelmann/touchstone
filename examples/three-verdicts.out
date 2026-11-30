@@ -93,6 +93,70 @@ $ touchstone list reg.jsonl
 }
 [exit 0]
 
+$ touchstone show reg.jsonl exp-c
+{
+  "experiment": "exp-c",
+  "state": "closed",
+  "opened": {
+    "position": 5,
+    "type": "opened",
+    "experiment": "exp-c",
+    "at": "2026-02-02T09:00:00Z",
+    "source": "notes",
+    "proposal": "new-tool",
+    "baseline": "last week",
+    "baseline_measures": {
+      "cost": 100,
+      "rescue": 80
+    },
+    "judged": [
+      {
+        "name": "cost",
+        "direction": "lower"
+      },
+      {
+        "name": "rescue",
+        "direction": "higher"
+      }
+    ]
+  },
+  "results": [
+    {
+      "position": 6,
+      "type": "result",
+      "experiment": "exp-c",
+      "at": "2026-02-09T09:00:00Z",
+      "measures": {
+        "cost": 130,
+        "rescue": 60
+      }
+    }
+  ],
+  "closed": {
+    "position": 10,
+    "type": "closed",
+    "experiment": "exp-c",
+    "at": "2026-02-09T10:00:00Z",
+    "verdict": "keep",
+    "rationale": "the team likes it",
+    "rests_on": {
+      "baseline": 5,
+      "result": 6
+    },
+    "suggested": "kill",
+    "regressed": [
+      "cost",
+      "rescue"
+    ],
+    "unmeasured": [],
+    "judgment": {
+      "status": "not_consulted",
+      "reason": "no judge is configured"
+    }
+  }
+}
+[exit 0]
+
 $ touchstone check reg.jsonl
 the registry is sound
 [exit 0]

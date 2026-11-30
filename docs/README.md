@@ -33,7 +33,7 @@ A closed experiment from a real run is stored as this line.
 | `show` | prints one experiment with its opening, every result and its close (`show_view`) |
 | `check` | re-reads the whole file and names every defect it finds, or prints `the registry is sound` |
 
-`open`, `result` and `close` refuse to write to a registry that already holds a defect, and the refusal names the defects. `list` and `show` print indented JSON, or write it to the file named by `-o` or `--output`. A view refuses to write its document over the registry itself.
+`open`, `result` and `close` refuse to write to a registry that already holds a defect, and the refusal names the defects. `list` and `show` print indented JSON, or write it to the file named by `-o` or `--output`. A view refuses to write its document over the registry itself. Writing with `-o` draws a random name for its temporary file from `/dev/urandom`, so on a build for a platform other than Unix the write is refused, and redirecting standard output is the way to save a view there.
 
 ## The suggestion
 
@@ -63,7 +63,7 @@ When the verdict and the suggestion agree, no judge is consulted, and the judgme
 | the judge call fails or its answer is not valid | the close lands, judgment `unavailable` with the reason |
 | the judge abstains, or answers below the 0.6 floor | the close does not land, nothing is appended, and the experiment stays open |
 
-`--judge` takes either a path to a judgments file, which replays recorded answers keyed by the SHA-256 digest of the decision card (`FixtureTransport`), or the word `live`, which runs the call script named by the `JEV_CALL` environment variable (`LiveTransport`). Every refusal that does not need the judge runs before any call is made.
+`--judge` takes either a path to a judgments file, which replays recorded answers keyed by the lowercase hex SHA-256 digest of the decision card encoded as a JSON string in flighttape's canonical form, quotes and escapes included (`FixtureTransport`), or the word `live`, which runs the call script named by the `JEV_CALL` environment variable (`LiveTransport`). Every refusal that does not need the judge runs before any call is made.
 
 ## The check
 
