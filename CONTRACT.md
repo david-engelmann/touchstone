@@ -18882,3 +18882,127 @@ is the behavioral spec.
   this lane's scratch, and it took no
   build slot, standing outside the gate
   chains' queues.
+- VL-302. Closure of the round. The
+  pushes stand at two at this hand, each
+  through the scratch's surrogate over
+  the Git Data API with the complete
+  file list and each verified by
+  branch-ref and commit-chain read-back
+  immediately: the branch
+  refine/vl-round47 created at main's
+  head 08630429; the slice pushed
+  carrying CONTRACT.md alone; and the
+  closure pushed carrying CONTRACT.md
+  and README.md, its commit standing in
+  the body's Head bullet. The pushed
+  trees stand asserted equal to their
+  staged trees blob for blob
+  (assert_trees47.py, TREES47: ALL OK),
+  the slice and closure CONTRACT blobs
+  and the closure README's blob standing
+  in their staged files by blob id at
+  this hand. The survival check stood
+  fresh before the pushes
+  (survival47.py): main's head at
+  08630429, the staged head tree
+  differing from main's tree in exactly
+  CONTRACT.md and README.md. This
+  closure removes the README's rounds
+  line (the line and one blank line, the
+  removal confined to that) under the
+  fleet ruling of 2026-11-30, the
+  CONTRACT recording 47 of 100 with this
+  round; counters live in the records
+  from here. The gate posture of the
+  round stands as VL-299 records: the
+  codespace route dead (the original
+  lane's fourteen cap refusals and this
+  lane's HTTP 402 probe), the gate run
+  locally in the VL-119 form as the
+  round's stated fallback, and the merge
+  verdict standing on hosted green on
+  the exact head. Step 0 at the slice
+  head stands in the gate report at this
+  hand; step 0 at this closure's own
+  head cannot stand in the item that
+  ships at that head and rides into the
+  completion of this round's record and
+  Round 48's read-back under the
+  standing remedy, stated here in the
+  remedy's standing form. The weather of
+  the round: the original lane's
+  codespace creates stood refused on the
+  fleet cap at fourteen attempts across
+  two retry-loop runs on 2026-11-30
+  (22:02:47Z to 23:29:42Z,
+  cs_create47_attempts.log), the two
+  standing Available machines being
+  other seats' and neither touched, and
+  the lane stood silent from its last
+  attempt; this completion lane's
+  codespace probe stood refused on the
+  HTTP 402 billing disallowance at
+  22:34:33Z on 2026-12-01
+  (cs_probe_completion47.txt), no
+  codespace created at any point in the
+  round. The base chain's launch 1
+  queued on the build slot behind other
+  lanes' holds from its launch at
+  22:34:57Z until its slot at 22:37:20Z,
+  about two and a half minutes, and ran
+  whole (VL-299). The head gate's launch
+  1, launched at 23:21:00Z on the
+  closure as first staged, queued about
+  six minutes to its slot at 23:26:56Z
+  and ran whole; launch 2, the standing
+  launch on the closure as completed,
+  stands at the gate as this item ships
+  and its queue cannot yet be stated in
+  figures, standing in
+  gate_head47_status.txt as it
+  completes. The probe launch and the
+  measurement launch took no build slot
+  and ran at their calling (VL-298,
+  VL-301). No service restart crossed
+  this round's launches; the build
+  slot's holds across the queues stand
+  unattributed in the status banks, and
+  no other lane's process was signaled
+  or disturbed at any point. The round's
+  negatives stand here in full: no
+  codespace was created, started,
+  stopped, or touched by either lane in
+  this round, and no other seat's
+  codespace was touched; no source file
+  stands changed, the slice carrying
+  CONTRACT.md alone and the closure
+  CONTRACT.md and README.md, the README
+  change confined to the rounds line and
+  one blank line; the codespace gate
+  stands unrun and is stated as unrun
+  wherever this round's texts name the
+  gate, the local gate standing as the
+  stated fallback and not as a codespace
+  gate; no cell in any surface
+  configured a judge; and nothing unrun
+  stands stated as passed in any item.
+  Item 3 stands PASSING, verified again
+  in its three homes at this round's
+  base (the repository description,
+  README line 3, and the Cargo.toml
+  description field, byte for byte equal
+  at 163 characters, standing in the
+  census at CENSUS47: ALL OK), not
+  repaired. The accounts in this item
+  stand scoped to this item's own text:
+  the pushes and weather it states stand
+  as they stood at its shipping, step 0
+  at this head and the standing head
+  gate launch's completed figures stand
+  in the completion of this round's
+  record and in Round 48's read-back
+  under the standing remedy, and no
+  account stands here of any head later
+  than this closure's own. The three
+  reviews and the merge stand as the
+  owner's acts from here.
