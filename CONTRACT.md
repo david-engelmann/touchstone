@@ -18387,3 +18387,498 @@ is the behavioral spec.
   in the census at CENSUS46: ALL OK).
   The three reviews and the merge stand
   as the owner's acts from here.
+- VL-297. Read-back of the previous
+  round, PR 85 read back whole at this
+  lane's hand: its body in its final
+  form at 28,956 characters (the lane's
+  26,674 with the owner completion
+  record appended), its chain slice
+  7465dfea (tree c8db71d8, CONTRACT.md
+  alone), closure 714a191f (tree
+  8f67df4c, CONTRACT.md and README.md),
+  and first accounting amendment and
+  final head 6fa4e761 (tree cf084b65,
+  CONTRACT.md alone), landed as squash
+  08630429 on the single parent f72a6ce5
+  with tree cf084b65, the reviewed head
+  tree itself; its census of four issue
+  comments (the Trunk note 7254873599 at
+  113 characters in its post-merge
+  replacement form, 403 characters at
+  VL-296's hand; the CodeRabbit shell
+  7254875569; the merge comment
+  7255952665 at 12 characters; and the
+  landing comment 7292918599 at 2,157
+  characters), one review (6102602214,
+  COMMENTED, submitted
+  2026-11-29T11:08:39Z) and three review
+  comments (4731129540, 4731129548, and
+  4731129553, each a Minor and each
+  answered at the first accounting
+  amendment in the passages VL-296
+  names); the three owner verdicts of
+  its post-landing re-audit (standards
+  APPROVE with no findings, spec
+  fidelity APPROVE with one Minor, red
+  team APPROVE with no findings, the red
+  team's verdict standing from a reseat
+  after the first seating died without a
+  report, its re-runs standing on the
+  lane's chain binary re-hashed at its
+  hand); its base chain at one launch
+  standing whole (chain done 09:57:26Z
+  on its status bank's own chain-done
+  line), its head gate at three launches
+  (launch 1 dead queued in the service
+  restart at 10:27:32Z on 2026-11-29,
+  banking no gate output and counting
+  nowhere; launch 2 standing whole on
+  the closure as completed; launch 3
+  standing whole on the first accounting
+  amendment's staging), NAMEFORMS46 at
+  18 of 18 with eighteen executing
+  closes, PROBE46 at 18 of 18, battery
+  25 of 25, and walk 10 of 10. The
+  hosted checks on the exact final head
+  6fa4e761 stand re-read at this hand:
+  eight check runs all success (gate
+  success twice, CodeQL success, Analyze
+  (actions) success, Analyze (python)
+  success, Analyze (rust) success, the
+  CodeRabbit check run success, and the
+  Trunk Merge Queue success). The
+  charges the landing comment carries
+  into this round stand discharged in
+  order: (a) the spec Minor stands
+  discharged here in one line, head gate
+  launch 3's queue stated in figures in
+  this item's own text: launched
+  2026-11-29T11:25:02Z, its slot at
+  12:11:41Z, about forty-six minutes
+  queued, and done at 12:12:57Z, its
+  figures standing in
+  gate_head46_status.txt; (b) the final
+  head's step 0 account stands carried
+  here under the omitted-head remedy, as
+  VL-296 defers: the shell 7254875569 at
+  the final head 6fa4e761 banked whole
+  at pr85_shell_a1_v2.md in the Round 46
+  scratch, 11,896 bytes and 11,883
+  characters, last edited
+  2026-11-29T12:22:35Z, Merge Risk
+  Minimal, no actionable comment, no new
+  review, and no new review comment at
+  the final head, its one note (the
+  commit message and the description
+  reporting different head-gate launch
+  counts) answered by the body's final
+  patching as VL-296 records; the shell
+  at the closure head 714a191f banked
+  whole at pr85_shell_closure_v2.md,
+  8,447 bytes and 8,433 characters, last
+  edited 2026-11-29T11:08:44Z, Merge
+  Risk Low, its review standing with the
+  three Minor comments each answered at
+  the amendment; the shell's live form
+  at this lane's read-back hand stands
+  at 11,885 characters, the standing
+  furniture drift over the banked form,
+  every figure here stated in the
+  drift-aware form; (c) storefront item
+  3 stands PASSING, verified again in
+  its three homes at this round's base
+  at this hand (the repository
+  description, README line 3, and the
+  Cargo.toml description field, byte for
+  byte equal at 163 characters, standing
+  in the census at CENSUS47), not
+  repaired. The remaining charges (the
+  standing regression, the codespace
+  gate, the fresh surface, and the
+  closure removing the README rounds
+  line) stand discharged in VL-298
+  through VL-302 in order.
+- VL-298. Standing regression in the
+  VL-119 form. The base gate's full test
+  lines stand banked at
+  gate_base_launch1.log (running 3
+  tests, test result ok, 3 passed;
+  running 0 tests, test result ok, 0
+  passed; running 24 tests, test result
+  ok, 24 passed; running 20 tests, test
+  result ok, 20 passed; running 0 tests,
+  test result ok, 0 passed; TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0,
+  SCAN_EXIT=0, the whole-tree scan at 21
+  of 21 files with the planted control
+  failing as designed, control U+2014=1
+  and U+2013=1, totals 0 and 0), 47
+  tests passing in the 3 library, 24
+  judgment, 20 registry split, and the
+  head gate's full test lines stand
+  banked at the standing head gate's log
+  in the same figures (VL-299). The
+  census stands at CENSUS47: ALL OK
+  (census47_l1.log): the base tree's 21
+  blobs recomputed against the
+  extraction with bad none, the diff
+  against Round 46's base tree standing
+  at CONTRACT.md and README.md only, the
+  flighttape pin tree at 50 blobs
+  (afd4d7d1) with its commit tree
+  matching, the oracle tree 74394802 at
+  24 blobs re-verified against commit
+  d62e5dc with its blobs recomputed
+  against the saved census with bad
+  none, and storefront item 3 verified
+  in its three homes (VL-302). The pin
+  suite stands at 241 passing across 19
+  test-result lines, 0 failed
+  (pin_summary_l1.txt, from
+  pin_suite_l1.log at exit 0). The
+  judgment battery stands at BATTERY28:
+  25 of 25 cells pass
+  (pre/battery47_results.txt,
+  byte-identical to its launch's stdout
+  bank battery47_stdout.txt whole) and
+  the walk at WALK13: 10 of 10 cells
+  pass (pre/walk47_results.txt,
+  byte-identical to walk47_stdout.txt
+  whole), both against the chain binary
+  (VL-301). The probe before the fresh
+  surface's driver stands at PROBE47: 18
+  of 18 derivations agree, 0 diverge
+  (probe47_stdout.txt, its verdict line
+  in its banked form reading "PROBE47:
+  18 of 18 derivations agree, 0 diverge
+  []"), its launch's status banked at
+  probe47_status.txt (start 23:02:59Z,
+  probe47 exit 0, done 23:05:47Z), and
+  the cell contract stood as proposed
+  with no correction.
+- VL-299. The gate at the base and head
+  trees, run locally in the VL-119 form
+  as this round's stated fallback. The
+  codespace route stands dead: the
+  original lane's creates for a new
+  touchstone-build codespace stand
+  refused on the fleet cap at fourteen
+  attempts across two retry-loop runs
+  (cs_create47_attempts.log: attempts 1
+  to 4 on 2026-11-30 from 22:02:47Z to
+  22:24:07Z and attempts 1 to 10 from
+  22:25:42Z to 23:29:42Z, every refusal
+  HTTP 400, too many codespaces running,
+  the two standing Available machines
+  being other seats' machines, neither
+  touched), and codespaces now stand
+  blocked account-wide on an HTTP 402
+  billing disallowance, this completion
+  lane's one probe attempt standing
+  refused in that form
+  (cs_probe_completion47.txt:
+  2026-12-01T22:34:33Z, HTTP 402, out of
+  monthly free usage or over budget,
+  exit 1, no codespace created). The
+  gate therefore runs locally at both
+  trees in the VL-119 form, the full
+  test lines banked at both trees, under
+  the build slot with the compiler's
+  temp directory and target directories
+  under this lane's scratch from the
+  start, so no stage touches the /tmp
+  tmpfs, and the merge verdict stands on
+  hosted green on the exact head under
+  the fleet's Actions-first rule. The
+  base chain stands at one launch:
+  launch 1 launched at 22:34:57Z on
+  2026-12-01 at the completion lane's
+  hand, queued on the build slot behind
+  other lanes' holds for about two and a
+  half minutes, acquired the slot at
+  22:37:20Z, probe open at attempt 0 at
+  22:37:30Z, and ran whole, its stage
+  exits standing in chain47_status.txt:
+  verify_base exit 0 at 22:37:50Z (the
+  base checkout blob-verified against
+  tree cf084b65, 21 blobs, bad none,
+  extra none, verify_base_l1.log),
+  build_base exit 0 at 22:45:52Z
+  (build_base_l1.log), gate_base done at
+  22:50:05Z (gate_base_launch1.log, in
+  VL-298's figures), the chain binary
+  hashed at 22:50:06Z
+  (chain_binary_l1.sha256, sha256
+  f7160436c89207744d8954d304ee021b891a673a58e8d8465a4c0df06da7238a),
+  census exit 0 at 22:50:25Z
+  (census47_l1.log, CENSUS47: ALL OK),
+  pin suite exit 0 at 23:01:17Z
+  (pin_suite_l1.log and
+  pin_summary_l1.txt), and the chain
+  done at 23:01:18Z on the status bank's
+  own chain-done line. The head gate
+  stands at two launches: launch 1,
+  launched at 23:21:00Z on 2026-12-01 on
+  the closure as first staged
+  (stage_closure, staging run 1), queued
+  on the build slot behind other lanes'
+  holds for about six minutes, acquired
+  the slot at 23:26:56Z, probe open at
+  attempt 0 at 23:27:01Z, and finished
+  at 23:35:10Z, passing whole in
+  VL-298's figures
+  (gate_head_launch1.log, its blob check
+  standing first in the log: the head
+  checkout at 21 files, bad none, extra
+  none, VERIFY_EXIT=0); and launch 2,
+  launched on the closure as completed
+  (staging run 2), standing as the
+  standing launch at the pushes, its
+  figures standing in its banks
+  (gate_head_launch2.log and
+  gate_head_launch2_driver.log) and its
+  queue standing in VL-302's weather in
+  the form the weather rule requires,
+  the launches standing in
+  gate_head47_status.txt. Each launch's
+  staging stands re-verified against the
+  pushed trees in VL-302's account. The
+  gate banks the round leaves stand
+  named here whole: chain47_status.txt,
+  chain47_launch1_driver.log,
+  verify_base_l1.log, build_base_l1.log,
+  gate_base_launch1.log,
+  chain_binary_l1.sha256,
+  census47_l1.log, pin_suite_l1.log,
+  pin_summary_l1.txt,
+  gate_head47_status.txt,
+  gate_head_launch1.log,
+  gate_head_launch1_driver.log,
+  gate_head_launch2.log,
+  gate_head_launch2_driver.log,
+  cs_create47_attempts.log,
+  cs_create_loop_out.log,
+  cs_create_loop_out2.log, and
+  cs_probe_completion47.txt; the probe
+  and measurement banks stand named in
+  VL-298 and VL-301. Staging stands
+  verified in the staging script's own
+  asserts (STAGE47 OK: the base CONTRACT
+  a byte prefix of both staged
+  CONTRACTs, VL-297 beginning on its own
+  line directly after the base text's
+  final byte, the closure README's
+  removal confined to the rounds line
+  and one blank line) and by each head
+  gate launch's blob check of the
+  assembled head checkout before it ran
+  (21 files, bad none, extra none).
+- VL-300. Fresh surface work, proposed
+  in the lane record before it ran.
+  ORDERFORMS47, the judged list's own
+  order in the recorded triple: the
+  surface the name-correspondence round
+  walked past, since NAMEFORMS46 celled
+  which names a result carries against
+  the list its experiment judges, every
+  cell at the one judged order, while no
+  round celled the judged list's
+  sequence itself, the order in which
+  its entries stand, and what that order
+  does to the closed line; KEYFORMS42
+  celled the order of keys within the
+  argument objects, a different thing,
+  the judged list standing as a
+  sequence, not an object, and its
+  entries' order standing as the one
+  ordering the suggestion rule consumes,
+  VL-192's ground covering the open's
+  membership and uniqueness checks on
+  the list and STRFORMS43 the names'
+  spellings. The derivation stands read
+  from the shipped source in both arms
+  before any cell ran: the suggestion
+  rule (the oracle's suggested_verdict
+  at verdictloop/registry.py; the port's
+  suggested_verdict at src/registry.rs)
+  walks the opened judged list in its
+  own order, appending each regressed
+  name to regressed and each absent name
+  to unmeasured as it meets them, and
+  the suggestion stands keep on no
+  regressed names, rerun on one, kill on
+  two or more, a pure count in which
+  order plays no part; the triple
+  (suggested, regressed, unmeasured)
+  stands recorded on the closed line at
+  the close, and the fold re-derives it
+  and compares the recorded lists as
+  ordered lists (the port's recorded
+  tuple against its found tuple; the
+  oracle's fold in the same form), so a
+  closed line whose lists stood in any
+  other order than the judged order
+  would convict at the check; both arms
+  therefore record the two lists in
+  judged-list order exactly, permuting
+  the judged list, the same names with
+  the same directions over the same
+  baseline and the same result,
+  permuting the recorded lists to the
+  permutation and leaving the suggestion
+  standing where the count puts it; the
+  quotient-overflow crash class named in
+  VL-283 stands outside this claim on
+  its own ground, as in VL-294, and no
+  cell in this selection carries a value
+  of that class. Eighteen cells on twin
+  fresh directories, enumerated from the
+  cell table itself
+  (cells47_fragment.py), every cell
+  opening the same sound experiment
+  (baseline measures cost 100, rescue
+  80, pace 50; judged cost lower, rescue
+  higher, pace lower; the four-name
+  cells' opening adding tempo at 200
+  judged lower) unless the cell states
+  its own opening, and every cell
+  executing its close unless the cell
+  states its boundary at the open:
+  of-reg-pair (judged in the standard
+  order; cost and rescue regress; the
+  recorded regressed list in judged
+  order, kill); of-reg-pair-rev (the
+  judged list reversed; the same result;
+  the recorded list reversed with it);
+  of-reg-pair-swap (the judged list
+  standing rescue, pace, cost; the same
+  result; the unmoved pace skipped in
+  place in the recorded list);
+  of-unm-pair (the result carrying cost
+  alone; unmeasured in judged order);
+  of-unm-pair-rev (the judged list
+  reversed; unmeasured reversed with
+  it); of-mixed-single (one regressed
+  and one unmeasured name, each list a
+  singleton and order-free, the
+  control); of-mixed-two-two (four
+  judged names; two regress and two
+  stand unmeasured, each list in judged
+  order); of-mixed-two-two-rev (the four
+  judged names reversed; both lists
+  reversed with them); of-interleave
+  (the regressed name standing between
+  the two unmeasured names in the judged
+  list; unmeasured in judged order
+  around it); of-interleave-rev (the
+  interleaving under a permuted judged
+  list); of-all-regress-rev (all three
+  regress under the reversed list; the
+  recorded list the full reversal);
+  of-all-regress-perm (all four regress
+  under a permuted list; the recorded
+  list in that permutation);
+  of-unm-three (the result carrying a
+  surplus name alone; unmeasured the
+  whole judged list in its order);
+  of-unm-three-rev (the same under the
+  reversed list); of-single (a one-entry
+  judged list, its name omitted, the
+  one-entry boundary); of-empty-judged
+  (a zero-entry judged list, the zero
+  boundary; the oracle refuses the open,
+  "judged is not a non-empty list" at
+  exit 1, verified at this hand before
+  the probe and banked at
+  oracle_check47.txt, and the cell
+  stands refused at every step with its
+  snapshots unchanged); of-mismatch-rev
+  (the close offered at kill against the
+  recorded keep under the reversed list,
+  then a show, a list, and a check); and
+  of-restore-rev (a first result
+  omitting a name, a second carrying
+  every judged name unmoved, the close
+  resting on the second under the
+  reversed list, both recorded lists
+  empty). The boundary classes stand
+  celled at their boundaries: zero, one,
+  two, three, and four names in each
+  recorded list; the interleaving of the
+  two lists along the judged sequence;
+  and the full permutations at three and
+  four names. Every derivation stands
+  probed against this round's chain
+  binary and oracle extraction before
+  the driver ran (PROBE47,
+  probe47_stdout.txt) at 18 of 18
+  derivations agree with no divergence
+  and no cell-contract correction, and
+  the driver (pre/orderforms47.py) cells
+  exactly what the probe probed, its
+  cell table imported from the probe's
+  own. The agreement predicate is byte
+  equality of the exit code, stdout,
+  stderr, and the whole resulting
+  directory snapshot, with registry
+  bytes and any stream carrying a closed
+  line compared under the VL-96 cut
+  taken up in the cell definitions from
+  the start, in the standing Round 16
+  form; the result stands ORDERFORMS47:
+  18 of 18 cells agree
+  (pre/orderforms47_results.txt,
+  byte-identical to its launch's stdout
+  bank whole, orderforms47_stdout.txt,
+  the bank opened fresh at the run), its
+  seventeen executing closes measuring
+  the same close posture the earlier
+  surfaces measured and its one refused
+  cell standing refused at every step.
+  The cut property stands scoped to
+  these cells' selection: no cell
+  configures a judge, so every close
+  that executes lands in one of the two
+  not_consulted bands and no other
+  judgment span can stand in any
+  compared byte. The selection stands
+  scoped to the judged list's sequence:
+  the names a result carries on
+  NAMEFORMS46's ground, the spellings of
+  the names themselves on STRFORMS43's
+  ground, the open's membership and
+  uniqueness checks on VL-192's ground,
+  and the order of keys within the
+  argument objects on KEYFORMS42's
+  ground.
+- VL-301. Measurements against the chain
+  binary, one launch whole (23:08:32Z to
+  23:15:32Z on 2026-12-01,
+  measure47_status.txt): battery47 exit
+  0 (BATTERY28: 25 of 25 cells pass),
+  walk47 exit 0 (WALK13: 10 of 10 cells
+  pass), and orderforms47 exit 0
+  (ORDERFORMS47: 18 of 18 cells agree).
+  The three results banks
+  (pre/battery47_results.txt,
+  pre/walk47_results.txt,
+  pre/orderforms47_results.txt) stand
+  byte-identical to their launch's
+  stdout banks (battery47_stdout.txt,
+  walk47_stdout.txt,
+  orderforms47_stdout.txt) whole,
+  verified by byte comparison at this
+  hand; each driver opens its results
+  bank fresh at its run, so no bank
+  carries an earlier launch's output
+  appended. The measurement launch ran
+  on the chain binary sha256
+  f7160436c89207744d8954d304ee021b891a673a58e8d8465a4c0df06da7238a
+  (chain_binary_l1.sha256; the binary
+  copied to cs-bin/touchstone for the
+  drivers' contracted path and verified
+  byte-identical by its hash at this
+  hand) and the oracle extraction under
+  this lane's scratch, and it took no
+  build slot, standing outside the gate
+  chains' queues.
