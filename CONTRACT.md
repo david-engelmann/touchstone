@@ -19485,3 +19485,110 @@ is the behavioral spec.
   than the closure's own. The three
   reviews and the merge stand as the
   owner's acts from here.
+- VL-309. Closure completion, standing
+  as the first accounting amendment. The
+  original lane stood silent from
+  2026-12-02T05:14Z, its last bank the
+  head gate's standing launch completed
+  at that instant
+  (gate_head48_status.txt), with the
+  round measured and staged but
+  unpushed. The owner verified at
+  2026-12-02T10:52Z that no branch
+  refine/vl-round48 stood on the remote
+  and no PR stood open, and seated this
+  completion lane, which carries the
+  round from the banked record; the
+  seating and the silence stand here and
+  in the body, VL-308's accounts
+  standing scoped to its own shipping as
+  its final sentence states. The pushes
+  stand at three at this hand, each
+  through the scratch's surrogate over
+  the Git Data API with the complete
+  file list and each verified by
+  branch-ref and commit-chain read-back
+  immediately: the branch
+  refine/vl-round48 created at main's
+  head abb95ab9; the slice 4aa1df3a
+  (tree 7161898e) carrying CONTRACT.md
+  alone; the closure 5b9430b7 (tree
+  ec97ecca) carrying CONTRACT.md alone;
+  and this amendment carrying
+  CONTRACT.md alone, its commit standing
+  in the body's Head bullet. The pushed
+  trees of the slice and the closure
+  stand asserted equal to their staged
+  trees blob for blob
+  (assert_trees48.py, TREES48: ALL OK,
+  21 blobs each, mismatches none), and
+  this amendment's tree stands asserted
+  in the same form at its push, its
+  result standing in the gate report.
+  The survival check stood fresh before
+  the pushes (survival48.py, run at the
+  completion lane's hand): main's head
+  at abb95ab9, the staged head tree
+  differing from main's tree in exactly
+  CONTRACT.md. Step 0 at the slice head:
+  the Trunk note 7343423373 at 403 chars
+  in its waiting form at both polls; the
+  shell 7343428046 settled at 11,157
+  chars, Merge Risk Minimal, its labeled
+  Run ID line reading
+  60b52362-ba19-42b5-b736-d497d1e02113;
+  no review and no review comment at the
+  head; CodeRabbit's summary append
+  standing on the body at 462 chars,
+  banked whole at pr90_append_s1.txt,
+  the posted body a strict prefix of the
+  banked body read; seven check runs
+  completed, every one success. Step 0
+  at the closure head: the Trunk note at
+  403 chars at both polls; the shell
+  re-rendered at 13,859 chars at both
+  polls byte-identical, carrying two
+  labeled Run ID lines (this head's
+  49558714-15dd-4126-9158-e3e863467458
+  and the slice head's
+  60b52362-ba19-42b5-b736-d497d1e02113)
+  and the review-limit block banked
+  whole at pr90_ratelimit_c2_block.txt
+  (2,688 chars, the free OSS reviews
+  standing used up in the block's own
+  words), Merge Risk Minimal; no review
+  and no review comment at the head, and
+  no actionable comment standing
+  generated in the shell's own
+  recent-review status, so no finding
+  stands to disposition at either head
+  and none stands dismissed; the body
+  reads standing at 19,795 chars at both
+  polls with the slice form and its
+  append standing; seven check runs
+  completed (gate twice success, Analyze
+  actions, python, and rust success,
+  CodeQL success, CodeRabbit neutral).
+  The head gate stands at three
+  launches: launches 1 and 2 as VL-305
+  records on the closure's stagings, and
+  launch 3 on this amendment's staging,
+  standing at the gate as this item
+  ships, its queue and figures standing
+  in gate_head48_status.txt and
+  gate_head_launch3.log as they complete
+  and in the body's Verified block at
+  the final head. The one /trunk merge
+  comment stands to be posted at the
+  gate by this completion lane, its id
+  standing in the gate report. The
+  accounts in this item stand scoped to
+  this item's own text: step 0 at this
+  amendment's own head, which cannot
+  stand in this item as it ships at that
+  head, stands charged to Round 49's
+  read-back under the standing remedy,
+  and no account stands here of any head
+  later than this amendment's own. The
+  three reviews and the merge stand as
+  the owner's acts from here.
