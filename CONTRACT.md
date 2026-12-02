@@ -18630,16 +18630,24 @@ is the behavioral spec.
   (gate_head_launch1.log, its blob check
   standing first in the log: the head
   checkout at 21 files, bad none, extra
-  none, VERIFY_EXIT=0); and launch 2,
-  launched on the closure as completed
-  (staging run 2), standing as the
-  standing launch at the pushes, its
-  figures standing in its banks
-  (gate_head_launch2.log and
-  gate_head_launch2_driver.log) and its
-  queue standing in VL-302's weather in
-  the form the weather rule requires,
-  the launches standing in
+  none, VERIFY_EXIT=0); launch 2,
+  launched at 23:39:42Z on 2026-12-01 on
+  the closure as completed (staging run
+  2), queued on the build slot for about
+  one second, acquired the slot at
+  23:39:43Z, probe open at attempt 0 at
+  23:39:48Z, and finished at 23:43:16Z,
+  passing whole in VL-298's figures
+  (gate_head_launch2.log, its blob check
+  standing first in the log in launch
+  1's form); and launch 3, launched on
+  the first accounting amendment
+  (stage_a1), standing at the gate as
+  that amendment ships, its figures
+  standing in its banks
+  (gate_head_launch3.log and
+  gate_head_launch3_driver.log), the
+  launches standing in
   gate_head47_status.txt. Each launch's
   staging stands re-verified against the
   pushed trees in VL-302's account. The
@@ -18656,6 +18664,8 @@ is the behavioral spec.
   gate_head_launch1_driver.log,
   gate_head_launch2.log,
   gate_head_launch2_driver.log,
+  gate_head_launch3.log,
+  gate_head_launch3_driver.log,
   cs_create47_attempts.log,
   cs_create_loop_out.log,
   cs_create_loop_out2.log, and
@@ -18803,10 +18813,14 @@ is the behavioral spec.
   reversed list, both recorded lists
   empty). The boundary classes stand
   celled at their boundaries: zero, one,
-  two, three, and four names in each
-  recorded list; the interleaving of the
-  two lists along the judged sequence;
-  and the full permutations at three and
+  two, three, and four names in the
+  recorded regressed list and zero, one,
+  two, and three names in the recorded
+  unmeasured list, the four-unmeasured
+  shape standing uncelled in this
+  selection; the interleaving of the two
+  lists along the judged sequence; and
+  the full permutations at three and
   four names. Every derivation stands
   probed against this round's chain
   binary and oracle extraction before
@@ -18923,18 +18937,52 @@ is the behavioral spec.
   verdict standing on hosted green on
   the exact head. Step 0 at the slice
   head stands in the gate report at this
-  hand; step 0 at this closure's own
-  head cannot stand in the item that
-  ships at that head and rides into the
-  completion of this round's record and
-  Round 48's read-back under the
-  standing remedy, stated here in the
-  remedy's standing form. The weather of
-  the round: the original lane's
-  codespace creates stood refused on the
-  fleet cap at fourteen attempts across
-  two retry-loop runs on 2026-11-30
-  (22:02:47Z to 23:29:42Z,
+  hand. Step 0 at this closure's own
+  head, which could not stand in this
+  item as it shipped at that head,
+  stands completed here under the
+  standing remedy: the shell banked
+  whole at three forms under the
+  distinct-filename rule
+  (pr88_shell_closure_v1.md at 5,210
+  bytes edited 2026-12-01T23:51:35Z,
+  pr88_shell_closure_v2.md at 9,631
+  bytes edited 23:53:33Z, and
+  pr88_shell_closure_v3.md at 10,523
+  bytes edited 23:53:41Z, Merge Risk
+  Low), the review standing COMMENTED
+  (6142331994, submitted
+  2026-12-01T23:53:36Z at this head)
+  with one Minor review comment
+  (4762731053), the finding standing
+  valid against the banks and repaired
+  at this amendment confined to its
+  scope (VL-300's boundary sentence now
+  states the recorded unmeasured list's
+  celled boundaries at zero, one, two,
+  and three names, the four-unmeasured
+  shape standing uncelled in the
+  selection, where the item's first form
+  claimed four names in each recorded
+  list against cells that carry at most
+  three unmeasured names), and
+  CodeRabbit's summary standing appended
+  to the body at this head in fact (the
+  posted body a strict prefix of the
+  banked body read, body_read_closure.md
+  at 28,180 bytes against the posted
+  27,575 characters, the append at 605
+  characters). This first accounting
+  amendment stands pushed carrying
+  CONTRACT.md alone, its commit standing
+  in the body's Head bullet, and step 0
+  at its own head rides into Round 48's
+  read-back under the same remedy. The
+  weather of the round: the original
+  lane's codespace creates stood refused
+  on the fleet cap at fourteen attempts
+  across two retry-loop runs on
+  2026-11-30 (22:02:47Z to 23:29:42Z,
   cs_create47_attempts.log), the two
   standing Available machines being
   other seats' and neither touched, and
@@ -18956,9 +19004,13 @@ is the behavioral spec.
   six minutes to its slot at 23:26:56Z
   and ran whole; launch 2, the standing
   launch on the closure as completed,
-  stands at the gate as this item ships
-  and its queue cannot yet be stated in
-  figures, standing in
+  queued about one second from its
+  launch at 23:39:42Z to its slot at
+  23:39:43Z and ran whole (VL-299); and
+  head gate launch 3, launched on the
+  first accounting amendment, stands at
+  the gate as this completion ships, its
+  queue standing in
   gate_head47_status.txt as it
   completes. The probe launch and the
   measurement launch took no build slot
@@ -18997,12 +19049,14 @@ is the behavioral spec.
   stand scoped to this item's own text:
   the pushes and weather it states stand
   as they stood at its shipping, step 0
-  at this head and the standing head
-  gate launch's completed figures stand
-  in the completion of this round's
-  record and in Round 48's read-back
+  at the closure's own head and the
+  standing head gate launch's completed
+  figures stand completed in this item
+  at the first accounting amendment,
+  step 0 at the amendment's own head
+  stands charged to Round 48's read-back
   under the standing remedy, and no
   account stands here of any head later
-  than this closure's own. The three
+  than the amendment's own. The three
   reviews and the merge stand as the
   owner's acts from here.
