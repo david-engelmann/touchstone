@@ -19372,3 +19372,116 @@ is the behavioral spec.
   The surface's probe stands in VL-304
   at PROBE48: 28 of 28 derivations
   agree.
+- VL-308. Closure of the round. The
+  pushes stand at two at this hand, each
+  through the scratch's surrogate over
+  the Git Data API with the complete
+  file list and each verified by
+  branch-ref and commit-chain read-back
+  immediately: the branch
+  refine/vl-round48 created at main's
+  head abb95ab9; the slice pushed
+  carrying CONTRACT.md alone; and the
+  closure pushed carrying CONTRACT.md
+  alone, its commit standing in the
+  body's Head bullet. The pushed trees
+  stand asserted equal to their staged
+  trees blob for blob
+  (assert_trees48.py, TREES48: ALL OK).
+  The survival check stood fresh before
+  the pushes (survival48.py): main's
+  head at abb95ab9, the staged head tree
+  differing from main's tree in exactly
+  CONTRACT.md. The CONTRACT records 48
+  of 100 with this round; no README
+  change stands in the round, the rounds
+  line standing absent on main as Round
+  47 left it and not reintroduced. The
+  gate posture of the round stands as
+  VL-305 records: the codespace route
+  refused on the HTTP 402 billing
+  disallowance at this lane's one probe,
+  the gate run locally in the VL-119
+  form as the round's stated fallback,
+  and the merge verdict standing on
+  hosted green on the exact head. Step 0
+  at the slice head stands in the gate
+  report at this hand. Step 0 at this
+  closure's own head, which cannot stand
+  in this item as it ships at that head,
+  stands charged to Round 49's read-back
+  under the standing remedy, and the
+  standing head gate launch's queue,
+  which cannot yet be stated as this
+  item ships, stands completed in the
+  body's Verified block at the final
+  head. The weather of the round: the
+  base chain's launch 1, launched at
+  02:25Z on 2026-12-02, queued on the
+  build slot behind two other lanes'
+  holds for about seventy-one minutes
+  and died in the daemon restart at
+  about 03:36Z before acquiring the slot
+  and before any chain bank was written,
+  its driver log standing at 0 bytes,
+  the event banked at
+  restart_note48.txt; launch 2,
+  relaunched at 03:37:28Z, queued about
+  fifteen minutes behind a post-restart
+  gate to its slot at 03:52:44Z and ran
+  whole to 04:03:24Z (VL-305). The head
+  gate's launch 1, on the closure as
+  first staged, stands in VL-305; launch
+  2, the standing launch on the closure
+  as completed, stands at the gate as
+  this closure ships, its queue standing
+  in gate_head48_status.txt as it
+  completes and in the body's Verified
+  block. The probe launches and the
+  measurement launch took no build slot
+  and ran at their calling (VL-304,
+  VL-306, VL-307). The daemon restart at
+  about 03:36Z on 2026-12-02 crossed the
+  round's first chain launch as stated
+  above; the build slot's holds across
+  the queues stand unattributed in the
+  status banks beyond the holders the
+  lane record names, and no other lane's
+  process was signaled or disturbed at
+  any point. The round's negatives stand
+  here in full: no codespace was
+  created, started, stopped, or touched
+  in this round, the one probe refused
+  at its create; no source file stands
+  changed, the slice and the closure
+  each carrying CONTRACT.md alone; the
+  codespace gate stands unrun and is
+  stated as unrun wherever this round's
+  texts name the gate, the local gate
+  standing as the stated fallback and
+  not as a codespace gate; JUDGECONF48's
+  cells configure judges only in the
+  surface's own scripted forms, and no
+  live model was called in any cell of
+  any surface; and nothing unrun stands
+  stated as passed in any item. Item 3
+  stands PASSING, verified again in its
+  three homes at this round's base (the
+  repository description, README line 3,
+  and the Cargo.toml description field,
+  byte for byte equal at 163 characters,
+  standing in the census at CENSUS48:
+  ALL OK), not repaired. The accounts in
+  this item stand scoped to this item's
+  own text: the pushes and weather it
+  states stand as they stood at its
+  shipping, step 0 at the closure's own
+  head stands charged to Round 49's
+  read-back under the standing remedy,
+  the standing head gate launch's
+  completed figures stand completed in
+  the body's Verified block, and no
+  account stands here of any head later
+  than the closure's own. The three
+  reviews and the merge stand as the
+  owner's acts from here.
