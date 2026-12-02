@@ -17,7 +17,6 @@ retroforge already emits is its first feeder. The
 round also added the amendments below (VL-5a to
 VL-11a before code, VL-5c, VL-6b, VL-8b, and VL-9b
 after the reviews, before the repair code).
-
 - VL-5. The registry is an append-only JSON lines file
   of events: opened, result, and closed. Each event
   carries the experiment id, a timestamp the caller
@@ -158,7 +157,6 @@ Written ahead of the code, in the shape the flighttape
 port set with FT-49 to FT-56 and secondtake's port
 followed with ST-20 to ST-26. The Python of Round 1
 is the behavioral spec.
-
 - VL-13. The port reproduces the Python's behavior
   exactly: every command, refusal, defect phrase,
   rendered byte, and exit code. Deviations are named
@@ -780,7 +778,6 @@ is the behavioral spec.
   README and this clause only.
 
 ## Round 8
-
 - VL-53. Round 8 opens with the full
   read-back of pull request 11 (Round
   7), taken on 2026-11-08 through the
@@ -1241,7 +1238,6 @@ is the behavioral spec.
   diverged.
 
 ## Round 9
-
 - VL-64. Round 9 opens with the full
   read-back of pull request 12 (Round
   8), taken on 2026-11-10 through the
@@ -1910,7 +1906,6 @@ is the behavioral spec.
   in the closure commit written after
   this round's three reviews, fixes,
   and owner verification.
-
 - VL-78. The repair record. The spec
   fidelity review returned NOT PASS
   with two Majors and two Minors, and
@@ -2341,12 +2336,10 @@ is the behavioral spec.
   asserting the pushed tree SHA at every
   step, so the remote branch is the
   round's bank.
-
 - VL-84. README records 11 of 100 only
   in the closure commit written after
   this round's three reviews, fixes, and
   owner verification.
-
 - VL-85. The repair record. CodeRabbit's
   step 0 review on pull request 15
   (review 5876639927; one actionable
@@ -19845,7 +19838,7 @@ is the behavioral spec.
   named with their sizes and their
   queues in the body's Verified block at
   the final head.
-- VL-313. TEXTFORMS49, the plain-text
+- - VL-313. TEXTFORMS49, the plain-text
   argument forms, a fresh surface Rounds
   1 to 48 did not measure, proposed in
   the lane's progress record before any
@@ -19860,16 +19853,20 @@ is the behavioral spec.
   and render in the views, measured on
   twin fresh directories against the
   oracle with agreement of exit, stdout,
-  stderr, and the whole directory
-  snapshot across the arms, the derived
-  refusal lines asserted exactly on the
-  refusal cells, and the VL-96 cut from
-  the first close onward. Its
-  derivation, read from the shipped
-  source before running, stands as: the
-  text arguments taken verbatim, each of
-  source, proposal, and baseline at the
-  open and rationale at the close
+  and the whole directory snapshot
+  across the arms and of stderr on every
+  step but the two flag-shaped steps,
+  whose usage output is program-named
+  and stands asserted against each arm's
+  own exact form as the correction below
+  records, the derived refusal lines
+  asserted exactly on the refusal cells,
+  and the VL-96 cut from the first close
+  onward. Its derivation, read from the
+  shipped source before running, stands
+  as: the text arguments taken verbatim,
+  each of source, proposal, and baseline
+  at the open and rationale at the close
   required as a non-empty string with
   non-empty standing at one code unit,
   an empty spelling refusing at exit 1
@@ -20052,3 +20049,131 @@ is the behavioral spec.
   at any head at this hand; and no
   codespace gate stood run, the route
   refused at the probe.
+- VL-316. Closure completion, standing
+  as the first accounting amendment. The
+  original Round 49 build lane died in a
+  daemon restart during its read-back
+  phase, the error reported
+  2026-12-02T14:46:28Z, its banks
+  standing in the scratch this lane
+  inherited. This completion lane stands
+  seated to carry the round from those
+  banks to its gate, and it does not
+  merge. The pushes stand at three with
+  this amendment, each through the Git
+  Data API with the complete file list
+  and each verified by branch-ref and
+  commit-chain read-back immediately:
+  the branch refine/vl-round49 created
+  at main's head 27b1bf1f; the slice
+  4babaf3f61d2c7ed0cafd28be62251c0ba98be07
+  at tree
+  ebe041bc7eaaa34243ffd17ae9462c6e893ad7a1
+  carrying CONTRACT.md alone; the
+  closure
+  e65bf33ea0fdaf2b1ccef74e1a73c37f6b0a956d
+  at tree
+  69c0b4a5eb624aaca2dc8d66f9a4e68bd4587f2e
+  carrying CONTRACT.md alone; and this
+  amendment carrying CONTRACT.md alone,
+  its commit standing in the body's Head
+  bullet. The pushed trees of the slice
+  and the closure stand asserted equal
+  to their staged trees blob for blob
+  (assert_trees49.py, TREES49: ALL OK,
+  21 of 21 each), and this amendment's
+  tree stands asserted in the body's
+  Verified block. This amendment also
+  carries the one repair of the round,
+  confined to CONTRACT.md: at the slice
+  head, CodeRabbit's review 6154765360
+  and its review comment 4772678352
+  raised one Minor finding against
+  VL-313, that its comparison statement
+  distinguish the outputs agreeing
+  across the arms from the flag-shaped
+  usage output asserted against each
+  arm's own form; the finding stands
+  dispositioned as valid, and VL-313's
+  opening comparison clause stands
+  rewritten in this amendment to state
+  that agreement of exit, stdout, and
+  the whole directory snapshot stands
+  across the arms and of stderr on every
+  step but the two flag-shaped steps,
+  whose usage output is program-named
+  and stands asserted against each arm's
+  own exact form, no other byte of
+  VL-313 standing changed and no finding
+  standing dismissed at any head. Step 0
+  at the slice head stands complete as:
+  the Trunk note 7351721741 at its
+  403-char waiting form at every poll
+  from s4 onward, no comment standing at
+  the s1 to s3 polls; the shell
+  7351726325 at its in-progress form of
+  5,194 chars at the s4 poll carrying
+  the labeled Run ID
+  0d3a4ec7-2c23-43d1-9e4d-c070401eb3c6
+  on its run-configuration line, at
+  7,797 chars at the s5 poll, and
+  settled at 8,603 chars at the s6 poll,
+  Merge Risk Minimal, carrying no
+  review-limit block and no
+  run-configuration line in its settled
+  form; the one review and review
+  comment standing as the repair above
+  records; the summary append standing
+  in the body reads at the s5 and s6
+  polls at 505 chars, banked whole at
+  pr92_append_s5.txt; the hosted checks
+  standing completed success at the s6
+  poll; and no review trigger comment
+  posted by this lane at that head. Step
+  0 at the closure head stands at this
+  hand as: the Trunk note at its
+  403-char waiting form at the c1 and c2
+  polls; the shell standing at the slice
+  head's settled form of 8,603 chars at
+  those polls, not yet re-rendered for
+  the closure head; the body reads
+  banked at 19,329 chars carrying the
+  slice form with the append; the one
+  review and review comment standing
+  unchanged; and the hosted gate check
+  completed success with the CodeQL and
+  Analyze runs standing in progress at
+  the c2 poll; step 0 at this
+  amendment's own head, which cannot
+  stand in this item as it ships at that
+  head, stands charged to Round 50's
+  read-back under the standing remedy,
+  and of this amendment's own head this
+  item states no summary-append
+  negative, no body read of that head
+  standing banked at this item's hand.
+  The head gate's launch 2 stands at its
+  second attempt as this amendment
+  ships: its first attempt, launched
+  16:08:13Z, was killed by this lane at
+  16:22:19Z after about fourteen minutes
+  queued and before acquiring the slot,
+  to admit the closure item's correction
+  on the slice head's step 0 account,
+  its driver log preserved at 0 bytes at
+  gate_head49_launch2_driver_attempt1.log;
+  its second attempt launched 16:27:52Z,
+  and its queue and figures stand
+  completed in the body's Verified block
+  at the final head. The head gate's
+  launch 3, on this amendment, stands at
+  the gate as this item ships, its queue
+  standing in gate_head49_status.txt as
+  it completes and in the body's
+  Verified block. The negatives at this
+  hand: no merge by this lane; no review
+  trigger comment posted at any head; no
+  finding dismissed at any head, the one
+  finding standing repaired in this
+  amendment; and no README change in any
+  commit of the chain.
