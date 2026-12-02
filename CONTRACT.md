@@ -19946,3 +19946,109 @@ is the behavioral spec.
   first run, and PROBE49-TEXTFORMS 24 of
   24 at the corrected re-run, the
   correction standing at VL-313.
+- VL-315. Closure of the round. This
+  item's account stands scoped to the
+  heads, banks, and events it names, and
+  claims no more. The pushes stand at
+  two at this hand, each through the Git
+  Data API with the complete file list
+  and each verified by branch-ref and
+  commit-chain read-back immediately:
+  the branch refine/vl-round49 created
+  at main's head 27b1bf1f; the slice
+  pushed carrying CONTRACT.md alone; and
+  the closure pushed carrying
+  CONTRACT.md alone, its commit standing
+  in the body's Head bullet. The pushed
+  trees stand asserted equal to their
+  staged trees blob for blob
+  (assert_trees49.py, TREES49: ALL OK).
+  The survival check stood fresh before
+  the pushes (survival49.py, SURVIVAL49:
+  OK): main's head at 27b1bf1f, the
+  staged head tree differing from main's
+  tree in exactly CONTRACT.md. The
+  CONTRACT records 49 of 100 with this
+  round; no README change stands in the
+  round, the rounds line standing absent
+  on main and not reintroduced. The gate
+  posture of the round stands as VL-312
+  records: the codespace route refused
+  on the HTTP 402 billing disallowance
+  at this lane's one probe, the gate run
+  locally in the VL-119 form as the
+  round's stated fallback, and the merge
+  verdict standing on hosted green on
+  the exact head. The original Round 49
+  build lane died in a daemon restart
+  during its read-back phase, the error
+  reported 2026-12-02T14:46:28Z, its
+  banks standing in this lane's scratch.
+  This completion lane stands seated to
+  carry the round from those banks to
+  its gate, and it does not merge. Step
+  0 at the slice head stands as: the
+  Trunk note 7351721741 at its 403-char
+  waiting form at every poll; the shell
+  7351726325 at its in-progress form of
+  5,194 chars at the s4 poll carrying
+  the labeled Run ID
+  0d3a4ec7-2c23-43d1-9e4d-c070401eb3c6
+  on its run-configuration line, settled
+  at 8,603 chars at the s6 poll, Merge
+  Risk Minimal, carrying no review-limit
+  block and no run-configuration line in
+  its settled form; one review
+  6154765360 with one review comment
+  4772678352 carrying one Minor finding
+  against VL-313's comparison statement,
+  that it distinguish the outputs
+  agreeing across the arms from the
+  flag-shaped usage output asserted
+  against each arm's own form, the
+  finding standing dispositioned as
+  valid at this hand with its repair
+  confined to the first accounting
+  amendment of CONTRACT.md alone and
+  accounted at VL-316; the summary
+  append standing in the body reads at
+  the s5 and s6 polls at 505 chars,
+  banked whole at pr92_append_s5.txt;
+  and no review trigger comment posted
+  by this lane at that head; step 0 at
+  this closure's own head, which cannot
+  stand in this item as it ships at that
+  head, stands charged to Round 50's
+  read-back under the standing remedy,
+  and of this closure's own head this
+  item states no summary-append
+  negative, no body read of that head
+  standing banked at this item's hand.
+  The head gate's launch 2, the standing
+  launch on the closure as completed,
+  stands at its second attempt as this
+  closure ships, its first attempt
+  killed by this lane at 16:22:19Z after
+  about fourteen minutes queued and
+  before acquiring the slot, to admit
+  this item's correction on the slice
+  head's step 0 account, its driver log
+  preserved at 0 bytes at
+  gate_head49_launch2_driver_attempt1.log
+  and the launch relaunched under the
+  same launch number, its queue standing
+  in gate_head49_status.txt as it
+  completes and in the body's Verified
+  block at the final head. The weather
+  of the round stands at VL-311 and
+  VL-312: the base chain's one launch
+  queued about five minutes, the head
+  gate's launch 1 queued about nineteen
+  minutes, and the probe and measurement
+  launches took no build slot. The
+  negatives of the round at this hand:
+  no README change; no merge by this
+  lane; no review trigger comment posted
+  at any head at this hand; and no
+  codespace gate stood run, the route
+  refused at the probe.
