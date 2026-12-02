@@ -19060,3 +19060,315 @@ is the behavioral spec.
   than the amendment's own. The three
   reviews and the merge stand as the
   owner's acts from here.
+- VL-303. Read-back of the previous
+  round, PR 88 read back whole at this
+  lane's hand: its body in its
+  post-closeout form at 35,646 chars
+  (pr88_body_readback.txt), its three
+  commits, its six issue comments banked
+  whole under per-form names, its one
+  review and one review comment banked
+  whole, its eight check runs on the
+  final head and four on the landing
+  squash banked, and the landing tree
+  banked recursive at 21 blobs. VL-302's
+  deferred amendment head step 0 account
+  stands carried in the remedy's form,
+  drift-aware: the shell's final banked
+  form stands at pr88_shell_a1_v4.md
+  (8,671 bytes, Merge Risk Low, its
+  assessment standing at the closure
+  head) and its live form as the reviews
+  read it at 8,657 chars (comment
+  7329857390); the review-limit notice
+  stands banked whole inside
+  pr88_shell_a1_v1.md (13,227 bytes);
+  the triggered review stands refused in
+  its banked form, the refusal reply
+  banked whole at
+  pr88_trigger_reply_a1.md (485 bytes)
+  standing as its own comment 7331031108
+  behind the trigger comment 7331028985;
+  the Trunk note 7329851286 stands at
+  its 113-char merged form; no review
+  and no review comment stand at the
+  amendment head; the landing squash
+  stands at abb95ab9, single parent
+  08630429, tree b2680c4b identical to
+  the final head 3c8712f9, and the
+  queue's own check run stands named
+  Trunk Merge Queue (main), completed
+  success, on the final head. The first
+  amendment-head shell poller died on a
+  credential-surrogate timeout with no
+  bank lost. The closure head's shell
+  poll budget was exhausted with the
+  shell static at its third form. The
+  gate's resolution stands in one line:
+  the local VL-119 gate green whole at
+  both trees, its banks standing in
+  gate_report47.md in the prior round's
+  scratch, the codespace route dead at
+  fourteen cap refusals in
+  cs_create47_attempts.log and one HTTP
+  402 probe at cs_probe_completion47.txt
+  (2026-12-01T22:34:33Z). The spec axis
+  returned APPROVE WITHHELD with one
+  Minor, the two poll events above,
+  which this item discharges by naming
+  them. The standards axis returned
+  APPROVE WITHHELD with three Minors:
+  the gate-bank naming without sizes,
+  the per-form comment banking
+  incomplete, and the commit count not
+  stated as a count, carried as this
+  round's charges at the gate item, the
+  banking discipline, and the closure
+  form. The red team returned APPROVE
+  with no findings, its pin suite re-run
+  standing unrun as a carried
+  limitation, killed rather than left to
+  fire unattended, its evidence standing
+  on the bank verified arithmetically.
+  The README rounds line's removal
+  stands verified on main at this
+  round's census, the line standing
+  absent from the base README whole.
+  Storefront item 3 stands PASSING,
+  verified in the census at 163 chars
+  byte-identical in its three homes.
+- VL-304. Standing regression in the
+  VL-119 form. The base gate's full test
+  lines stand banked at
+  gate_base_launch2.log: five
+  test-result lines (3 passed, 0 passed,
+  24 passed, 20 passed, 0 passed; 47
+  tests in the 3 library, 24 judgment,
+  and 20 registry split), TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0,
+  SCAN_EXIT=0, the whole-tree codepoint
+  scan at 21 of 21 files with the
+  planted control reading U+2014=1 and
+  U+2013=1 and the totals 0 and 0. The
+  census stands at CENSUS48: ALL OK
+  (census48_l2.log): main's head and
+  tree verified, 21 base blobs
+  recomputed, the diff against Round
+  47's base tree exactly CONTRACT.md and
+  README.md, the README rounds line
+  standing absent on main, the
+  flighttape pin census and the oracle
+  census whole, and storefront item 3
+  PASSING at 163 chars in its three
+  homes. The pin suite stands at 241
+  passing across 19 test-result lines, 0
+  failed (pin_summary_l2.txt, from
+  pin_suite_l2.log at exit 0). The
+  battery stands at BATTERY28: 25 of 25
+  cells pass and the walk at WALK13: 10
+  of 10 cells pass, their results banks
+  byte-identical to their stdout banks.
+  The judged-order probe stands at
+  PROBE48: 28 of 28 derivations agree, 0
+  diverge [] (probe48_stdout.txt), its
+  surface standing in VL-307.
+- VL-305. The gate at the base and head
+  trees, run locally in the VL-119 form
+  as this round's stated fallback. The
+  codespace route stands refused: this
+  lane's one start probe of a touchstone
+  codespace stood refused on the HTTP
+  402 billing disallowance at
+  2026-12-02T02:24:40Z (cs_probe48.txt,
+  376 bytes), probe exit 1, no codespace
+  created, and the gate ran locally
+  under the build slot at both trees.
+  The gate banks on disk at this item's
+  drafting stand named with their sizes:
+  cs_probe48.txt at 376 bytes;
+  chain48_launch1_driver.log at 0 bytes;
+  chain48_launch2_driver.log at 0 bytes;
+  restart_note48.txt at 392 bytes;
+  chain48_status.txt at 343 bytes;
+  verify_base_l2.log at 77 bytes;
+  build_base_l2.log at 574 bytes;
+  gate_base_launch2.log at 6,350 bytes;
+  census48_l2.log at 620 bytes;
+  pin_suite_l2.log at 17,642 bytes;
+  pin_summary_l2.txt at 4,089 bytes;
+  chain_binary_l2.sha256 at 142 bytes;
+  gate_head48_launch1_driver.log at 0
+  bytes; gate_head48_status.txt at 138
+  bytes; gate_head_launch1.log at 6,985
+  bytes. The base chain stands at two
+  launches: launch 1 died in the daemon
+  restart before acquiring the slot, and
+  launch 2 ran whole, its gate block's
+  figures standing in VL-304. The head
+  gate stands at two launches: launch 1
+  on the closure as first staged
+  (launched 04:14:33Z, slot 04:38:18Z
+  after about twenty-four minutes
+  queued, probe open at attempt 0,
+  VERIFY_EXIT=0, the same five
+  test-result lines and exits as the
+  base gate, done 04:44:36Z), and launch
+  2, the standing launch on the closure
+  as completed, whose banks stand named
+  with their sizes in the body's
+  Verified block at the final head. No
+  codespace gate stands run in this
+  round, and the local gate stands as
+  the stated fallback, not as a
+  codespace gate.
+- VL-306. Fresh surface work, proposed
+  in the lane record before it ran.
+  JUDGECONF48, the judge configuration
+  forms at the close, a fresh surface
+  Rounds 1 to 47 did not measure: every
+  judgment surface so far drives working
+  judge configurations, a working
+  scripted judge over the live transport
+  and well-formed fixture files that
+  load, and the configuration grammar
+  itself, the forms in which a judge
+  fails to be configured at all, had
+  never been celled. The derivation was
+  read from the shipped source before
+  running (the port's src/cli.rs close
+  arm and src/judge.rs): the transport
+  is built before the close runs, and no
+  model is called until the close's own
+  refusals have passed; the word live
+  names the LiveTransport over the
+  connector script in the JEV_CALL
+  environment variable, an unset or
+  empty JEV_CALL refusing before the
+  close runs; any other value loads as a
+  judgments file through
+  FixtureTransport::load before the
+  close's own refusals, its failures
+  printing their named lines at exit 1
+  with the registry standing unchanged;
+  a transport that builds is consulted
+  only on a contested close, and a
+  failed consultation records the
+  judgment unavailable with the
+  failure's reason while the close
+  lands. The surface stands at the port
+  alone in the battery's form, the
+  oracle predating the judge (its close
+  carries no --judge argument and its
+  registry no judgment handling), so no
+  twin agreement is claimed for it, the
+  same scoping the judgment band's own
+  items carry. Twenty-seven cells on
+  fresh directories seeded identically
+  (exp-a opened judged on cost lower
+  over a baseline of 100 and given a
+  resting result at 130, the suggestion
+  standing rerun; the contested verdict
+  keep, the agreeing verdict rerun),
+  each asserting the exit code, stdout,
+  stderr, and the registry bytes after
+  the close: the load failures
+  (cfg-missing, cfg-dir, cfg-empty-word,
+  cfg-not-json, cfg-empty-file,
+  cfg-no-cards, cfg-cards-object,
+  cfg-entry-missing-both,
+  cfg-entry-no-responses,
+  cfg-entry-responses-list,
+  cfg-dup-digest, cfg-card-mismatch),
+  the live configuration
+  (cfg-live-unset, cfg-live-empty,
+  cfg-live-capital, cfg-live-space), the
+  ordering cells
+  (cfg-order-missing-vs-unknown,
+  cfg-order-missing-vs-defective,
+  cfg-order-live-vs-unknown,
+  cfg-order-loadable-vs-unknown), the
+  consultation cells
+  (cfg-agree-bad-fixture,
+  cfg-agree-missing-script,
+  cfg-contested-missing-script,
+  cfg-empty-cards-contested,
+  cfg-other-card-contested,
+  cfg-missing-kind), and the parse cell
+  (cfg-judge-on-result, the judge
+  argument refused on a result command
+  at exit 2). Every derivation stood
+  probed at this lane's hand before the
+  driver was written (PROBE48-JUDGECONF,
+  probe_judgeconf48_stdout.txt): the
+  probe's first run stood at 25 of 27
+  derivations hold with two derivation
+  misses in this lane's expectations
+  (the empty word's display standing
+  normalized to a single dot under the
+  port's display rule, and the result
+  command's unrecognized-arguments
+  refusal standing under the top-level
+  usage in the parse layer's extras
+  form), each corrected against the
+  shipped source and recorded in the
+  lane record before the re-run, and the
+  corrected run stands at 27 of 27
+  derivations hold, 0 fail []. The
+  driver (pre/judgeconf48.py) imports
+  the probe's own cell table, so it
+  cells exactly what the probe probed,
+  and its run stands in VL-307's
+  measurement account at JUDGECONF48: 27
+  of 27 cells pass, 0 failed.
+- VL-307. Measurements against the chain
+  binary, one launch whole (04:04:34Z to
+  04:10:53Z on 2026-12-02,
+  measure48_status.txt), its four
+  results banks byte-identical to their
+  stdout banks: the battery at
+  BATTERY28: 25 of 25 cells pass
+  (battery48_stdout.txt), the walk at
+  WALK13: 10 of 10 cells pass
+  (walk48_stdout.txt), ORDERFORMS48 at
+  28 of 28 cells agree
+  (orderforms48_stdout.txt), and
+  JUDGECONF48 at 27 of 27 cells pass, 0
+  failed (judgeconf48_stdout.txt), its
+  surface standing in VL-306.
+  ORDERFORMS48 stands as ORDERFORMS47's
+  eighteen cells unchanged plus the ten
+  shapes the Round 47 red team attacked
+  uncelled, celled here with the red
+  team's own seeds and step sequences,
+  its attack banks (rt/attack47.py,
+  rt/attack_base.txt, rt/attack_head.txt
+  in the prior round's reviews) carried
+  by name as the shapes' source: the
+  five-name judged lists in standard and
+  fully reversed order (atk-five-std,
+  atk-five-rev), the four-unmeasured
+  shape at five names
+  (atk-five-four-unm), the full
+  four-name regression in standard and
+  fully reversed orders
+  (atk-allreg4-std, atk-allreg4-rev),
+  the two-name judged lists in both
+  orders (atk-two-std, atk-two-rev), and
+  the three shapes refused at the open
+  (atk-dup-same, atk-dup-conflict,
+  atk-nonbaseline: duplicate judged
+  names in the same and in conflicting
+  directions, and a judged name outside
+  the baseline measures), their later
+  steps standing as they fall with each
+  step asserting its snapshot unchanged.
+  The VL-96 cut applies on the surface
+  as in ORDERFORMS47, from the first
+  close onward in each cell, and the cut
+  property stands scoped to these cells'
+  selection: no cell configures a judge,
+  so every close that executes lands in
+  one of the two not_consulted bands.
+  The surface's probe stands in VL-304
+  at PROBE48: 28 of 28 derivations
+  agree.
