@@ -19,8 +19,11 @@ use flighttape::value::{object, Text, Value};
 use crate::emit::py_float;
 use crate::util::json_text_depths;
 
+/// The model name written on the judge card.
 pub const MODEL: &str = "jev-1.13.0";
+/// The four labels the judge may return.
 pub const LABELS: [&str; 4] = ["keep", "kill", "rerun", "abstain"];
+/// The lowest confidence a judged close will accept.
 pub const CONFIDENCE_FLOOR: f64 = 0.6;
 
 const FRAMING_EVIDENCE: &str = "\n\nRate the strength of the evidence \
@@ -29,6 +32,7 @@ const FRAMING_RISK: &str = "\n\nRate the risk that the measures that \
 regressed make the recorded verdict wrong, on the scale given.";
 
 #[derive(Debug, Clone, PartialEq)]
+/// A judge refusal or transport failure, as a message.
 pub struct JudgeError(pub String);
 
 impl std::fmt::Display for JudgeError {
@@ -405,6 +409,7 @@ pub struct FixtureTransport {
 }
 
 impl FixtureTransport {
+    /// Loads recorded responses from a judgments file, keyed by the card's digest.
     pub fn load(path: &Path, display: &str) -> Result<FixtureTransport, JudgeError> {
         let raw = match std::fs::read(path) {
             Ok(raw) => raw,
@@ -506,6 +511,7 @@ pub struct LiveTransport {
 }
 
 impl LiveTransport {
+    /// A transport that runs the given script for each judge call.
     pub fn new(script: std::ffi::OsString) -> LiveTransport {
         LiveTransport { script }
     }

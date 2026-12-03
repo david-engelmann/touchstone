@@ -1,0 +1,166 @@
+
+$ touchstone open reg.jsonl exp-a --source notes --proposal shorter-prompt --baseline 'last week' --measures '{"cost": 100, "rescue": 80}' --judged '[{"name": "cost", "direction": "lower"}, {"name": "rescue", "direction": "higher"}]' --at 2026-02-02T09:00:00Z
+[exit 0]
+
+$ touchstone result reg.jsonl exp-a --measures '{"cost": 95, "rescue": 78}' --at 2026-02-09T09:00:00Z
+[exit 0]
+
+$ touchstone open reg.jsonl exp-b --source notes --proposal bigger-context --baseline 'last week' --measures '{"cost": 100, "rescue": 80}' --judged '[{"name": "cost", "direction": "lower"}, {"name": "rescue", "direction": "higher"}]' --at 2026-02-02T09:00:00Z
+[exit 0]
+
+$ touchstone result reg.jsonl exp-b --measures '{"cost": 120, "rescue": 82}' --at 2026-02-09T09:00:00Z
+[exit 0]
+
+$ touchstone open reg.jsonl exp-c --source notes --proposal new-tool --baseline 'last week' --measures '{"cost": 100, "rescue": 80}' --judged '[{"name": "cost", "direction": "lower"}, {"name": "rescue", "direction": "higher"}]' --at 2026-02-02T09:00:00Z
+[exit 0]
+
+$ touchstone result reg.jsonl exp-c --measures '{"cost": 130, "rescue": 60}' --at 2026-02-09T09:00:00Z
+[exit 0]
+
+$ touchstone open reg.jsonl exp-d --source notes --proposal untried --baseline 'last week' --measures '{"cost": 100}' --judged '[{"name": "cost", "direction": "lower"}]' --at 2026-02-02T09:00:00Z
+[exit 0]
+
+$ touchstone close reg.jsonl exp-d --verdict keep --rationale 'too early' --at 2026-02-09T10:00:00Z
+error, experiment exp-d has no result to rest a verdict on
+[exit 1]
+
+$ touchstone close reg.jsonl exp-b --verdict keep --rationale 'worth it' --successor exp-b2 --at 2026-02-09T10:00:00Z
+error, line 8: a successor is recorded only on a rerun verdict
+[exit 1]
+
+$ touchstone close reg.jsonl exp-a --verdict keep --rationale 'cheaper, rescues flat' --at 2026-02-09T10:00:00Z
+[exit 0]
+
+$ touchstone close reg.jsonl exp-b --verdict rerun --rationale 'cost noise, run again' --successor exp-b2 --at 2026-02-09T10:00:00Z
+[exit 0]
+
+$ touchstone close reg.jsonl exp-c --verdict keep --rationale 'the team likes it' --at 2026-02-09T10:00:00Z
+[exit 0]
+
+$ touchstone list reg.jsonl
+{
+  "experiments": [
+    {
+      "experiment": "exp-a",
+      "source": "notes",
+      "proposal": "shorter-prompt",
+      "state": "closed",
+      "results": 1,
+      "verdict": "keep",
+      "suggested": "keep",
+      "agrees": true,
+      "judgment": {
+        "status": "not_consulted",
+        "reason": "the verdict and the suggestion agree"
+      }
+    },
+    {
+      "experiment": "exp-b",
+      "source": "notes",
+      "proposal": "bigger-context",
+      "state": "closed",
+      "results": 1,
+      "verdict": "rerun",
+      "suggested": "rerun",
+      "agrees": true,
+      "judgment": {
+        "status": "not_consulted",
+        "reason": "the verdict and the suggestion agree"
+      }
+    },
+    {
+      "experiment": "exp-c",
+      "source": "notes",
+      "proposal": "new-tool",
+      "state": "closed",
+      "results": 1,
+      "verdict": "keep",
+      "suggested": "kill",
+      "agrees": false,
+      "judgment": {
+        "status": "not_consulted",
+        "reason": "no judge is configured"
+      }
+    },
+    {
+      "experiment": "exp-d",
+      "source": "notes",
+      "proposal": "untried",
+      "state": "open",
+      "results": 0
+    }
+  ]
+}
+[exit 0]
+
+$ touchstone show reg.jsonl exp-c
+{
+  "experiment": "exp-c",
+  "state": "closed",
+  "opened": {
+    "position": 5,
+    "type": "opened",
+    "experiment": "exp-c",
+    "at": "2026-02-02T09:00:00Z",
+    "source": "notes",
+    "proposal": "new-tool",
+    "baseline": "last week",
+    "baseline_measures": {
+      "cost": 100,
+      "rescue": 80
+    },
+    "judged": [
+      {
+        "name": "cost",
+        "direction": "lower"
+      },
+      {
+        "name": "rescue",
+        "direction": "higher"
+      }
+    ]
+  },
+  "results": [
+    {
+      "position": 6,
+      "type": "result",
+      "experiment": "exp-c",
+      "at": "2026-02-09T09:00:00Z",
+      "measures": {
+        "cost": 130,
+        "rescue": 60
+      }
+    }
+  ],
+  "closed": {
+    "position": 10,
+    "type": "closed",
+    "experiment": "exp-c",
+    "at": "2026-02-09T10:00:00Z",
+    "verdict": "keep",
+    "rationale": "the team likes it",
+    "rests_on": {
+      "baseline": 5,
+      "result": 6
+    },
+    "suggested": "kill",
+    "regressed": [
+      "cost",
+      "rescue"
+    ],
+    "unmeasured": [],
+    "judgment": {
+      "status": "not_consulted",
+      "reason": "no judge is configured"
+    }
+  }
+}
+[exit 0]
+
+$ touchstone check reg.jsonl
+the registry is sound
+[exit 0]
+
+$ touchstone check edited.jsonl
+line 10: the recorded suggestion does not match the measures it rests on
+[exit 1]

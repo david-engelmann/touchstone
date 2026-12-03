@@ -34,6 +34,7 @@ use crate::util::{
 /// counting, array position counting only toward
 /// the total).
 pub const LINE_DEPTH_CAP: usize = 9994;
+/// The deepest object position a registry line may carry. A line past this refuses.
 pub const LINE_OBJECT_DEPTH_CAP: usize = 9992;
 
 /// The CLI's JSON argument parse depth cap, probed
@@ -83,11 +84,14 @@ fn named_msg(msg: Msg) -> RegError {
 /// prints it).
 #[derive(Clone)]
 pub struct RegPath {
+    /// The path used to open the file.
     pub os: PathBuf,
+    /// The path as messages print it.
     pub display: Msg,
 }
 
 impl RegPath {
+    /// Builds a registry path from a typed text value.
     pub fn from_typed(text: &Text) -> RegPath {
         RegPath {
             os: crate::cli::os_path(text),
@@ -95,6 +99,7 @@ impl RegPath {
         }
     }
 
+    /// Builds a registry path from a UTF-8 string.
     pub fn new(text: &str) -> RegPath {
         RegPath::from_typed(&Text::from_str(text))
     }
@@ -754,6 +759,10 @@ fn is_blank_line(line: &str) -> bool {
 /// every sequence violation (VL-5, VL-11, VL-11a).
 pub type LoadOutcome = Result<(Vec<(usize, Value)>, Vec<Msg>), RegError>;
 
+/// Reads the registry file and returns the events with their 1-based
+/// positions, plus a defect for every bad line and every sequence
+/// violation. A missing file is an empty registry with one defect,
+/// not an error.
 pub fn load_registry(path: &RegPath) -> LoadOutcome {
     let raw = match std::fs::read(&path.os) {
         Ok(raw) => raw,
@@ -1075,15 +1084,23 @@ fn text_list(value: Option<&Value>) -> Vec<Text> {
 
 /// One experiment's folded state (VL-10).
 pub struct State {
+    /// The experiment id.
     pub experiment: Text,
+    /// The opening event.
     pub opened: Value,
+    /// The 1-based line position of the opening event.
     pub opened_at_position: usize,
+    /// Result events, each with its 1-based line position, in file order.
     pub results: Vec<(usize, Value)>,
+    /// The closing event, when the experiment has been closed.
     pub closed: Option<Value>,
+    /// The 1-based line position of the closing event, when closed.
     pub closed_at_position: Option<usize>,
 }
 
 impl State {
+    /// "closed" when a close is recorded, "resulted" when any results
+    /// are recorded, otherwise "open".
     pub fn state_name(&self) -> &'static str {
         if self.closed.is_some() {
             "closed"
@@ -1367,6 +1384,8 @@ fn probe_exists(path: &RegPath) -> Result<bool, RegError> {
     }
 }
 
+/// Appends an opened event after checking the event and that the
+/// experiment is not already in the registry. A missing file is created.
 pub fn open_experiment(path: &RegPath, event: &Value) -> Result<(), RegError> {
     let events = if probe_exists(path)? {
         require_sound(path)?
@@ -1391,6 +1410,8 @@ pub fn open_experiment(path: &RegPath, event: &Value) -> Result<(), RegError> {
     append(path, event)
 }
 
+/// Appends a result event after checking the event and that the
+/// experiment is open and not already closed.
 pub fn add_result(path: &RegPath, event: &Value) -> Result<(), RegError> {
     let events = require_sound(path)?;
     let defects = event_defects(event, next_position(path));
@@ -1420,6 +1441,10 @@ pub fn add_result(path: &RegPath, event: &Value) -> Result<(), RegError> {
     append(path, event)
 }
 
+/// Appends a closed event after checking the experiment is open, has
+/// a result, and is not already closed. When a judge is named and the
+/// closer's verdict disagrees with the suggested verdict, the judge
+/// is consulted. Returns the event as written.
 pub fn close_experiment(
     path: &RegPath,
     event: &Value,
@@ -1524,6 +1549,8 @@ pub fn close_experiment(
     Ok(full)
 }
 
+/// Folds the registry and returns a JSON array of experiment entries
+/// with each experiment's current state.
 pub fn list_view(path: &RegPath) -> Result<Value, RegError> {
     let events = require_sound(path)?;
     let states = fold(&events);
@@ -1587,6 +1614,7 @@ fn with_position(position: usize, event: &Value) -> Value {
     out
 }
 
+/// Returns the folded state of one experiment as JSON.
 pub fn show_view(path: &RegPath, experiment: &Text) -> Result<Value, RegError> {
     let events = require_sound(path)?;
     let states = fold(&events);
