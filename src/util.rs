@@ -216,32 +216,39 @@ impl Default for Msg {
 }
 
 impl Msg {
+    /// An empty message.
     pub fn new() -> Msg {
         Msg(Vec::new())
     }
 
+    /// A message holding `text`.
     pub fn str(text: &str) -> Msg {
         let mut msg = Msg::new();
         msg.push_str(text);
         msg
     }
 
+    /// Appends UTF-8 text.
     pub fn push_str(&mut self, text: &str) {
         self.0.extend(text.encode_utf16());
     }
 
+    /// Appends a typed text value's units.
     pub fn push_text(&mut self, text: &Text) {
         self.0.extend_from_slice(text.units());
     }
 
+    /// Appends another message.
     pub fn push_msg(&mut self, other: &Msg) {
         self.0.extend_from_slice(&other.0);
     }
 
+    /// Renders the message for stderr.
     pub fn render_stderr(&self) -> String {
         stderr_render(&self.0)
     }
 
+    /// Renders the message for stdout, or None when a unit cannot be encoded.
     pub fn render_stdout(&self) -> Option<Vec<u8>> {
         stdout_render(&self.0)
     }
@@ -458,11 +465,14 @@ fn scan_value(chars: &[char], pos: &mut usize, scan: &mut LineScan) {
 /// zeros; zero has an empty magnitude and no sign.
 #[derive(Clone, Debug, PartialEq)]
 pub struct Big {
+    /// True when the integer is negative. Zero is not negative.
     pub neg: bool,
+    /// Decimal digits, most significant first, with no leading zeros.
     pub mag: Vec<u8>,
 }
 
 impl Big {
+    /// The integer zero.
     pub fn zero() -> Big {
         Big {
             neg: false,
@@ -486,6 +496,7 @@ impl Big {
         Big { neg, mag }
     }
 
+    /// Whether the integer is zero.
     pub fn is_zero(&self) -> bool {
         self.mag.is_empty()
     }
@@ -497,6 +508,7 @@ impl Big {
         a.cmp(b)
     }
 
+    /// Compares two exact integers.
     pub fn compare(&self, other: &Big) -> Ordering {
         match (self.neg, other.neg) {
             (false, true) => Ordering::Greater,
@@ -556,6 +568,7 @@ impl Big {
         out
     }
 
+    /// The exact sum.
     pub fn add(&self, other: &Big) -> Big {
         if self.neg == other.neg {
             let mag = Big::add_mag(&self.mag, &other.mag);
@@ -577,6 +590,7 @@ impl Big {
         }
     }
 
+    /// The exact difference, `self` minus `other`.
     pub fn sub(&self, other: &Big) -> Big {
         let flipped = Big {
             neg: !other.neg && !other.is_zero(),
@@ -585,6 +599,7 @@ impl Big {
         self.add(&flipped)
     }
 
+    /// The exact product.
     pub fn mul(&self, other: &Big) -> Big {
         if self.is_zero() || other.is_zero() {
             return Big::zero();
@@ -608,6 +623,7 @@ impl Big {
         }
     }
 
+    /// The exact product with a small unsigned factor.
     pub fn mul_small(&self, factor: u32) -> Big {
         if factor == 0 || self.is_zero() {
             return Big::zero();
@@ -643,6 +659,7 @@ impl Big {
         Big { neg: self.neg, mag }
     }
 
+    /// The absolute value.
     pub fn abs(&self) -> Big {
         Big {
             neg: false,

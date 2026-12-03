@@ -1530,6 +1530,7 @@ fn execute(command: &str, parsed: &SubParsed) -> i32 {
     }
 }
 
+/// Reads process arguments and runs the command, returning the exit status.
 pub fn run_cli() -> i32 {
     let tokens: Vec<Token> = std::env::args_os()
         .skip(1)
