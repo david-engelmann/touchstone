@@ -20721,3 +20721,93 @@ is the behavioral spec.
   of Round 49 as extended here; no
   standing cell stands retired,
   rescoped, or re-derived this round.
+- VL-322. Round 50 closes here. This
+  item's account stands scoped to the
+  banks standing on disk at its
+  drafting, which stands at the
+  closure's restaging under the second
+  completion lane, and claims no bank
+  beyond those it names; the slice
+  head's step 0 account and the closure
+  head's completion stand charged to the
+  first accounting amendment (VL-323).
+  The round stands at three commits on
+  refine/vl-round50, each touching
+  CONTRACT.md alone: the slice (VL-317
+  to VL-321), this closure, and the
+  first accounting amendment (VL-323).
+  The original Round 50 build lane ended
+  with no final answer at
+  2026-12-02T20:03Z with the round
+  unbuilt and nothing pushed. The first
+  completion lane carried the round from
+  the original lane's banks. The first
+  completion lane errored at
+  2026-12-03T00:40Z, a database pool
+  timeout, with the head gate's launch 1
+  standing at its fourth attempt, and
+  ended without a final answer. The head
+  gate's launch 1 first attempt was
+  killed in the queue by the service
+  restart at about 2026-12-02T22:59Z.
+  Its second attempt was killed in the
+  queue by the service restart at about
+  2026-12-02T23:52Z after about fifty
+  minutes queued. Its third attempt
+  acquired its slot at
+  2026-12-03T00:00:33Z and failed its
+  blob check on the head checkout
+  standing absent, the first completion
+  lane's preparation fault, its spent
+  log banked whole at
+  gate_head_launch1_attempt1.log (923
+  bytes). Its fourth attempt launched at
+  about 2026-12-03T00:12Z, its driver
+  log standing at zero bytes, and died
+  in the queue with that lane. A second
+  completion lane stands seated on
+  2026-12-19 and carries the round from
+  both lanes' banks, the remote state
+  verified clean at the owner's hand and
+  at its own hand before its first act,
+  main standing at
+  5f17c7301c11fb97c9a9d8d3217a0709b3ea0c4c
+  with the branch refine/vl-round50
+  absent and no pull request of this
+  round standing open. The closure
+  stands restaged at the second
+  completion lane's hand with this item
+  amended to carry these events, the
+  closure's first staging standing at
+  773,617 bytes, blob 58ccbb7f. The base
+  chain's launch 1 died mid-build with
+  the original lane. The base chain's
+  launch 2 died in the service restart
+  at about 2026-12-02T21:27Z without
+  acquiring its slot. The read-back of
+  PR 92 stands at VL-317, with the
+  amendment head's final settled account
+  carried in full there, naming the
+  placeholder token and the Known
+  deviations sentence as the defects its
+  account cures. The standing regression
+  stands at VL-318, whole at every
+  surface. The gate stands at VL-319 in
+  the local VL-119 form as the stated
+  fallback, the codespace route refused
+  at the one probe banked there.
+  LINEFORMS50 stands at VL-320, whole at
+  fifty cells at its corrected re-run.
+  JUDGECONF50 and TEXTFORMS50 stand at
+  VL-321, whole at ninety-six and
+  thirty-eight cells. Storefront item 3
+  stands PASSING at VL-317. The hosted
+  runs and the step 0 accounts at this
+  round's heads cannot yet be stated as
+  this item ships, and they stand in the
+  body's Verified block at each head as
+  the polls land, the closure head's
+  completion standing charged to VL-323.
+  No README change stands in the round.
+  CONTRACT.md records 50 of 100 rounds
+  closed with this item.
