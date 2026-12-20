@@ -22675,3 +22675,80 @@ is the behavioral spec.
   where VL-328 left them; no standing
   cell stands retired, rescoped, or
   re-derived this round.
+- VL-336. Round 52 closes here. This
+  item's account stands scoped to the
+  banks standing on disk at its
+  drafting, which stands at this lane's
+  staging of the slice and this closure,
+  and claims no bank beyond those it
+  names; the slice head's step 0 account
+  and the closure head's completion
+  stand charged to the closure
+  completion (VL-337). The round stands
+  at three commits on refine/vl-round52,
+  each touching CONTRACT.md alone: the
+  slice (VL-331 to VL-335), this
+  closure, and the closure completion
+  (VL-337). This lane stands as the
+  round's one build lane, seated on main
+  8db251c3 with the remote state
+  verified at its own hand before its
+  first act (one rate read first at
+  4,715 remaining, main standing live at
+  8db251c32d951f73b998f42c2a70c40d57b5f133,
+  the branch refine/vl-round52 answering
+  404 absent, and no pull request of
+  this round standing open). The base
+  chain stands at one launch, completed
+  whole at its first attempt with no
+  queue standing. The battery driver's
+  first launch stood at exit 1 on this
+  lane's own instrument fault, corrected
+  with no cell, seed, or step changed
+  and re-run whole at 25 of 25, its
+  account standing at VL-333 and VL-332.
+  The read-back of PR 96 stands at
+  VL-331, with VL-330's charged
+  amendment head account carried in full
+  there and the one-line correction of
+  VL-324's placeholder-token count
+  discharged there. The standing
+  regression stands at VL-332, whole at
+  every surface but the fresh surface's
+  one recorded divergence, which stands
+  at VL-334. The gate stands at VL-333
+  in the local VL-119 form as the stated
+  fallback, the codespace route refused
+  at this lane's one probe banked there.
+  ENVFORMS52 stands at VL-334, the fresh
+  surface, at twenty-one of twenty-two
+  cells with its one diverging cell and
+  its two help-bytes findings recorded
+  there in full. JUDGECONF52,
+  TEXTFORMS52, LINEFORMS52, and
+  HELPFORMS52 stand at VL-335, whole at
+  ninety-six, thirty-eight, eighty, and
+  sixty-two cells, the Round 51 red
+  team's twenty-two attack shapes celled
+  there and the VL-96 cut standing
+  hardened there. Storefront item 3
+  stands PASSING at VL-331. The hosted
+  runs and the step 0 accounts at this
+  round's heads cannot yet be stated as
+  this item ships, and they stand in the
+  body's Verified block at each head as
+  the polls land, the closure head's
+  completion standing charged to VL-337.
+  The negatives at this drafting stand
+  in full: no push of this round stands
+  made, no pull request stands open, no
+  step 0 poll stands taken, the head
+  gate's launches stand ahead of this
+  item, the three reviews of this round
+  stand ahead, and no merge comment
+  stands posted, the one /trunk merge
+  comment posting census-first after the
+  final body's restoration, this lane
+  not merging. No README change stands
+  in the round. CONTRACT.md records 52
+  of 100 rounds closed with this item.
