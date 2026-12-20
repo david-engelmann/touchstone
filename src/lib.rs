@@ -12,13 +12,21 @@
 //! consumes is canonical form 1 over the decision
 //! card a contested close puts to the model.
 
+/// Command line parsing and the six commands.
 pub mod cli;
+/// JSON and text emission used by the command line and the registry views.
 pub mod emit;
+/// Usage and help strings for the command line.
 pub mod helptext;
+/// The judge card, the two transports, and the consultation a contested close makes.
 pub mod judge;
+/// A text representation that matches CPython's default rendering.
 pub mod pyrepr;
+/// The registry file, events, folded experiment state, and the command operations.
 pub mod registry;
+/// A table of value representations used when emitting JSON.
 pub mod repr_table;
+/// Messages, exact integers, and path display helpers.
 pub mod util;
 
 pub use registry::{

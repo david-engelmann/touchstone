@@ -1,5 +1,7 @@
 # touchstone
 
+touchstone appends each opening, result and close to one JSON Lines registry, and every read folds that file into experiment state and recomputes each recorded suggestion from the measures it rests on.
+
 An experiment registry for a fleet's setup. Every proposed change becomes a tracked experiment with a hypothesis, a run, measurements, and a verdict, keep or kill.
 
 Touchstone is the lab notebook for a fleet's setup changes. A proposed change is opened as an experiment with its source, a baseline statement, baseline measures, and the measures it will be judged on, each with a direction and a margin. Results accumulate against the opening and the latest is current. Closing names the baseline and the current result by their positions in the file and records the closer's verdict beside a suggested verdict computed by a stated rule, and the suggestion is re-derived on every read, so a record whose suggestion does not recompute names itself as a defect. Touchstone judges changes, tameshi judges checks, and a tameshi ruling registers here as an experiment.
@@ -26,6 +28,51 @@ Touchstone is the lab notebook for a fleet's setup changes. A proposed change is
   ]
 }
 ```
+
+## Run it
+
+From a clone, build the command and run the example script, which records three experiments in a temporary registry, closes them, and checks the result. The first build fetches and compiles the pinned flighttape dependency. The last two steps of the run are shown here. The registry passes the check, and a copy with one recorded suggestion edited by hand is caught on the next read.
+
+```sh
+git clone https://github.com/david-engelmann/touchstone.git
+cd touchstone
+cargo build --quiet
+TOUCHSTONE=target/debug/touchstone sh examples/three-verdicts.sh | tail -n 7
+```
+
+```text
+$ touchstone check reg.jsonl
+the registry is sound
+[exit 0]
+
+$ touchstone check edited.jsonl
+line 10: the recorded suggestion does not match the measures it rests on
+[exit 1]
+```
+
+The full output of that run is in [examples/three-verdicts.out](examples/three-verdicts.out).
+
+## Scope and boundaries
+
+| touchstone does | touchstone does not |
+|---|---|
+| Append openings, results and closes to one JSON Lines registry | Run the proposed change or collect its measures |
+| Suggest keep, rerun or kill from the judged measures against the baseline | Replace the closer's verdict with the suggestion |
+| Recompute every recorded suggestion on each read and name a mismatch as a defect | Edit or remove an event already in the registry |
+| Consult a judge only when the verdict and the suggestion disagree and a judge is named | Call a model when the verdict and the suggestion agree |
+| Fold state from the file on every read | Keep a database, a cache or any second store |
+
+## Related repos
+
+- [flighttape](https://github.com/david-engelmann/flighttape) supplies the JSON reader, the value model and the timestamp grammar, consumed at a pinned revision.
+- [tameshi](https://github.com/david-engelmann/tameshi) judges checks where touchstone judges changes, and a tameshi ruling registers here as an experiment.
+- [secondtake](https://github.com/david-engelmann/secondtake) is the source of the judge's transport shape and configuration surface, which touchstone re-implements with its own decision card.
+
+## Docs
+
+- [How touchstone works](docs/README.md) covers the registry file, the six commands, the suggestion rule, the judge, the check and the exit codes.
+- [examples/](examples/README.md) has a script that runs every command against a fresh registry, with the output of a real run.
+- [CONTRACT.md](CONTRACT.md) is the full specification the behavior is held to.
 
 ## Install
 
