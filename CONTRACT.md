@@ -21751,3 +21751,89 @@ is the behavioral spec.
   of Round 50 as extended here; no
   standing cell stands retired,
   rescoped, or re-derived this round.
+- VL-329. Round 51 closes here. This
+  item's account stands scoped to the
+  banks standing on disk at its
+  drafting, which stands at the
+  completion lane's staging of the slice
+  and this closure, and claims no bank
+  beyond those it names; the slice
+  head's step 0 account and the closure
+  head's completion stand charged to the
+  first accounting amendment (VL-330).
+  The round stands at three commits on
+  refine/vl-round51, each touching
+  CONTRACT.md alone: the slice (VL-324
+  to VL-328), this closure, and the
+  first accounting amendment (VL-330).
+  The first Round 51 build lane ended
+  silently after banking its seating
+  read on 2026-12-19, its codespace
+  probe, and its HELPFORMS51 proposal in
+  this lane's scratch, with the round
+  unbuilt and nothing pushed. A
+  completion build lane stands seated on
+  2026-12-20 and carries the round from
+  that lane's banks, re-doing none of
+  the banked work, the remote state
+  verified at its own hand before its
+  first act (live_check51.txt: one rate
+  read first at 4,860 remaining, main
+  standing live at
+  9d8614e7408a7bd6573055b069c5c031569c7f9a,
+  the branch refine/vl-round51 answering
+  404 absent, and no pull request of
+  this round standing open). The
+  completion lane's base chain stands at
+  one launch, completed whole at its
+  first attempt with no queue standing.
+  The helpforms driver's first launch
+  stood at exit 1 on the completion
+  lane's own instrument fault, corrected
+  with no cell, seed, or step changed
+  and re-run whole at 40 of 40, its
+  account standing at VL-326 and VL-327.
+  The read-back of PR 94 stands at
+  VL-324, with VL-323's charged
+  amendment head account carried in full
+  there, the restored final body's three
+  stale spans each stated in its own
+  line, VL-321's two miscited bank names
+  corrected in one line, and the Trunk
+  note's 227-char merged form carried
+  with its banks named. The standing
+  regression stands at VL-325, whole at
+  every surface. The gate stands at
+  VL-326 in the local VL-119 form as the
+  stated fallback, the codespace route
+  refused at the first lane's one probe
+  banked there. HELPFORMS51 stands at
+  VL-327, whole at forty cells at its
+  corrected re-run, its freshness scoped
+  against VL-240 as that item records.
+  JUDGECONF51, TEXTFORMS51, and
+  LINEFORMS51 stand at VL-328, whole at
+  ninety-six, thirty-eight, and eighty
+  cells, the Round 50 red team's thirty
+  attack shapes celled and the VL-96 cut
+  hardened there. Storefront item 3
+  stands PASSING at VL-324. The hosted
+  runs and the step 0 accounts at this
+  round's heads cannot yet be stated as
+  this item ships, and they stand in the
+  body's Verified block at each head as
+  the polls land, the closure head's
+  completion standing charged to VL-330.
+  The negatives at this drafting stand
+  in full: no push of this round stands
+  made, no pull request stands open, no
+  step 0 poll stands taken, the head
+  gate's launches stand ahead of this
+  item, the three reviews of this round
+  stand ahead, and no merge comment
+  stands posted, the one /trunk merge
+  comment posting census-first after the
+  final body's restoration, this lane
+  not merging. No README change stands
+  in the round. CONTRACT.md records 51
+  of 100 rounds closed with this item.
