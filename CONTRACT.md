@@ -21544,12 +21544,32 @@ is the behavioral spec.
   as its own token or at the head of a
   short cluster, before
   required-argument checks and before
-  any file access; a glued value on the
-  help flag refuses at exit 2 with the
-  ignored-explicit-argument line; the
-  command word matches exactly on both
-  arms, an abbreviation or an unknown
-  word refusing at exit 2 with the
+  any file access, the firing standing
+  in the scan's order, so a scan error
+  on an earlier token fires first (an
+  option missing its value, open --at
+  --help, refusing at exit 2 with the
+  expected-one-argument line on both
+  arms) and a help token standing after
+  the separator stands as a positional,
+  the precedence standing as VL-240
+  records it; a glued value on the help
+  flag refuses at exit 2 with the
+  ignored-explicit-argument line at
+  every command and on the top level's
+  long form, one exception standing
+  recorded: the top level's short form
+  glued, -h=x, prints the top-level help
+  at exit 0 at the port where the oracle
+  refuses it at exit 2, the arms
+  diverging on that form, which no cell
+  of this surface stands on, hand-run on
+  both arms at this lane's hand with its
+  outputs banked at exceptions51.txt in
+  the lane scratch; the command word
+  matches exactly on both arms, an
+  abbreviation or an unknown word
+  refusing at exit 2 with the
   invalid-choice line; no arguments at
   all refuses at exit 2 with the
   required-command line; a lone
@@ -21837,3 +21857,169 @@ is the behavioral spec.
   not merging. No README change stands
   in the round. CONTRACT.md records 51
   of 100 rounds closed with this item.
+- VL-330. Closure completion, the first
+  accounting amendment. This item's
+  account stands scoped to the banks
+  standing on disk at its drafting,
+  which stands after the closure head's
+  polls, and to the live reads it names,
+  and claims no bank beyond those it
+  names. Three pushes stand in this
+  chain at this drafting: the slice
+  4b9452ca1ba081abb5b610e35f5df038b1aa61a6
+  at tree
+  a84e671a2bf263fa34b22527c103eba535a64388
+  carrying VL-324 to VL-328, the closure
+  1985f83fecb013be92a9f3ab1f86ed9ad6ab32c3
+  at tree
+  0e200313376e4aa7dba3b2680488238e503c7bef
+  carrying VL-329, and this amendment
+  (its sha standing at the push)
+  carrying this item with the round's
+  two repairs; assert_trees51.py read
+  the slice and closure trees against
+  their stagings at TREES51: ALL OK, and
+  the head gate's launch 1 stands
+  completed on the closure as staged
+  with its figures in the body's
+  Verified block, its launches 2 and 3
+  standing on the closure as completed
+  and on this amendment there. The
+  round's two repairs stand confined to
+  VL-327 in this amendment, each in its
+  own span with every other byte of its
+  item unchanged: VL-327's firing law,
+  which stated the help flag firing
+  wherever it stands as its own token,
+  now carries the scan-order
+  qualification, a scan error on an
+  earlier token firing first and a help
+  token after the separator standing as
+  a positional, the precedence standing
+  as VL-240 records it; and VL-327's
+  glued sentence, which stated the glued
+  refusal without exception, now records
+  the one exception, the top level's
+  short form glued printing the
+  top-level help at exit 0 at the port
+  where the oracle refuses it at exit 2,
+  the arms diverging on that uncelled
+  form. Step 0 at the slice head stands
+  in full: the Trunk note 7891655244 at
+  its 403-char waiting form at every
+  poll (s1 to s4, banked whole per form
+  at pr96_comment_<tag>_7891655244.md);
+  the shell 7891657417 in progress at
+  5,590 chars at the s1, s2, and s3
+  polls carrying the labeled Run ID
+  c3e55f10-789a-49f5-b618-b17903b13adc
+  on its run-configuration line, and
+  settled at 10,477 chars at the s4
+  poll, Merge Risk Low, carrying no
+  run-configuration line in its settled
+  form; the body reads at 33,993 chars
+  at s1, the composed form, and at
+  34,575 chars from s2 onward with
+  CodeRabbit's 582-char release-notes
+  append standing in them, banked whole
+  at pr96_append_s2.txt; one review
+  6431668979, COMMENTED, submitted
+  2026-12-20T18:01:26Z, at 5,591 chars,
+  with two review comments, each a Minor
+  (4994277575 at 1,940 chars against
+  VL-327 and 4994277577 at 1,934 chars
+  against VL-327), each dispositioned
+  valid at this lane's hand against the
+  CONTRACT text and the shipped source,
+  each verified by hand-run on both arms
+  with its outputs banked at
+  exceptions51.txt, and each repaired in
+  this amendment in the spans above, no
+  finding at this head standing
+  dismissed, the two comments carrying
+  embedded agent-prompt blocks
+  dispositioned on their merits and not
+  followed, and the review's tail
+  recording the included review
+  allowance used, one included review
+  per hour with none remaining after it;
+  and seven hosted check runs standing
+  completed success at the s4 poll,
+  CodeQL among them, six of the seven
+  standing completed success at s3 with
+  the CodeRabbit run in progress there.
+  Step 0 at the closure head stands in
+  full: the Trunk note at its 403-char
+  waiting form at every poll (c1 to c3,
+  banked whole per form); the shell
+  re-rendered at 12,789 chars carrying
+  the review-limit block naming the next
+  included review in 52 minutes under
+  the labeled Run ID
+  e293535f-190c-40ce-8e75-dfd47584a2f8,
+  Merge Risk Low standing at the
+  previous review 4b945, byte-identical
+  at the c1, c2, and c3 polls; no new
+  review and no new review comment at
+  this head; the body reads at 34,575
+  chars at every poll, the slice body
+  with the summary append standing in
+  it; and seven hosted check runs
+  standing at the c3 poll as gate twice
+  completed success, the three Analyze
+  runs completed success, CodeQL
+  completed success, and the CodeRabbit
+  run completed neutral, the CodeRabbit
+  run standing completed neutral from c1
+  with the remaining runs in progress
+  there and Analyze (rust) in progress
+  and CodeQL completed neutral at c2.
+  The amendment head's own final settled
+  account stands charged to Round 52's
+  read-back in this form: the trigger
+  comment at this head with its posting
+  instant; the shell's re-render
+  carrying the review-limit block with
+  its remaining minutes and its Run ID,
+  and its final settled form with its
+  char count and its Run ID or its
+  settled absence; any review or review
+  comment standing at this head with its
+  disposition; the reply to the trigger
+  with its char count and its creation
+  and edit instants; the hosted check
+  runs' standings at the final polls,
+  CodeQL's among them named as it stands
+  there; the shell's standing at the
+  read-back's own hand; and the final
+  body's restoration at its read-back
+  length with the summary append's
+  standing at this head stated as that
+  read-back finds it. The negatives at
+  this hand stand in full: step 0 at the
+  amendment head stands incomplete at
+  this drafting, its polls, the trigger
+  cycle its limit block charges, and the
+  shell's final settled form standing
+  ahead of this item and charged to
+  Round 52's read-back in the form
+  above; the final body stands unpatched
+  at this drafting, patching whole after
+  this item ships and curing the
+  582-char summary append standing in
+  the body since the s2 poll, its
+  restoration read-back standing in the
+  gate report and in the charged account
+  above; the head gate's launches 2 and
+  3 stand at the gate as this item
+  ships, their queues and figures
+  completing in the final body's
+  Verified block; the three reviews of
+  this round stand ahead of the merge
+  comment at this drafting, seated on
+  the chain this item completes; and no
+  merge comment stands posted at this
+  drafting, the one /trunk merge comment
+  posting census-first after the final
+  body's restoration, this lane not
+  merging.
