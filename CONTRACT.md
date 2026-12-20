@@ -22324,30 +22324,32 @@ is the behavioral spec.
   stated fallback. This item's account
   stands scoped to the gate banks
   standing on disk at its drafting,
-  which stands between the head gate's
-  launch 1 and its launch 2, and claims
-  no bank beyond those it names. The
-  codespace route stands refused at this
-  lane's one probe of a touchstone
-  codespace create, refused at HTTP 402
-  on the account billing disallowance
-  (Usage not allowed: out of monthly
-  free usage or budget exceeded) at
-  2026-12-20T20:50:03Z, probe exit 1,
-  banked at cs_probe52.txt (388 bytes),
-  no second probe standing made, and the
-  gate runs locally in the VL-119 form
-  as the stated fallback, the merge
-  verdict standing on hosted green on
-  the exact head. The base chain stands
-  at one launch: launched 21:00:26Z on
-  2026-12-20, its slot acquired at its
-  launch instant with no queue standing,
-  its probe open at attempt 0,
-  verify_base exit 0 at 21:00:30Z on the
-  checkout blob-checked against the
-  landing tree, build exit 0 at
-  21:03:03Z, the gate block done at
+  which stands at this lane's staging of
+  the slice and this closure, the head
+  gate's launches standing as the body's
+  Verified block states them at each
+  head, and claims no bank beyond those
+  it names. The codespace route stands
+  refused at this lane's one probe of a
+  touchstone codespace create, refused
+  at HTTP 402 on the account billing
+  disallowance (Usage not allowed: out
+  of monthly free usage or budget
+  exceeded) at 2026-12-20T20:50:03Z,
+  probe exit 1, banked at cs_probe52.txt
+  (388 bytes), no second probe standing
+  made, and the gate runs locally in the
+  VL-119 form as the stated fallback,
+  the merge verdict standing on hosted
+  green on the exact head. The base
+  chain stands at one launch: launched
+  21:00:26Z on 2026-12-20, its slot
+  acquired at its launch instant with no
+  queue standing, its probe open at
+  attempt 0, verify_base exit 0 at
+  21:00:30Z on the checkout blob-checked
+  against the landing tree, build exit 0
+  at 21:03:03Z, the gate block done at
   21:04:47Z, census exit 0 at 21:05:04Z,
   pin suite exit 0 and the launch done
   at 21:08:23Z, its banks standing as
@@ -22752,3 +22754,168 @@ is the behavioral spec.
   not merging. No README change stands
   in the round. CONTRACT.md records 52
   of 100 rounds closed with this item.
+- VL-337. Closure completion, the
+  accounting amendment. This item's
+  account stands scoped to the banks
+  standing on disk at its drafting,
+  which stands after the closure head's
+  polls, and to the live reads it names,
+  and claims no bank beyond those it
+  names. Three pushes stand in this
+  chain at this drafting: the slice
+  e1b00099cc2dfee263f86799f34a0587f459b6f0
+  at tree
+  14d11bc2d789d2a14f38fdb37ef90eefc23f1ff3
+  carrying VL-331 to VL-335, the closure
+  a431c54a01cffd93fdac2e48d66e55dfb52597f3
+  at tree
+  a0167349e752c55411b4ae82de32e2d101638bef
+  carrying VL-336, and this amendment
+  (its sha standing at the push)
+  carrying this item with the round's
+  one repair; assert_trees52.py read the
+  slice and closure trees against their
+  stagings at TREES52: ALL OK, and the
+  head gate's launch 2 stands completed
+  on the closure as staged and its
+  launch 3 on the closure as completed,
+  with their figures in the body's
+  Verified block, its launch 4 standing
+  on this amendment there. The round's
+  one repair stands confined to VL-333
+  in this amendment, in one span with
+  every other byte of its item
+  unchanged: VL-333's scoping sentence,
+  which stated its drafting standing
+  between the head gate's launch 1 and
+  its launch 2, where the drafting
+  stands at this lane's staging before
+  launch 1 stood launched and launch 1
+  then stood at VERIFY_EXIT=1 on this
+  lane's omission, the head checkout
+  standing unpopulated at that launch
+  (gate_head_launch1.log, 923 bytes),
+  now states the drafting standing at
+  the staging, the head gate's launches
+  standing as the body's Verified block
+  states them at each head, the fault
+  standing as a lane-side composition
+  fault in the item's scoping sentence
+  alone, no figure of VL-333 standing
+  affected. Step 0 at the slice head
+  stands in full: the Trunk note
+  7895142152 at its 403-char waiting
+  form at every poll (s1 to s4, banked
+  whole per form at
+  pr98_comment_<tag>_7895142152.md); the
+  shell 7895144125 standing not yet at
+  s1, in progress at 5,590 chars at the
+  s2 poll carrying the labeled Run ID
+  16d4c9e4-2603-4e20-b79e-fa35a04e3c27
+  on its run-configuration line, and
+  settled at 13,952 chars at the s3 and
+  s4 polls, byte-identical between them,
+  Merge Risk Minimal, carrying its
+  run-configuration line with the same
+  Run ID in its settled form and stating
+  no actionable comments were generated;
+  the body reads at 31,871 chars at s1,
+  the composed form, and at 32,413 chars
+  from s2 onward with CodeRabbit's
+  542-char release-notes append standing
+  in them, banked whole at
+  pr98_append_s2.txt; no review and no
+  review comment at this head, no
+  finding at this head standing to
+  disposition; and the hosted check runs
+  standing at s1 as six, gate twice with
+  one completed success and one in
+  progress, the three Analyze runs in
+  progress, and the CodeRabbit run in
+  progress, CodeQL not yet standing, at
+  s2 as seven with CodeQL completed
+  neutral, the CodeRabbit run in
+  progress, and Analyze (rust) in
+  progress, and settled at s3 and s4 as
+  seven completed, gate twice success,
+  the three Analyze runs success, CodeQL
+  success, and the CodeRabbit run
+  completed success, the CodeQL run
+  standing completed neutral at s2 and
+  completed success at s3 under its one
+  run id. Step 0 at the closure head
+  stands in full: the Trunk note at its
+  403-char waiting form at every poll
+  (c1 to c3, banked whole per form); the
+  shell re-rendered at 16,271 chars
+  carrying the review-limit block naming
+  the next included review in 52 minutes
+  under the labeled Run ID
+  f4e4ff9e-56f4-4e1a-b952-0208ed7cc9e1,
+  Merge Risk Minimal, byte-identical at
+  the c1, c2, and c3 polls; no new
+  review and no new review comment at
+  this head; the body reads at 32,413
+  chars at every poll, the slice body
+  with the summary append standing in
+  it; and seven hosted check runs
+  standing at the c3 poll as gate twice
+  completed success, the three Analyze
+  runs completed success, CodeQL
+  completed success, and the CodeRabbit
+  run completed neutral, at c1 CodeQL
+  and the CodeRabbit run standing
+  completed neutral, one gate run
+  completed success and one gate run in
+  progress, and the three Analyze runs
+  in progress, and at c2 Analyze (rust)
+  in progress and CodeQL completed
+  neutral. The amendment head's own
+  final settled account stands charged
+  to Round 53's read-back in this form:
+  the trigger comment at this head with
+  its posting instant; the shell's
+  re-render carrying the review-limit
+  block with its remaining minutes and
+  its Run ID, and its final settled form
+  with its char count and its Run ID or
+  its settled absence; any review or
+  review comment standing at this head
+  with its disposition; the reply to the
+  trigger with its char count and its
+  creation and edit instants; the hosted
+  check runs' standings at the final
+  polls, CodeQL's among them named as it
+  stands there; the shell's standing at
+  the read-back's own hand; and the
+  final body's restoration at its
+  read-back length with the summary
+  append's standing at this head stated
+  as that read-back finds it. The
+  negatives at this hand stand in full:
+  step 0 at the amendment head stands
+  incomplete at this drafting, its
+  polls, the trigger cycle its limit
+  block charges, and the shell's final
+  settled form standing ahead of this
+  item and charged to Round 53's
+  read-back in the form above; the final
+  body stands unpatched at this
+  drafting, patching whole after this
+  item ships and curing the 542-char
+  summary append standing in the body
+  since the s2 poll, its restoration
+  read-back standing in the gate report
+  and in the charged account above; the
+  head gate's launch 4 stands at the
+  gate as this item ships, its queue and
+  figures completing in the final body's
+  Verified block; the three reviews of
+  this round stand ahead of the merge
+  comment at this drafting, seated on
+  the chain this item completes; and no
+  merge comment stands posted at this
+  drafting, the one /trunk merge comment
+  posting census-first after the final
+  body's restoration, this lane not
+  merging.
