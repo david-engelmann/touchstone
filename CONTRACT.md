@@ -23796,31 +23796,34 @@ is the behavioral spec.
   and the red team's pin suite re-run
   standing carried there. The standing
   regression stands at VL-339, whole at
-  every surface but the two surfaces'
-  recorded divergences, which stand at
-  VL-341 and VL-343. The gate stands at
-  VL-340 in the local VL-119 form as the
-  stated fallback, the codespace route
-  refused at this lane's one probe
-  banked there. ENVFORMS53 stands at
-  VL-341, at thirty-two of thirty-two
-  cells with its five recorded-diverge
-  cells recorded there in full and the
-  Round 52 red team's ten attack shapes
-  celled there. JUDGECONF53,
-  TEXTFORMS53, LINEFORMS53, and
-  HELPFORMS53 stand at VL-342, whole at
-  ninety-six, thirty-eight, eighty, and
-  sixty-two cells, the VL-96 cut
-  standing hardened there. LISTFORMS53
-  stands at VL-343, the fresh surface,
-  at fifteen of fifteen cells with its
-  eight recorded-diverge cells recorded
-  there in full. Storefront item 3
-  stands PASSING at VL-338. The hosted
-  runs and the step 0 accounts at this
-  round's heads cannot yet be stated as
-  this item ships, and they stand in the
+  every surface but the recorded
+  divergences, which stand at VL-341 and
+  VL-343, and at VL-342 for
+  HELPFORMS53's two recorded-diverge
+  shapes standing as VL-335 records
+  them. The gate stands at VL-340 in the
+  local VL-119 form as the stated
+  fallback, the codespace route refused
+  at this lane's one probe banked there.
+  ENVFORMS53 stands at VL-341, at
+  thirty-two of thirty-two cells with
+  its five recorded-diverge cells
+  recorded there in full and the Round
+  52 red team's ten attack shapes celled
+  there. JUDGECONF53, TEXTFORMS53,
+  LINEFORMS53, and HELPFORMS53 stand at
+  VL-342, whole at ninety-six,
+  thirty-eight, eighty, and sixty-two
+  cells, the VL-96 cut standing hardened
+  there. LISTFORMS53 stands at VL-343,
+  the fresh surface, at fifteen of
+  fifteen cells with its eight
+  recorded-diverge cells recorded there
+  in full. Storefront item 3 stands
+  PASSING at VL-338. The hosted runs and
+  the step 0 accounts at this round's
+  heads cannot yet be stated as this
+  item ships, and they stand in the
   body's Verified block at each head as
   the polls land, the closure head's
   completion standing charged to VL-345.
@@ -23837,3 +23840,162 @@ is the behavioral spec.
   not merging. No README change stands
   in the round. CONTRACT.md records 53
   of 100 rounds closed with this item.
+- VL-345. Closure completion, the
+  accounting amendment. This item's
+  account stands scoped to the banks
+  standing on disk at its drafting,
+  which stands after the closure head's
+  polls and the head gate's first two
+  launches, and to the live reads it
+  names, and claims no bank beyond those
+  it names. Three pushes stand in this
+  chain at this drafting: the slice
+  791978e05519bffbc74b8ad7a650e70c4c6fc585
+  at tree
+  efd69177f05c14aade97f077ded4386e95629739
+  carrying VL-338 to VL-343, the closure
+  abe9baf173752df690f53386154432efda793df4
+  at tree
+  dfe8659bf2b401775064b30a70c3749e28efdea3
+  carrying VL-344, and this amendment
+  (its sha standing at the push)
+  carrying this item with the round's
+  one repair; assert_trees53.py read the
+  slice and closure trees against their
+  stagings at TREES53: ALL OK, and the
+  head gate's launch 1 stands completed
+  on the closure as staged and its
+  launch 2 on the closure as completed,
+  with their figures in the body's
+  Verified block, its launch 3 standing
+  on this amendment there. The round's
+  one repair stands confined to VL-344
+  in this amendment, in one span with
+  every other byte of its item
+  unchanged: VL-344's regression
+  sentence, which named ENVFORMS53 and
+  LISTFORMS53 as the two surfaces
+  carrying the regression's recorded
+  divergences, where HELPFORMS53 also
+  carries two recorded-diverge shapes,
+  now names the recorded divergences
+  standing at VL-341 and VL-343 and at
+  VL-342 for HELPFORMS53's two
+  recorded-diverge shapes standing as
+  VL-335 records them; the repair
+  answers step 0's one finding at the
+  closure head, the CodeRabbit review
+  comment 5031333794 (Minor), whose
+  premise stands verified against the
+  shipped text, VL-342 itself naming the
+  two shapes in the same item that
+  states the surface's figure, and the
+  finding's probe-summary clause naming
+  the probe bank's summary line, which
+  stands in the probe's standing form
+  and is not a shipped claim. Step 0 at
+  the slice head stands as it stands: no
+  poll stands taken at that head, this
+  lane having pushed the closure before
+  opening the pull request, a lane-side
+  sequencing fault standing disclosed in
+  the closure body's Known deviations
+  and in this item; the slice head's
+  hosted runs stand banked at this
+  lane's hand after the closure push
+  (pr100_checkruns_slice_readback.json,
+  one check run standing, gate completed
+  success;
+  pr100_workflowruns_slice_readback.json,
+  one workflow run standing, ci
+  completed success), and no CodeRabbit
+  shell and no Trunk note could stand at
+  that head before a pull request stood
+  open, both standing as pull request
+  comments. Step 0 at the closure head
+  stands in full: the Trunk note
+  7989485742 at its 403-char waiting
+  form at every poll (c1 to c4, banked
+  whole per form at
+  pr100_comment_<tag>_7989485742.md);
+  the shell 7989490822 standing not yet
+  at c1, in progress at 5,673 chars at
+  the c2 poll, and settled at 10,657
+  chars at the c3 and c4 polls,
+  byte-identical between them, Merge
+  Risk Low, carrying no
+  run-configuration line and no
+  review-limit block in its settled
+  form, its final-review-risk paragraph
+  naming the one finding this item's
+  repair answers; the body reads at
+  43,417 chars at c1, the composed form,
+  and at 43,806 chars from c2 onward
+  with CodeRabbit's 389-char
+  release-notes append standing in them,
+  banked whole at pr100_append_c2.txt;
+  one review stands at this head,
+  6477699650, COMMENTED, submitted
+  2026-12-23T10:46:00Z, at 6,227 chars,
+  carrying its run-configuration line
+  with the labeled Run ID
+  f550b799-e083-46c0-9ebd-ebe2f2a49c7f,
+  with one review comment, 5031333794 at
+  2,152 chars, the Minor finding this
+  item's repair answers, its embedded
+  agent-prompt boilerplate dispositioned
+  on its merits and not followed; the
+  review's title pre-merge check stands
+  dismissed, the title standing in the
+  bench's standing per-round form
+  carried since Round 42; and three
+  hosted check runs standing at the
+  settled polls as gate twice completed
+  success and the CodeRabbit run
+  completed success, at c1 two standing,
+  one gate run in progress and one gate
+  run completed success, and at c2 three
+  standing, the CodeRabbit run in
+  progress and gate twice completed
+  success. The completion head's own
+  final settled account stands charged
+  to Round 54's read-back in this form:
+  the Trunk note's form at every poll of
+  that head with its char count; the
+  shell's standing at each poll with its
+  char count and its settled form or its
+  absence; any review or review comment
+  standing at that head with its
+  disposition; the hosted check runs'
+  standings at the final polls, each run
+  named as it stands there; the final
+  body's restoration at its read-back
+  length with the summary append's
+  standing at that head stated as that
+  read-back finds it; and the merge
+  comment's standing with the queue's
+  forms at the post-landing polls. The
+  negatives at this hand stand in full:
+  step 0 at the completion head stands
+  incomplete at this drafting, its polls
+  standing ahead of this item and
+  charged to Round 54's read-back in the
+  form above; the final body stands
+  unpatched at this drafting, patching
+  whole after this item ships and curing
+  the 389-char summary append standing
+  in the body since the c2 poll, its
+  restoration read-back standing in the
+  gate report and in the charged account
+  above; the head gate's launch 3 stands
+  at the gate as this item ships, its
+  figures completing in the final body's
+  Verified block; the three reviews of
+  this round stand ahead of the merge
+  comment at this drafting, seated on
+  the chain this item completes; and no
+  merge comment stands posted at this
+  drafting, the one /trunk merge comment
+  posting census-first after the final
+  body's restoration, this lane not
+  merging.
