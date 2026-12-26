@@ -25833,3 +25833,76 @@ is the behavioral spec.
   judge-call-failed object in the
   unavailable shape under a judge file
   asserted absent.
+- VL-361. The closure of Round 55: the
+  CONTRACT records 55 of 100. This
+  item's account stands scoped to the
+  round's banks and the shipped texts
+  standing at its drafting, and claims
+  no event beyond those it names; the
+  closure head's settled account stands
+  charged to VL-362 in the form VL-345
+  prescribed, and the completion head's
+  settled account stands charged to
+  Round 56's read-back in the same form,
+  the post-landing hand standing named
+  among the deferred events in VL-362's
+  own enumeration. The chain stands on
+  refine/vl-round55 from main
+  4694d563c6d26bce07c9e602b825ad56b9503aed
+  as the slice carrying VL-354 to VL-360
+  and the closure carrying this item,
+  every commit CONTRACT.md alone, no
+  README change standing in any commit,
+  the pushes and their trees standing as
+  the body's Verified block states them
+  at each head. The round's accounts
+  stand: the read-back of PR 102 at
+  VL-354 with the standards axis's
+  one-line statement discharged, the
+  completion head's settled account
+  discharged in VL-353's form, and the
+  red team's six attack shapes standing
+  celled at VL-359; the standing
+  regression whole at VL-355; the gate
+  in the local VL-119 form at VL-356 on
+  the codespace probe's HTTP 402
+  refusal, its base chain standing at
+  one launch; ENVFORMS55 and LISTFORMS55
+  at VL-357; the four standing surfaces
+  and the hardened VL-96 cut at VL-358;
+  SHOWFORMS55 at VL-359, the show
+  surface standing extended with the
+  Round 54 red team's attack shapes
+  celled; and FILEFORMS55, the fresh
+  surface, at VL-360. Step 0 stands at
+  the slice head as the body's Verified
+  block states it at that head, the pull
+  request standing opened at the slice
+  head before this closure push (Round
+  53's sequencing fault standing as the
+  named caution, not repeated), and step
+  0 at this closure head stands charged
+  to VL-362. One merge comment stands to
+  be posted at this lane's gate by a
+  script that censuses first and asserts
+  the target pull request live before
+  its POST; the lane does not merge.
+  Negatives, in full: the codespace
+  route stands refused at this lane's
+  one probe (HTTP 402 on the account
+  billing disallowance, cs_probe55.txt,
+  367 bytes, probe exit 1), no second
+  probe standing made and no codespace
+  gate standing run, the local VL-119
+  form standing as the round's stated
+  fallback and nothing unrun standing
+  stated as passed; the measurement
+  launch stands whole at exit 0 for
+  every driver, no instrument fault
+  standing at this round's measurement
+  launch, each driver's figure standing
+  on its launch run; and storefront item
+  3 stands PASSING at 163 chars in its
+  three homes, verified at this lane's
+  hand by the census, carried and not
+  repaired.
