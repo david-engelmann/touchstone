@@ -24008,13 +24008,13 @@ is the behavioral spec.
   slice
   791978e05519bffbc74b8ad7a650e70c4c6fc585
   at tree
-  efd69177d59a9a37a442799784437d43a7eac97a
+  efd69177f05c14aade97f077ded4386e95629739
   carrying VL-338 to VL-343, the closure
-  abe9baf19b00b95799d3890b40b12f09e26f7b2a
+  abe9baf173752df690f53386154432efda793df4
   at tree
-  dfe8659b51483d379482d83ee4db30f5b9d9bc62
+  dfe8659bf2b401775064b30a70c3749e28efdea3
   carrying VL-344, and the completion
-  2ff2531238f7b3aa05b58e3ba5a40eac24d61a9b
+  2ff25312e8ea327c37803280d06a85409ab901a3
   at tree
   b4a3db8bde654245fea387c07c6c009164f1f9e4
   carrying VL-345 with the round's one
@@ -24647,18 +24647,18 @@ is the behavioral spec.
   prescribed shapes); the oracle's
   closed event carries no judgment key
   at all, its close predating the judge.
-  The uncut show document over a
-  registry holding a closed experiment
-  therefore diverges at exactly one
-  place: the port's closed object
-  carries the judgment key with the
-  closed event's own judgment object,
-  the oracle's closed object omits the
-  key, and every other byte agrees; over
-  a registry holding no closed
-  experiment the documents agree byte
-  for byte. The freshness census stands
-  verified at this lane's hand by
+  The uncut show document of a closed
+  experiment therefore diverges at
+  exactly one place: the port's closed
+  object carries the judgment key with
+  the closed event's own judgment
+  object, the oracle's closed object
+  omits the key, and every other byte
+  agrees; the show of an experiment that
+  is not closed agrees byte for byte,
+  whatever other experiments its
+  registry holds. The freshness census
+  stands verified at this lane's hand by
   mechanical scan of the base CONTRACT's
   standing items: the definition at
   VL-10 and VL-26; the cut items VL-95,
@@ -24809,3 +24809,262 @@ is the behavioral spec.
   three homes, verified at this lane's
   hand by the census, carried and not
   repaired.
+- VL-353. Closure completion, the
+  accounting amendment. This item's
+  account stands scoped to the banks
+  standing on disk at its drafting,
+  which stands after the closure head's
+  polls and the head gate's first
+  launch, and to the live reads it
+  names, and claims no bank beyond those
+  it names. Three pushes stand in this
+  chain at this drafting: the slice
+  aa9ae64593d77964d9b14b19559022c3ab2d840d
+  at tree
+  e572a6e4312a387716f4fff41cee438fb612f305
+  carrying VL-346 to VL-351, the closure
+  7e0eb9820184d92a57ac3fbb991c7ac72bc33f4c
+  at tree
+  b3c08298f86a1fc0b61fac40f2867ecaaf96983a
+  carrying VL-352, and this amendment
+  (its sha standing at the push)
+  carrying this item with the round's
+  two repairs; assert_trees54.py read
+  the slice and closure trees against
+  their stagings at TREES54: ALL OK, 21
+  of 21 blobs each, and the head gate's
+  launch 1 stands completed on the
+  closure as staged, with its figures in
+  the body's Verified block, its launch
+  2 standing on this amendment there.
+  The round's two repairs stand confined
+  to their items in this amendment, each
+  in exact spans with every other byte
+  of its item unchanged. The first, in
+  VL-346, corrects four hash entries of
+  PR 100's chain that stood garbled in
+  their tails as shipped: the slice tree
+  efd69177d59a9a37a442799784437d43a7eac97a
+  corrected to
+  efd69177f05c14aade97f077ded4386e95629739,
+  the closure commit
+  abe9baf19b00b95799d3890b40b12f09e26f7b2a
+  corrected to
+  abe9baf173752df690f53386154432efda793df4,
+  the closure tree
+  dfe8659b51483d379482d83ee4db30f5b9d9bc62
+  corrected to
+  dfe8659bf2b401775064b30a70c3749e28efdea3,
+  and the completion commit
+  2ff2531238f7b3aa05b58e3ba5a40eac24d61a9b
+  corrected to
+  2ff25312e8ea327c37803280d06a85409ab901a3;
+  the repair answers step 0's finding at
+  the slice head, the CodeRabbit review
+  comment 5062023174 (Minor), whose
+  premise stands verified against the
+  shipped text and the live record at
+  this lane's hand, the commits
+  791978e0, abe9baf1, and 2ff25312
+  standing read live with their trees
+  and parents as the corrected entries
+  state and VL-345's own record of the
+  same objects standing in the corrected
+  form. The second, in VL-351, scopes
+  the show divergence sentence to the
+  selected experiment's own closed
+  event: where the sentence as shipped
+  quantified over a registry holding a
+  closed experiment, it now states the
+  divergence at the show of a closed
+  experiment and the byte agreement of a
+  non-closed experiment's show whatever
+  other experiments its registry holds;
+  the repair answers the CodeRabbit
+  review comment 5062023176 (Minor),
+  whose premise stands verified against
+  the shipped text in the narrow point
+  it names, the mixed cells sf-two-mixed
+  and sf-three-states showing an opened
+  experiment in a registry holding a
+  closed one with its show agreeing byte
+  for byte, and whose second limb, an
+  older closed event lacking a judgment,
+  identifies no measured case on this
+  surface, the port recording a judgment
+  object on every closed line as
+  VL-351's own derivation states, no
+  span beyond the sentence standing
+  changed. Step 0 at the slice head
+  stands in full: the pull request
+  stands opened at that head before the
+  closure push, Round 53's sequencing
+  fault standing as the named caution,
+  not repeated; the Trunk note
+  8099516529 at its 403-char waiting
+  form at every poll (s1 to s4, banked
+  whole per form at
+  pr102_comment_<tag>_8099516529.md);
+  the shell 8099518639 at 5,673 chars at
+  s1 and s2 and settled at 11,700 chars
+  at s3 and s4, byte-identical between
+  them, Merge Risk Low, carrying no
+  run-configuration line and no
+  review-limit block in its settled
+  form; the body reads at 39,128 chars
+  at s1, the composed form, and at
+  39,702 chars from s2 onward with
+  CodeRabbit's 574-char release-notes
+  append standing in them, banked whole
+  at pr102_append_s2.txt; one review
+  stands at this head, 6516191417,
+  COMMENTED, submitted
+  2026-12-26T17:58:00Z, at 5,582 chars,
+  carrying its run-configuration line
+  with the labeled Run ID
+  2c48206d-df9e-49b4-a31c-08ac35e0aaf9,
+  with two review comments, 5062023174
+  at 2,072 chars and 5062023176 at 2,123
+  chars, the two Minor findings this
+  item's repairs answer, their embedded
+  agent-prompt boilerplate dispositioned
+  on its merits and never followed; and
+  the hosted check runs at six at s1
+  (the CodeRabbit run in progress, gate
+  queued and once completed success,
+  Analyze (python) queued, Analyze
+  (rust) and Analyze (actions) in
+  progress), at seven at s2 (CodeQL
+  completed neutral standing added, the
+  CodeRabbit run in progress, gate twice
+  completed success, Analyze (python)
+  and Analyze (actions) completed
+  success, Analyze (rust) in progress),
+  and at seven at the settled polls s3
+  and s4, all completed, gate twice
+  completed success, Analyze (actions),
+  Analyze (python), and Analyze (rust)
+  completed success, CodeQL completed
+  success, and the CodeRabbit run
+  completed success. Step 0 at the
+  closure head stands in full: the Trunk
+  note at its 403-char waiting form at
+  every poll (c1 to c3); the shell
+  re-rendered at 9,710 chars at c1 and
+  standing byte-identical at c2 and c3,
+  Merge Risk Low, carrying no
+  run-configuration line and no
+  review-limit block in its settled
+  form; the body at 46,767 chars at
+  every poll, the composed closure form,
+  no summary append standing at this
+  head, its body reads banked at this
+  head's polls; no new review and no new
+  review comment stood at this head, the
+  slice head's review and review
+  comments standing; and seven hosted
+  check runs at this head, at c1
+  standing with CodeQL completed
+  neutral, the CodeRabbit run completed
+  neutral, gate twice completed success,
+  Analyze (actions) and Analyze (python)
+  completed success, and Analyze (rust)
+  in progress, and at the settled polls
+  c2 and c3 all completed, gate twice
+  completed success, Analyze (actions),
+  Analyze (python), and Analyze (rust)
+  completed success, CodeQL completed
+  success, and the CodeRabbit run
+  completed neutral. The round's
+  lane-side events stand in this item,
+  each in its own clause: the first lane
+  for this round died at setup on a
+  runtime database timeout before
+  anything was pushed, its setup
+  artifacts standing verified for reuse
+  where reused; the second lane died in
+  a daemon restart after the head gate's
+  launch 1 stood launched, the launch
+  completing against the closure staging
+  on its own standing, and this lane,
+  the round's third hand, seating on the
+  second lane's verified banks and
+  finishing the round; stage54.py's
+  first run wrote both stagings and then
+  failed its own opening-line assertion,
+  the adaptation having left the Round
+  53 item number in the two startswith
+  assertions while the staged text opens
+  at VL-346, the assertions corrected to
+  the round's own item and the script
+  re-run whole to STAGE54 OK with the
+  stagings' bytes and blobs identical
+  across the two runs; and the base
+  chain's first launch failed at its
+  build on the lane's missing scratch
+  tmpdir, its account standing at
+  VL-348, no figure from it standing as
+  a gate figure. The placeholder scan
+  stands CLEAN at this drafting over the
+  items draft
+  (placeholder_scan54_items.txt), the
+  staged item texts at the slice and
+  closure stagings
+  (placeholder_scan54_staged.txt), this
+  amendment's staged item texts
+  (stage_a1_newitems.txt, its run banked
+  at placeholder_scan54_a1.txt), and the
+  composed slice and closure bodies
+  (placeholder_scan54_body_slice.txt and
+  placeholder_scan54_body_closure.txt),
+  its control standing at every run, and
+  the codepoint scan stands at zero em
+  dashes and zero en dashes over the
+  same composed bodies with its control
+  standing; the scans over the final
+  body as composed and over the gate
+  report at the final head stand charged
+  to the final body's Verified block,
+  their banks standing in this scratch.
+  The completion head's own final
+  settled account stands charged to
+  Round 55's read-back in this form: the
+  Trunk note's form at every poll of
+  that head with its char count; the
+  shell's standing at each poll with its
+  char count and its settled form or its
+  absence; any review or review comment
+  standing at that head with its
+  disposition; the hosted check runs'
+  standings at the final polls, each run
+  named as it stands there; the final
+  body's restoration at its read-back
+  length with the summary append's
+  standing at that head stated as that
+  read-back finds it, the 574-char
+  append standing in the body since the
+  slice head's s2 poll and cured by the
+  final patch; and the merge comment's
+  standing with the queue's forms at the
+  post-landing polls. The negatives at
+  this hand stand in full: step 0 at the
+  completion head stands incomplete at
+  this drafting, its polls standing
+  ahead of this item and charged to
+  Round 55's read-back in the form
+  above; the final body stands unpatched
+  at this drafting, patching whole after
+  this item ships and curing the
+  574-char summary append; the head
+  gate's launch 2 stands at the gate as
+  this item ships, its figures
+  completing in the final body's
+  Verified block; the three reviews of
+  this round stand ahead of the merge
+  comment at this drafting, seated on
+  the chain this item completes; and no
+  merge comment stands posted at this
+  drafting, the one /trunk merge comment
+  posting census-first after the final
+  body's restoration, this lane not
+  merging.
