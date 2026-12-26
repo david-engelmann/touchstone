@@ -25757,34 +25757,43 @@ is the behavioral spec.
   standing byte-unchanged after every
   view cell; VL-246's hand-written
   malformed registry lines graded
-  through the loader; VL-252's registry
-  path forms and VL-258's write-path
-  forms; the argument and value surfaces
-  at VL-264, VL-270, VL-276, VL-283,
-  VL-288, and VL-294, each stating its
-  predicate with registry bytes compared
-  under the VL-96 cut inside the whole
-  directory snapshot; VL-300 and
-  VL-307's ordering surfaces, their
-  snapshots carrying the file under the
-  cut from the first close; VL-320's
-  line forms, hand-written lines graded
-  by the loader, its snapshots under the
-  cut from the first close; VL-321's
-  rerun, the cut standing applied inside
-  its probes' snapshot comparisons;
-  VL-327's output forms, the whole
-  directory snapshot its predicate;
-  VL-334 and VL-341's environment
-  surface, the whole directory snapshot
-  byte for byte at every step, its
-  registry bytes under the cut at any
-  closed line; VL-343's list surface,
-  its law the whole directory snapshot,
-  the registry file inside it under the
-  cut; VL-349's two surfaces in the same
-  form; VL-350's four standing surfaces,
-  the cut engaging inside their snapshot
+  through the loader, and its one
+  program-appended open, an open of beta
+  appended to the unterminated file with
+  the resulting registry bytes compared
+  whole in both arms, no cell of that
+  surface executing a close and no
+  judgment span standing in any compared
+  byte, the VL-96 cut standing there
+  with no span to take up; VL-252's
+  registry path forms and VL-258's
+  write-path forms; the argument and
+  value surfaces at VL-264, VL-270,
+  VL-276, VL-283, VL-288, and VL-294,
+  each stating its predicate with
+  registry bytes compared under the
+  VL-96 cut inside the whole directory
+  snapshot; VL-300 and VL-307's ordering
+  surfaces, their snapshots carrying the
+  file under the cut from the first
+  close; VL-320's line forms,
+  hand-written lines graded by the
+  loader, its snapshots under the cut
+  from the first close; VL-321's rerun,
+  the cut standing applied inside its
+  probes' snapshot comparisons; VL-327's
+  output forms, the whole directory
+  snapshot its predicate; VL-334 and
+  VL-341's environment surface, the
+  whole directory snapshot byte for byte
+  at every step, its registry bytes
+  under the cut at any closed line;
+  VL-343's list surface, its law the
+  whole directory snapshot, the registry
+  file inside it under the cut; VL-349's
+  two surfaces in the same form;
+  VL-350's four standing surfaces, the
+  cut engaging inside their snapshot
   comparisons where a closed line
   renders; and VL-351's show surface,
   its snapshots comparing after the
@@ -25793,17 +25802,23 @@ is the behavioral spec.
   finds no standing item comparing the
   registry file's own bytes, as the
   program appends them, across the arms
-  without the cut, the file's bytes
-  standing cross-arm only inside
-  whole-directory snapshots under the
-  VL-96 cut, its lines otherwise graded
-  as hand-written text through the
-  loader, asserted byte-unchanged across
-  view cells, or created from absence.
-  No standing item compares the registry
-  file's own appended bytes across the
-  arms without the cut. FILEFORMS55
-  stands at 12 of 12 cells pass
+  without the cut over a sequence
+  holding a close, the file's bytes
+  standing cross-arm otherwise only
+  inside whole-directory snapshots under
+  the VL-96 cut or in VL-246's whole
+  comparison over its appended open, its
+  lines otherwise graded as hand-written
+  text through the loader, asserted
+  byte-unchanged across view cells, or
+  created from absence. No standing item
+  compares the registry file's own
+  appended bytes across the arms without
+  the cut over a sequence holding a
+  close, the uncut file over closes
+  standing unmeasured before this
+  surface. FILEFORMS55 stands at 12 of
+  12 cells pass
   (pre/fileforms55_results.txt, 1,389
   bytes, byte-identical to
   fileforms55_stdout.txt; the probe's
@@ -25906,3 +25921,199 @@ is the behavioral spec.
   three homes, verified at this lane's
   hand by the census, carried and not
   repaired.
+- VL-362. The closure completion,
+  standing as the accounting amendment.
+  This item's account stands scoped to
+  the round's banks and the shipped
+  texts standing at its drafting, and
+  claims no event beyond those it names;
+  the events it defers stand named in
+  its own enumeration: this amendment's
+  push, the final polls at this
+  completion head, the merge comment's
+  posting, the head gate launches'
+  completion, and the post-landing hand
+  itself, the completion head's own
+  final settled account standing charged
+  to Round 56's read-back in this item's
+  form. The pushes stand at three: the
+  slice
+  (e15d093457260fba8b770f6344c287d924065212
+  at tree
+  8122a9ccb5f33eb51a631b051d103269c331ca5f,
+  CONTRACT.md alone, carrying VL-354 to
+  VL-360), the closure
+  (a9d9dd4587beda05c2b40e84e67081f845c5c2ec
+  at tree
+  b3169bc055c56167d290da667dbf01722e97b86c,
+  CONTRACT.md alone, adding VL-361), and
+  this completion (its head and tree
+  standing as the body's Verified block
+  states them, CONTRACT.md alone,
+  carrying the VL-360 repair and this
+  item), every commit carrying the
+  Signed-off-by trailer, no README
+  change standing in any commit, and the
+  survival check standing run before
+  every push against main read fresh at
+  4694d563c6d26bce07c9e602b825ad56b9503aed.
+  The CodeRabbit review (6517218094,
+  COMMENTED, 6,298 chars, Run ID
+  3c089d69-aba7-4235-8832-3595c1d16334)
+  carries one actionable finding,
+  standing valid and repaired confined
+  in this amendment: VL-246's whole
+  registry-bytes comparison over its
+  program-appended open against VL-360's
+  freshness sentence, the finding's
+  premise verified against VL-246's
+  shipped text at this lane's hand
+  before the repair was written (VL-246
+  stating an open of beta appended to
+  the unterminated file with the
+  resulting registry bytes compared
+  whole in both arms, and its predicate
+  stating that no cell of that surface
+  executes a close and no judgment span
+  stands in any compared byte), the
+  repair standing as two confined
+  substitutions in VL-360's census entry
+  and closing sentences, its census
+  entry now carrying VL-246's appended
+  open with its whole comparison and its
+  no-close form, and its closing
+  sentences now scoping the negative to
+  sequences holding a close. The
+  review's remaining content stands as
+  its walkthrough and summary, its
+  pre-merge checks carrying the title
+  check's warning against this pull
+  request's title, the title standing in
+  the rounds' standing form, and its
+  embedded agent-prompt boilerplate
+  standing dispositioned on its merits
+  and not followed; zero review comments
+  stand at every poll. Step 0 at the
+  slice head stands in full (poll55.py
+  polls s1 to s4, banked at
+  pr104_poll_s1.txt, 528 bytes;
+  pr104_poll_s2.txt, 537 bytes;
+  pr104_poll_s3.txt, 587 bytes; and
+  pr104_poll_s4.txt, 587 bytes): the
+  pull request stands opened at the
+  slice head before the closure push
+  (open_pr55.py, body 37,551 chars as
+  composed); the body stands at 37,551
+  chars at s1 and at 38,197 chars from
+  s2 through s4, the 646-char growth
+  standing as CodeRabbit's release-notes
+  append banked whole at
+  pr104_append_s2.txt (646 bytes) and
+  cured by the closure patch, the
+  closure body standing patched whole at
+  37,345 chars with its read-back equal;
+  the Trunk note 8103859249 stands at
+  403 chars at every poll in its
+  standing open form; the CodeRabbit
+  shell 8103861940 stands at 5,673 chars
+  at s1 and s2 and settled at 10,667
+  chars at s3 and s4, byte-identical
+  between them, its settled form
+  carrying its walkthrough, summary,
+  review effort, pre-merge checks, and
+  finishing touches sections with the
+  autopilot checkboxId standing in its
+  settled form; the review stands as
+  this item states it above; and the
+  check runs stand at seven, at s1 the
+  two gate runs completed success with
+  CodeQL queued, CodeRabbit in progress,
+  and Analyze (actions), Analyze
+  (python), and Analyze (rust) in
+  progress, at s2 CodeQL and the three
+  Analyze runs completed success with
+  CodeRabbit in progress, and at s3 and
+  s4 all seven completed success,
+  CodeRabbit among them completed
+  success. Step 0 at the closure head
+  stands in full (poll55.py polls c1 to
+  c3, banked at pr104_poll_c1.txt, 586
+  bytes; pr104_poll_c2.txt, 587 bytes;
+  and pr104_poll_c3.txt, 587 bytes): the
+  body stands at 37,345 chars at every
+  poll, as patched; the note stands at
+  403 chars at every poll; the shell
+  stands settled at 10,242 chars at
+  every poll, byte-identical across
+  them, its closure-head form standing
+  apart from the slice head's settled
+  form; the review stands unchanged at
+  6,298 chars; and the check runs stand
+  at seven, at c1 the two gate runs,
+  CodeQL, Analyze (actions), and Analyze
+  (python) completed success with
+  CodeRabbit completed neutral and
+  Analyze (rust) in progress, and at c2
+  and c3 all seven completed, six at
+  success and CodeRabbit at neutral. The
+  head gate's launches stand as they
+  stand at this drafting: launch 1 (sh
+  gate_head55.sh 1 stage_closure) stands
+  launched at 21:25Z and standing in the
+  shared build slot's queue at this
+  drafting, another lane's chain holding
+  the slot since before its launch, and
+  launch 2 stands to be launched on this
+  completion's staging under the same
+  queue; no head gate figure stands
+  stated as passed at any head of this
+  round, the launches' completion
+  standing named among this item's
+  deferred events and charged to Round
+  56's read-back with their banks. This
+  lane's composition faults stand in
+  their own clause, banked at
+  lane_faults55.txt (1,094 bytes):
+  copy_setup55.py's first run at exit 1
+  on the oracle copy step, corrected by
+  its isdir guard and re-run whole;
+  poll55.py's first s1 invocation at
+  exit 1 on its argument order, its
+  failed bank standing overwritten by
+  the corrected run's bank at the same
+  name; and patch_body55.py's two failed
+  closure invocations at exit 1 on its
+  argument order and its standing
+  default body file, the full argument
+  form exiting 0 with the read-back
+  equal; no shipped figure stands
+  touched by any of them. The
+  placeholder scan stands CLEAN at this
+  drafting over the items draft
+  (placeholder_scan55_items.txt), the
+  staged item texts at the slice and
+  closure stagings
+  (placeholder_scan55_staged.txt), this
+  amendment's staged item texts
+  (stage_a1_newitems.txt, its run banked
+  at placeholder_scan55_a1.txt), and the
+  composed slice and closure bodies
+  (placeholder_scan55_body_slice.txt and
+  placeholder_scan55_body_closure.txt),
+  its control standing at every run, and
+  the codepoint scan stands at zero em
+  dashes and zero en dashes over the
+  same composed bodies with its control
+  standing; the scans over the final
+  body as composed and over the gate
+  report at the final head stand charged
+  to the final body's Verified block and
+  the gate report. The final head's step
+  0 account stands in this item, in the
+  final body's Verified block, and in
+  this round's gate report, each in its
+  own form; one merge comment stands to
+  be posted at this lane's gate by a
+  script that censuses first and asserts
+  the target pull request live before
+  its POST; the lane does not merge.
