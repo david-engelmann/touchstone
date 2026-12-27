@@ -26916,10 +26916,12 @@ is the behavioral spec.
   single defect "no such registry,
   <path>" on both arms, which check
   prints on stdout at exit 1, the path
-  spelled as the invocation spells it;
-  and an empty file loads as zero events
-  and zero defects, the sound form at
-  exit 0. The freshness census stands
+  standing in its normalized display
+  form, its dot and empty components
+  dropped, as both arms render it; and
+  an empty file loads as zero events and
+  zero defects, the sound form at exit
+  0. The freshness census stands
   verified at this lane's hand by
   mechanical scan of the base CONTRACT's
   standing items (the scan banked at
@@ -27077,3 +27079,200 @@ is the behavioral spec.
   three homes, verified at this lane's
   hand by the census, carried and not
   repaired.
+- VL-372. The closure completion,
+  standing as the accounting amendment
+  to VL-371, which stands as shipped at
+  the closure. This item's account
+  stands scoped to what stands in it:
+  the completion head's own step 0
+  account, this completion push, the
+  head gate launches' completion with
+  their banks, the merge comment, and
+  the post-landing hand stand outside
+  it, each named here as deferred and
+  charged to Round 57's read-back in
+  this form, the omitted-head remedy
+  standing as the scoped charge and not
+  as a finding against this round; the
+  owner's three reviews and the landing
+  stand outside it as the owner's acts.
+  The round's chain stands at three
+  commits on refine/vl-round56 from main
+  176bed4c69889e132685de7691c36ed730e26231,
+  every commit CONTRACT.md alone: the
+  slice
+  af8468c5fb5f805dacd5989e01e363afe88de1ae
+  at tree
+  0d1cbc5c13fcb80169a589572e05fba5006fc118
+  carrying VL-363 to VL-370, the closure
+  32389f180ec0aa82b890895654e00b7e27fa80a0
+  at tree
+  8b6b40a8f4b61ca3bdd30128ebd50f1a876efd36
+  carrying VL-371, and this completion
+  at its tree as the body's Verified
+  block states it, carrying this item
+  and the round's one repair, the pushes
+  standing at three. The placeholder
+  scan stands CLEAN over every text this
+  item's claim names: the staged item
+  texts at the slice, closure, and
+  completion stagings, the three
+  composed bodies, and the Round 56 gate
+  report in its final form, its runs
+  banked at
+  placeholder_scan56_items.txt,
+  placeholder_scan56_staged.txt,
+  placeholder_scan56_body_slice.txt,
+  placeholder_scan56_body_closure.txt,
+  placeholder_scan56_body_final.txt,
+  placeholder_scan56_a1.txt, and
+  placeholder_scan56_gate_report.txt,
+  its control standing proven on planted
+  brace and substitution tokens before
+  each run. The round's one repair
+  stands confined to VL-370: the slice
+  head's one CodeRabbit review
+  (6518524516, COMMENTED, 7,067 chars,
+  its run-configuration line carrying
+  the labeled Run ID
+  bec594f3-de7c-469b-b995-fe03dd26b868)
+  carries one review comment
+  (5063920550, 872 chars) with one
+  actionable finding, a Minor against
+  VL-370's boundary sentence, that the
+  absent registry's defect path stands
+  spelled as the invocation spells it;
+  the finding stands valid, its premise
+  verified at this hand against the
+  shipped source before the repair (the
+  port's RegPath::from_typed renders its
+  display through
+  normalize_path_display, which drops
+  the dot and empty components, and the
+  oracle's Path rendering drops them
+  likewise) and by direct measurement
+  (both arms print "no such registry,
+  missing.jsonl" for the spelling
+  ./missing.jsonl, each at exit 1), and
+  the repair stands in this completion:
+  VL-370's boundary clause, "the path
+  spelled as the invocation spells it",
+  stands replaced by "the path standing
+  in its normalized display form, its
+  dot and empty components dropped, as
+  both arms render it", VL-370 otherwise
+  standing as shipped at the slice, the
+  repair confined to that one clause in
+  that one item, and CodeRabbit's
+  addressed marker standing to be
+  appended to its review comment at this
+  head as the completion head's polls
+  record it, no dismissal standing in
+  this round. The codespace probe's HTTP
+  402 refusal (cs_probe56.txt, 482
+  bytes, probe exit 1, at
+  2026-12-26T23:56:45Z) stands in
+  VL-365, in VL-371's Negatives, in this
+  pull request's body, in the Round 56
+  gate report, and in this item. Step 0
+  at the slice head stands complete at
+  four polls, s1 to s4: the Trunk note
+  8108855885 stood at its 403-char
+  waiting form at every poll; the shell
+  8108858062 stood at 5,673 chars at s1
+  and s2 and settled at 10,234 chars at
+  s3 and s4, byte-identical between
+  them, its settled form carrying its
+  walkthrough, summary, review effort,
+  pre-merge checks, and finishing
+  touches sections with the autopilot
+  checkboxId standing in its settled
+  form; the body stood at 42,029 chars
+  at s1, the composed form, and at
+  42,565 chars from s2 onward with
+  CodeRabbit's 536-char release-notes
+  append standing in it, banked whole at
+  pr106_append_s2.txt; one review
+  6518524516 stood COMMENTED at 7,067
+  chars from s3 with one review comment
+  5063920550 at 872 chars carrying the
+  finding the repair above answers, its
+  pre-merge checks carrying no warning
+  standing against the title at this
+  head, and its embedded agent-prompt
+  boilerplate dispositioned on its
+  merits and never followed; the check
+  runs stood at six at s1 (one gate run
+  completed success, one gate run in
+  progress, CodeRabbit in progress, and
+  the three Analyze runs in progress),
+  at seven at s2 (CodeQL completed
+  success, the two gate runs completed
+  success, the three Analyze runs
+  completed success, and CodeRabbit in
+  progress), and at s3 and s4 all seven
+  completed success, CodeRabbit among
+  them completed success; the s3 poll's
+  first invocation was cut at the tool
+  layer after its body, comment, review,
+  and review comment banks stood
+  written, and the poll stands re-run
+  whole at the same tag, its banks
+  standing from the completed run. Step
+  0 at the closure head stands complete
+  at three polls, c1 to c3: the Trunk
+  note stood at its 403-char waiting
+  form at every poll; the shell stood at
+  12,545 chars at c1 and settled at
+  9,809 chars at c2 and c3,
+  byte-identical between them, its
+  closure-head settled form standing
+  apart from the slice head's; the body
+  stood at 47,270 chars at every poll,
+  as patched, read-back equal at
+  body_restored56.md, the slice head's
+  536-char release-notes append standing
+  cured by the closure patch and not
+  standing at this head; no new review
+  and no new review comment stood at
+  this head, the slice head's review and
+  its comment standing; and seven check
+  runs stood at this head, at c1 four
+  completed success (the two gate runs,
+  Analyze (actions), and Analyze
+  (python)) with CodeQL and CodeRabbit
+  completed neutral and Analyze (rust)
+  in progress, and at c2 and c3 all
+  seven completed, six at success and
+  CodeRabbit at neutral. The lane-side
+  composition faults stand each in its
+  own clause: the closure body's first
+  compose invocation stopped on
+  final_items56.json standing absent
+  (FileNotFoundError, exit 1) before any
+  body stood composed, cured by banking
+  the final items from the staged
+  closure CONTRACT, the corrected
+  invocation composing whole; the
+  closure body's patch script stood
+  refused at two invocations before it
+  patched (its first invocation stopped
+  on its argument count, IndexError,
+  exit 1, and its second on its default
+  body file standing absent,
+  FileNotFoundError, exit 1, each before
+  any API call), the corrected
+  invocation patching whole and reading
+  back equal; and the head gate's first
+  launch stands queued on the shared
+  build slot at this item's drafting,
+  its completion and the launches on
+  this completion's staging standing
+  charged to Round 57's read-back with
+  their banks, no launch standing stated
+  as passed before it runs. One merge
+  comment stands to be posted at this
+  lane's gate by a script that censuses
+  first and asserts the target pull
+  request live before its POST; the lane
+  does not merge.
