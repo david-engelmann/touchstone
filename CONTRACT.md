@@ -27619,30 +27619,35 @@ is the behavioral spec.
   cs_probe57.txt (482 bytes, verified on
   disk at this hand), probe exit 1, and
   no second probe stands made. Both
-  gates therefore ran whole in the local
-  VL-119 fallback form. The base chain
-  stood at one launch of record (sh
-  chain57.sh 1): the lane's first chain
-  launch, started at 05:58Z, stood
-  queued on the build slot behind the
-  standing holders for the whole of its
-  life, never acquired the slot, and
-  wrote no bank, its driver log standing
-  empty; a runtime restart then killed
-  every process on the box, the queued
-  launch among them, and the launch
-  stands relaunched whole, the relaunch
-  acquiring the slot at 07:45:28Z with
-  its probe open at attempt 0 and
-  standing as the launch of record:
-  VERIFY_BASE57: ALL OK with the base
-  extraction verified blob by blob
-  against the base tree, the build exit
-  0, and the gate block standing whole
-  at gate_base_launch1.log (6,350 bytes,
-  verified on disk at this hand) at the
-  full test lines 3, 0, 24, 20, 0 passed
-  (47 tests) with TEST_EXIT=0,
+  gates therefore stand in the local
+  VL-119 fallback form: the base gate
+  ran whole at the base chain's one
+  launch of record, and the head gate
+  stands at its launches over the
+  closure and completion stagings, their
+  completion standing as VL-383 records
+  it. The base chain stood at one launch
+  of record (sh chain57.sh 1): the
+  lane's first chain launch, started at
+  05:58Z, stood queued on the build slot
+  behind the standing holders for the
+  whole of its life, never acquired the
+  slot, and wrote no bank, its driver
+  log standing empty; a runtime restart
+  then killed every process on the box,
+  the queued launch among them, and the
+  launch stands relaunched whole, the
+  relaunch acquiring the slot at
+  07:45:28Z with its probe open at
+  attempt 0 and standing as the launch
+  of record: VERIFY_BASE57: ALL OK with
+  the base extraction verified blob by
+  blob against the base tree, the build
+  exit 0, and the gate block standing
+  whole at gate_base_launch1.log (6,350
+  bytes, verified on disk at this hand)
+  at the full test lines 3, 0, 24, 20, 0
+  passed (47 tests) with TEST_EXIT=0,
   CLIPPY_EXIT=0, FMT_EXIT=0, and
   SCAN_EXIT=0 and the whole-tree
   codepoint scan over 21 of 21 files,
@@ -28471,3 +28476,142 @@ is the behavioral spec.
   163 chars in its three homes, verified
   at this lane's hand by the census,
   carried and not repaired.
+- VL-383. The closure completion of
+  Round 57, standing as the accounting
+  amendment in the form of VL-372. The
+  chain stands at three commits on
+  refine/vl-round57 from main
+  d3ffc5b81e462280961ad80c41fd94489c4668b0,
+  every commit CONTRACT.md alone: the
+  slice
+  1660aa36d237695e9640a8a82ddcec0c7ef90ed7
+  at tree
+  de8e13648f06c1f5e73ffc864fc49326c57c9c0c
+  carrying VL-373 to VL-381, the closure
+  f01dfd925d91842783124c49fa657fc153c0325f
+  at tree
+  9920fa6a88008c75f6c5a2d9063b437b224cec35
+  carrying VL-382, and this completion
+  at its own tree as the body's Verified
+  block states it, carrying the VL-375
+  repair and this item; the pushes stand
+  at three, each building its tree on
+  its parent's tree with the complete
+  file list, and each pushed tree stands
+  read against its staging blob for
+  blob, 21 of 21, no mismatches. This
+  completion carries one repair,
+  confined to CONTRACT.md: VL-375's
+  fallback sentence, against which the
+  slice head's one CodeRabbit finding
+  stood valid, stands reworded to
+  separate the fallback's selection from
+  the head gate's completion, the
+  sentence standing in its repaired form
+  at VL-375 in this tree, the finding's
+  premise verified against the shipped
+  text before the repair and the repair
+  standing in no other file. Step 0
+  stands settled at the closure head:
+  the Trunk note 8116002447 stood at its
+  403-char waiting form at every poll,
+  c1 to c3; the shell 8116004012 stood
+  at 10,565 chars at every poll,
+  byte-identical across them, its
+  closure-head form standing apart from
+  the slice head's settled form; the
+  body stood at 57,143 chars at every
+  poll, as patched, read back equal at
+  body_restored57.md, the slice head's
+  473-char release-notes append standing
+  cured by the closure patch and not
+  standing at this head; the slice
+  head's review stood unchanged at 8,263
+  chars; its review comment stood at 867
+  chars from c1, CodeRabbit's addressed
+  marker standing appended (836 + 31 =
+  867, the marker reading "Addressed in
+  commit f01dfd9" in its banked form,
+  the repair it names standing in this
+  completion as this item records it,
+  not in the closure commit the marker
+  cites); seven check runs stood at this
+  head, all completed at every poll, six
+  at success and CodeRabbit at neutral.
+  The head gate's launches stand as
+  follows at this item's drafting:
+  launch 1, on the closure staging (sh
+  gate_head57.sh 1 stage_closure),
+  stands launched with its checkout
+  re-prepared from the final closure
+  staging under prep_head57.py and
+  queued on the shared build slot;
+  launch 2 stands to be launched on this
+  completion staging at this body's
+  drafting; the launches' completion and
+  their banks stand charged to Round
+  58's read-back where they do not
+  complete before this lane's gate,
+  stated as a charge and never as a
+  completed fact, and where they
+  complete before the gate their account
+  stands in the gate report's final
+  form. No placeholder or unsubstituted
+  token stands in any text this round
+  ships: the scan stands run over the
+  items draft
+  (placeholder_scan57_items.txt), over
+  the staged CONTRACT texts at the
+  slice, closure, and completion
+  stagings
+  (placeholder_scan57_staged.txt), over
+  the body as composed at the slice head
+  (placeholder_scan57_body_slice.txt),
+  as composed at the closure head
+  (placeholder_scan57_body_closure.txt),
+  and as composed at this completion
+  head
+  (placeholder_scan57_body_final.txt),
+  and over the gate report at the
+  closure head
+  (placeholder_scan57_gate_closure.txt)
+  and at this completion head
+  (placeholder_scan57_gate_final.txt),
+  each run standing PLACEHOLDER_SCAN57:
+  CLEAN with the scan's control
+  standing, the staged scan's first
+  banked run standing preserved at
+  placeholder_scan57_staged_run1.txt at
+  two failures on the scan's own
+  vocabulary alone, no hard hit standing
+  in any run, and the items and staged
+  banks standing re-run over the final
+  texts after VL-382's final drafting,
+  the re-runs standing CLEAN at the same
+  names. The events standing deferred at
+  this head stand enumerated here, each
+  by name: this completion head's own
+  step 0 polls, standing charged to
+  Round 58's read-back in this item's
+  form; the head gate's launches'
+  completion, standing charged to Round
+  58's read-back where it does not
+  complete before the gate; the one
+  merge comment, standing to be posted
+  at this lane's gate by a script that
+  censuses first and asserts the target
+  pull request live before its POST; and
+  the post-landing hand itself, standing
+  charged to Round 58's read-back. The
+  lane does not merge. Negatives stand
+  in full at VL-382 and stand carried
+  here: the codespace route refused at
+  the one probe with no second probe
+  made, the base chain's first launch
+  killed in a runtime restart before any
+  bank stood with its relaunch standing
+  as the launch of record, no instrument
+  fault at the measurement or probe
+  launches, and storefront item 3
+  standing PASSING, carried and not
+  repaired.
