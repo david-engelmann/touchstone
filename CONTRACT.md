@@ -26117,3 +26117,1162 @@ is the behavioral spec.
   script that censuses first and asserts
   the target pull request live before
   its POST; the lane does not merge.
+- VL-363. Read-back of Round 55, PR 104
+  discharged in the standing form of
+  VL-317, drift-aware. The chain stood
+  on refine/vl-round55 from main
+  4694d563c6d26bce07c9e602b825ad56b9503aed,
+  every commit CONTRACT.md alone: the
+  slice
+  e15d093457260fba8b770f6344c287d924065212
+  at tree
+  8122a9ccb5f33eb51a631b051d103269c331ca5f
+  carrying VL-354 to VL-360, the closure
+  a9d9dd4587beda05c2b40e84e67081f845c5c2ec
+  at tree
+  b3169bc055c56167d290da667dbf01722e97b86c
+  carrying VL-361, and the completion
+  c0532498a0d3c3d3bb7ffd668ed5815034b2d336
+  at tree
+  35011f372f38b4d050b5c628c52d2e34fcaf277f
+  carrying the VL-360 repair and VL-362.
+  The round landed as squash
+  176bed4c69889e132685de7691c36ed730e26231
+  merged 2026-12-26T22:00:57Z, single
+  parent 4694d563, its tree 35011f37
+  identical to the final head, the
+  lane's final body standing at 47,010
+  chars, the merge comment 8104167075
+  posted at the lane's gate, and the
+  owner's landing comment standing as
+  8106724127 at 860 chars. The owner
+  completion record stands appended in
+  the body, the body standing at 54,833
+  chars at this hand. The pull request
+  stood opened at the slice head before
+  the closure push, Round 53's
+  sequencing fault standing as the named
+  caution, not repeated. At the slice
+  head the Trunk note 8103859249 stood
+  at its 403-char waiting form at every
+  poll, s1 to s4; the shell 8103861940
+  stood at 5,673 chars at s1 and s2 and
+  settled at 10,667 at s3 and s4,
+  byte-identical between them, its
+  settled form carrying its walkthrough,
+  summary, review effort, pre-merge
+  checks, and finishing touches sections
+  with the autopilot checkboxId standing
+  in its settled form; the body stood at
+  37,551 chars at s1, the composed form,
+  and at 38,197 chars from s2 onward
+  with CodeRabbit's 646-char
+  release-notes append standing in it,
+  banked whole at pr104_append_s2.txt;
+  one review 6517218094 stood COMMENTED
+  at 6,298 chars, its run-configuration
+  line carrying the labeled Run ID
+  3c089d69-aba7-4235-8832-3595c1d16334,
+  with zero review comments at every
+  poll, the review carrying one
+  actionable finding standing valid
+  against VL-246's shipped text and
+  repaired confined in the completion at
+  VL-360, its pre-merge checks carrying
+  the title check's warning against the
+  pull request's title, the title
+  standing in the rounds' standing form,
+  the warning standing dismissed with
+  its reason in the Round 55 gate
+  report, and its embedded agent-prompt
+  boilerplate dispositioned on its
+  merits and never followed; the slice
+  head's check runs stood at seven, at
+  s1 the two gate runs completed success
+  with CodeQL queued, CodeRabbit in
+  progress, and the three Analyze runs
+  in progress, at s2 CodeQL and the
+  three Analyze runs completed success
+  with CodeRabbit in progress, and at s3
+  and s4 all seven completed success,
+  CodeRabbit among them completed
+  success. At the closure head the note
+  stood at its 403-char waiting form at
+  every poll, c1 to c3; the shell
+  settled at 10,242 chars at every poll,
+  byte-identical across them, its
+  closure-head form standing apart from
+  the slice head's; the body stood at
+  37,345 chars at every poll, as
+  patched, read-back equal, no summary
+  append standing at this head; no new
+  review and no new review comment stood
+  at this head, the slice head's review
+  standing; and seven check runs stood
+  at this head, at c1 the two gate runs,
+  CodeQL, Analyze (actions), and Analyze
+  (python) completed success with
+  CodeRabbit completed neutral and
+  Analyze (rust) in progress, and at c2
+  and c3 all seven completed, six at
+  success and CodeRabbit at neutral. The
+  completion head's final settled
+  account stands discharged here in the
+  form VL-362 records: at the completion
+  head's polls, f1 to f3, the Trunk note
+  stood at its 403-char waiting form at
+  every poll; the shell settled at
+  10,246 chars at every poll,
+  byte-identical across them; the body
+  stood at 47,010 chars at every poll,
+  as patched, read back equal at
+  body_restored55.md, the slice head's
+  646-char release-notes append standing
+  cured by the closure patch and not
+  standing at this head; the slice
+  head's review stood unchanged at 6,298
+  chars, no new review and no new review
+  comment standing at this head; seven
+  check runs stood at this head, at f1
+  four completed success (the two gate
+  runs, Analyze (actions), and Analyze
+  (python)) with CodeQL and CodeRabbit
+  completed neutral and Analyze (rust)
+  in progress, and at f2 and f3 all
+  seven completed, six at success and
+  CodeRabbit at neutral; the head gate's
+  four launches stand completed with
+  their banks: launch 1, on the closure
+  staging, banked VERIFY_EXIT=0 and
+  TEST_EXIT=0 in its partial log
+  (gate_head_launch1.log, 4,550 bytes,
+  verified on disk at this hand) and was
+  killed mid-run by a runtime restart
+  before its clippy, fmt, and scan
+  steps; launch 2, on the completion
+  staging, died in the queue at the same
+  restart, no log standing; launch 3 ran
+  on a stale checkout holding the
+  closure staging's CONTRACT against the
+  completion staging it named
+  (gate_head_launch3.log, 6,389 bytes,
+  verified on disk at this hand), a
+  lane-side launch fault, at
+  VERIFY_EXIT=1 on the CONTRACT
+  mismatch, its gate block standing
+  green over the closure tree with
+  TEST_EXIT=0, CLIPPY_EXIT=0,
+  FMT_EXIT=0, and SCAN_EXIT=0; and
+  launch 4, on a fresh checkout of the
+  completion staging
+  (gate_head_launch4.log, 6,193 bytes,
+  verified on disk at this hand), stands
+  as the head gate of record on the
+  completion tree at VERIFY_EXIT=0, the
+  full test lines at 3, 0, 24, 20, 0
+  passed (47 tests), TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0,
+  SCAN_EXIT=0, and the whole-tree
+  codepoint scan over 21 of 21 files;
+  the one merge comment 8104167075 stood
+  posted census-first at the lane's
+  gate, the lane not merging; and at the
+  post-landing polls, landed, landed2,
+  landed3r, landed4, landed5, and
+  landed6 (the first landed3 poll killed
+  mid-run by the same runtime restart,
+  its stdout bank standing at 0 bytes
+  with its body bank standing whole, the
+  hand re-polled as landed3r), the note
+  stood at its 138-char queued form at
+  landed and landed2 and at its 228-char
+  merged form from landed3r onward, the
+  shell stood at 10,246 chars at landed
+  and landed2 and re-rendered at 9,798
+  chars from landed3r, byte-identical at
+  landed5 and landed6, the body stood at
+  47,010 chars at every post-landing
+  poll, the merge comment stood at 12
+  chars, the review stood unchanged at
+  6,298 chars, and the check runs stood
+  at eight already at landed and
+  landed2, the Trunk Merge Queue (main)
+  run among them standing queued, that
+  run standing completed success from
+  landed3r, and all eight standing
+  completed at landed6, seven at success
+  and CodeRabbit at neutral. The gate's
+  resolution stands in one line: the
+  codespace route stood refused at the
+  lane's one probe, refused HTTP 402 on
+  the account billing disallowance at
+  2026-12-26T20:02:35Z, banked at
+  cs_probe55.txt (367 bytes, verified on
+  disk at this hand), no second probe
+  standing made, and the gate ran whole
+  at both trees in the local VL-119
+  fallback form, the base chain standing
+  at one launch (gate_base_launch1.log,
+  6,350 bytes, verified on disk at this
+  hand; the full test lines at 3, 0, 24,
+  20, 0 passed, 47 tests, with
+  TEST_EXIT=0, CLIPPY_EXIT=0,
+  FMT_EXIT=0, and SCAN_EXIT=0 and the
+  whole-tree codepoint scan over 21 of
+  21 files; census55_l1.log at CENSUS55:
+  ALL OK; pin_summary_l1.txt, 4,089
+  bytes, verified on disk at this hand,
+  at 241 passing and 0 failed, the pin
+  suite's Round 52 carry standing
+  discharged by the Round 53 red team's
+  re-run and not re-charged), and the
+  head gate standing at its four
+  launches as the completion head's
+  account above states them, launch 4
+  standing as the gate of record on the
+  completion tree. The spec fidelity
+  axis stands APPROVE WITHHELD with two
+  Minors. The standards axis stands
+  APPROVE WITHHELD with two Minors. The
+  red team axis stands APPROVE with no
+  findings. Round 55's VL-360 freshness
+  census omits the differential harness
+  items that compare the registry bytes
+  across the arms as a named stream
+  under the VL-96 cut (VL-18, and its
+  lineage at VL-66, VL-74, and VL-82,
+  with VL-228 and VL-234 in the same
+  form), and its closing clause states
+  the file's bytes stand cross-arm only
+  inside whole-directory snapshots under
+  the cut or in VL-246's whole
+  comparison, the operative negative
+  standing true against every one of
+  them. The check runs stood at eight
+  already at the landed and landed2
+  polls, the Trunk Merge Queue (main)
+  run among them standing queued, not at
+  eight from landed3r as the Round 55
+  gate report's post-landing account
+  states. The codespace probe's HTTP 402
+  refusal stands in VL-356, in VL-361's
+  Negatives, in PR 104's body, and in
+  the Round 55 gate report, but in no
+  clause of VL-362. The Round 55 gate
+  report's completion-head account
+  states five completed success at the
+  f1 poll, where its own banked census
+  holds four completed success with
+  CodeQL and CodeRabbit both completed
+  neutral and Analyze (rust) in
+  progress, CodeRabbit's neutral
+  standing at f1 standing folded into
+  the success count. The red team's six
+  FILEFORMS55 attack shapes stand celled
+  at VL-369 in FILEFORMS56's extended
+  cells in the attack bank's own names,
+  rt_attack_fileforms55_out.txt carried
+  by name there, the charge standing
+  discharged in that surface. Storefront
+  item 3 stands PASSING, verified at
+  this hand in the seating run (163
+  chars, byte-identical in the
+  repository description, README line 3,
+  and the Cargo.toml description),
+  carried and not repaired.
+- VL-364. The standing regression stands
+  measured on the chain binary (sha256
+  297d2fb6b1d999a3ba18f379e4d0a4ba6442e5030aae1ec54089823933b86b1e,
+  built from the base tree and copied to
+  cs-bin/touchstone with its hash banked
+  equal at cs_bin_sha256.txt, 84 bytes):
+  the base gate's full test lines at 3,
+  0, 24, 20, 0 passed (47 tests) with
+  TEST_EXIT=0, CLIPPY_EXIT=0,
+  FMT_EXIT=0, and SCAN_EXIT=0 and the
+  whole-tree codepoint scan over 21 of
+  21 files (gate_base_launch1.log), the
+  census at CENSUS56: ALL OK
+  (census56_l1.log), the pin suite at
+  241 passing and 0 failed
+  (pin_summary_l1.txt), BATTERY28 at 25
+  of 25 (pre/battery48_results.txt,
+  2,358 bytes, byte-identical to
+  battery56_stdout.txt), WALK13 at 10 of
+  10 (pre/walk48_results.txt, 1,088
+  bytes, byte-identical to
+  walk56_stdout.txt), and ORDERFORMS48
+  at 28 of 28
+  (pre/orderforms48_results.txt, 858
+  bytes, byte-identical to
+  orderforms56_stdout.txt). The base
+  chain stands at one launch, its slot
+  acquired at 00:14:24Z, its probe open
+  at attempt 0, every step at exit 0,
+  standing as the gate of record. The
+  pin suite's Round 52 carry stands
+  discharged by the Round 53 red team's
+  re-run and is not re-charged; its
+  figure stands here as the standing
+  regression's own count, run whole at
+  this launch.
+- VL-365. The gate at both trees in the
+  local VL-119 form as this round's
+  stated fallback. This item's account
+  stands scoped to the gate banks
+  standing on disk at its drafting,
+  which stands at this lane's staging of
+  the slice and this closure, the head
+  gate's launches standing as the body's
+  Verified block states them at each
+  head, and claims no bank beyond those
+  it names. The codespace route stands
+  refused at this lane's one probe of a
+  touchstone codespace create, refused
+  at HTTP 402 on the account billing
+  disallowance (Usage not allowed: out
+  of monthly free usage or budget
+  exceeded) at 2026-12-26T23:56:45Z,
+  probe exit 1, banked at cs_probe56.txt
+  (482 bytes), no second probe standing
+  made, and the gate runs locally in the
+  VL-119 form as the stated fallback,
+  the merge verdict standing on hosted
+  green on the exact head. The base
+  chain stands at one launch: its slot
+  acquired at 00:14:24Z, its probe open
+  at attempt 0, verify_base exit 0,
+  build exit 0, the gate block done,
+  census exit 0, pin suite exit 0, and
+  the launch done at 00:20:36Z, standing
+  as the gate of record. The launch's
+  banks stand as chain56_status.txt (343
+  bytes), chain56_launch1_driver.log (0
+  bytes), verify_base_l1.log (297
+  bytes), build_base_l1.log (574 bytes),
+  gate_base_launch1.log (6,350 bytes),
+  chain_binary_l1.sha256 (142 bytes),
+  census56_l1.log (607 bytes),
+  pin_suite_l1.log (17,642 bytes), and
+  pin_summary_l1.txt (4,089 bytes), the
+  gate figures standing here, its test
+  lines at 3, 0, 24, 20, 0 passed (47
+  tests) with TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0, and
+  SCAN_EXIT=0 and the whole-tree
+  codepoint scan over 21 of 21 files,
+  its regression and pin figures
+  standing at VL-364, and its chain
+  binary at sha256
+  297d2fb6b1d999a3ba18f379e4d0a4ba6442e5030aae1ec54089823933b86b1e,
+  copied to cs-bin/touchstone with its
+  hash banked at cs_bin_sha256.txt (84
+  bytes) and equal. The probe launches
+  stand banked at probe53_run.txt (901
+  bytes), probe_judgeconf56_run.txt
+  (2,636 bytes),
+  probe_textforms56_run.txt (1,487
+  bytes), probe_lineforms56_run.txt
+  (2,941 bytes),
+  probe_helpforms56_run.txt (2,645
+  bytes), probe_envforms56_run.txt
+  (5,107 bytes),
+  probe_listforms56_run.txt (2,618
+  bytes), probe_showforms56_run.txt
+  (2,068 bytes),
+  probe_fileforms56_run.txt (2,182
+  bytes), and probe_checkforms56_run.txt
+  (407 bytes), with the cut hardening's
+  verification banked at
+  cut_check56_out.txt (1,398 bytes), the
+  probes taking no build slot and
+  running at their calling. The
+  measurement launch stands banked at
+  measure56_status.txt (228 bytes), with
+  its drivers' stdout banks at
+  battery56_stdout.txt (2,358 bytes),
+  walk56_stdout.txt (1,088 bytes),
+  orderforms56_stdout.txt (858 bytes),
+  judgeconf56_stdout.txt (2,613 bytes),
+  textforms56_stdout.txt (1,080 bytes),
+  lineforms56_stdout.txt (2,114 bytes),
+  helpforms56_stdout.txt (1,534 bytes),
+  envforms56_stdout.txt (5,223 bytes),
+  listforms56_stdout.txt (2,522 bytes),
+  showforms56_stdout.txt (2,001 bytes),
+  fileforms56_stdout.txt (2,115 bytes),
+  and checkforms56_stdout.txt (510
+  bytes) and its results banks at
+  pre/battery48_results.txt (2,358
+  bytes), pre/walk48_results.txt (1,088
+  bytes), pre/orderforms48_results.txt
+  (858 bytes),
+  pre/judgeconf56_results.txt (2,613
+  bytes), pre/textforms56_results.txt
+  (1,080 bytes),
+  pre/lineforms56_results.txt (2,114
+  bytes), pre/helpforms56_results.txt
+  (1,534 bytes),
+  pre/envforms56_results.txt (5,223
+  bytes), pre/listforms56_results.txt
+  (2,522 bytes),
+  pre/showforms56_results.txt (2,001
+  bytes), pre/fileforms56_results.txt
+  (2,115 bytes), and
+  pre/checkforms56_results.txt (510
+  bytes), the measurement launch taking
+  no build slot and running at its
+  calling; every driver stood at exit 0
+  at that launch, no instrument fault
+  standing at this round's measurement
+  launch, the probes' support modules
+  (probe53.py, jc48.py, and manual56.py)
+  standing copied into this round's
+  scratch at its setup with their
+  contents unchanged. The head gate's
+  launches stand as the body's Verified
+  block states them at each head, their
+  banks standing named there with their
+  sizes.
+- VL-366. ENVFORMS56 and LISTFORMS56,
+  the process environment surface in its
+  standing form and the list view's own
+  document in its extended form. This
+  item's account stands scoped to the
+  two probes' banks and the two drivers'
+  banks standing on disk at its
+  drafting. ENVFORMS56 stands as
+  ENVFORMS55's thirty-two cells
+  unchanged, at 32 of 32 cells pass
+  (pre/envforms56_results.txt, 5,223
+  bytes, byte-identical to
+  envforms56_stdout.txt; the probe's own
+  run at probe_envforms56_run.txt, 5,107
+  bytes): twenty-seven cells agreeing at
+  every step, and five recorded-diverge
+  cells reading exactly as recorded,
+  env-pythonio-ascii,
+  atk-env-io-ascii-strict,
+  atk-env-io-ascii-replace,
+  atk-env-io-latin1, and
+  atk-env-io-ascii-col40, each diverging
+  at the show-nonascii step alone in the
+  form its bank records,
+  env-pythonio-ascii among them standing
+  as VL-334 records it. LISTFORMS56
+  stands as LISTFORMS55's twenty-five
+  cells unchanged, at 25 of 25 cells
+  pass (pre/listforms56_results.txt,
+  2,522 bytes, byte-identical to
+  listforms56_stdout.txt; the probe's
+  own run at probe_listforms56_run.txt,
+  2,618 bytes): nine agreeing and
+  sixteen recorded-diverge cells reading
+  exactly as recorded, the port's list
+  entries carrying the closed events'
+  judgment key the oracle's entries
+  omit, every other byte agreeing. The
+  judged closes stand in the probe's
+  corrected form, as VL-349 established
+  it: the probe names the scripted judge
+  at pre/fake_judge38.py under its own
+  home and asserts the file stands
+  before any cell runs; a judged close
+  whose verdict departs from the
+  suggestion consults the scripted judge
+  at mode conf06, the port's judge log
+  gaining choice, evidence, and risk per
+  consultation, asserted at the port's
+  log alone, the oracle having no judge
+  log by construction, its log standing
+  absent at every cell; and the
+  rerun-verdict cell records the
+  prescribed not-consulted shape with
+  the log standing empty, its entry's
+  judgment standing as that shape.
+- VL-367. JUDGECONF56, TEXTFORMS56,
+  LINEFORMS56, and HELPFORMS56, the
+  standing surfaces at their standing
+  figures, and the VL-96 cut standing
+  hardened. This item's account stands
+  scoped to the four probes' banks and
+  the four drivers' banks standing on
+  disk at its drafting. JUDGECONF56
+  stands as JUDGECONF55's ninety-six
+  cells unchanged, at 96 of 96 cells
+  pass (pre/judgeconf56_results.txt,
+  2,613 bytes, byte-identical to
+  judgeconf56_stdout.txt; the probe's
+  own run at probe_judgeconf56_run.txt,
+  2,636 bytes). JUDGECONF56's cells
+  divide between the configuration
+  cells, which refuse at the
+  configuration gate with the registry
+  unchanged, and the consultation cells,
+  whose closes land at exit 0 and append
+  a closed line recording a judgment
+  standing judged, unavailable, or
+  not_consulted; a recorded judgment is
+  not a judgment text, and no cell of
+  this surface renders a judgment text
+  in its steps. TEXTFORMS56 stands as
+  TEXTFORMS55's thirty-eight cells
+  unchanged, at 38 of 38 cells pass
+  (pre/textforms56_results.txt, 1,080
+  bytes, byte-identical to
+  textforms56_stdout.txt; the probe's
+  own run at probe_textforms56_run.txt,
+  1,487 bytes). LINEFORMS56 stands as
+  LINEFORMS55's eighty cells unchanged,
+  at 80 of 80 cells pass
+  (pre/lineforms56_results.txt, 2,114
+  bytes, byte-identical to
+  lineforms56_stdout.txt; the probe's
+  own run at probe_lineforms56_run.txt,
+  2,941 bytes). HELPFORMS56 stands as
+  HELPFORMS55's sixty-two cells
+  unchanged, at 62 of 62 cells pass
+  (pre/helpforms56_results.txt, 1,534
+  bytes, byte-identical to
+  helpforms56_stdout.txt; the probe's
+  own run at probe_helpforms56_run.txt,
+  2,645 bytes): the twenty agreeing
+  attack shapes asserting agreement in
+  the surface's own law, and the two
+  recorded-diverge shapes,
+  atk-hf-top-short-glued and
+  atk-hf-top-short-glued-empty, standing
+  as VL-335 records them. The VL-96 cut
+  stands hardened in this round's two
+  twin probes, probe_lineforms56.py and
+  probe_textforms56.py, in the form
+  VL-328 verified: where the Round 50
+  shipped cut raised TypeError on a
+  not_consulted span whose reason is a
+  JSON object, the hardened cut returns
+  no cut on that shape, as VL-96
+  prescribes, the JSON-object-reason
+  shape standing at no cut and no
+  exception in both twin probes. The
+  hardening stands verified by this
+  lane's own instrument (cut_check56.py,
+  banked at cut_check56_out.txt, 1,398
+  bytes, CUT_CHECK56: ALL OK on 24
+  checks): the two prescribed shapes cut
+  in both probes, and the object reason,
+  the list reason, the null reason, the
+  number reason, the extra key, the
+  judged status, the unprescribed
+  reason, the reversed keys, and the
+  brace inside the reason each return no
+  cut with no exception in both probes,
+  and a line carrying no span stands
+  whole. The cut otherwise stands in the
+  standing Round 16 form in both probes,
+  brace-matching the not_consulted span,
+  verifying it is exactly one of its two
+  prescribed shapes before removal, any
+  other shape returning no cut and
+  convicting the cell, and it engages on
+  TEXTFORMS56 and LINEFORMS56 where a
+  closed line renders in a cell's
+  comparisons, from the first close
+  onward. The standing derivations stand
+  where VL-358 left them; no standing
+  cell stands retired, rescoped, or
+  re-derived this round.
+- VL-368. SHOWFORMS56, the show view's
+  own document compared uncut across the
+  arms, standing as SHOWFORMS55's
+  eighteen cells unchanged. The
+  derivation stands as VL-351's, read
+  from the shipped source in both arms
+  (the oracle's verdictloop/registry.py
+  show_view; the port's src/registry.rs
+  show_view): both arms fold the
+  registry and emit one document
+  carrying experiment, state, the opened
+  event with its position, the result
+  events with their positions, and the
+  closed event with its position or
+  null; the port's show spreads the
+  closed event whole, the judgment key
+  standing wherever the closed event
+  carries one, and the port records a
+  judgment object on every closed line
+  (a consulted judgment, the
+  judge-call-failed object in the
+  unavailable shape, or the
+  not-consulted object in one of its two
+  prescribed shapes); the oracle's
+  closed event carries no judgment key
+  at all, its close predating the judge.
+  The uncut show document of a closed
+  experiment therefore diverges at
+  exactly one place: the port's closed
+  object carries the judgment key with
+  the closed event's own judgment
+  object, the oracle's closed object
+  omits the key, and every other byte
+  agrees; the show of an experiment that
+  is not closed agrees byte for byte,
+  whatever other experiments its
+  registry holds, VL-351's sentence
+  standing in its repaired form.
+  SHOWFORMS56 stands at 18 of 18 cells
+  pass (pre/showforms56_results.txt,
+  2,001 bytes, byte-identical to
+  showforms56_stdout.txt; the probe's
+  own run at probe_showforms56_run.txt,
+  2,068 bytes): four agreeing and
+  fourteen recorded-diverge cells
+  reading exactly as recorded. Its cells
+  stand as sf-open, sf-resulted, and
+  sf-two-results agreeing, and
+  sf-closed-agree, sf-closed-disagree,
+  sf-closed-kill, sf-closed-judged,
+  sf-closed-unavailable, sf-two-mixed,
+  sf-two-closed, sf-three-states, and
+  sf-successor recorded-diverge, the
+  judged cell's close standing consulted
+  over the scripted judge at mode conf06
+  with its consultation asserted at the
+  port's judge log, and the unavailable
+  cell's close recording the
+  judge-call-failed object in the
+  unavailable shape under a judge file
+  asserted absent; and the six atk-sf
+  cells standing as SHOWFORMS55 celled
+  them, atk-sf-two-plain-closed,
+  atk-sf-three-closed-mixed,
+  atk-sf-successor-unopened,
+  atk-sf-missing-over-closed,
+  atk-sf-judged-two-results, and
+  atk-sf-repeat-show, each reading as
+  the attack bank
+  rt_attack_showforms54_out.txt records
+  it.
+- VL-369. FILEFORMS56, the registry
+  file's own bytes, as the program
+  itself appends them, compared uncut
+  across the arms after every mutation
+  step, standing as FILEFORMS55's twelve
+  cells plus the six shapes of the Round
+  55 red team's attack bank celled in
+  the attack bank's own names as atk-ff
+  cells, eighteen cells. The derivation
+  stands as VL-360's, read from the
+  shipped source in both arms (the
+  oracle's verdictloop/registry.py
+  _append and close_experiment; the
+  port's src/registry.rs append and its
+  close path): both arms append exactly
+  one rendered JSON line per event to
+  the registry file, the oracle
+  rendering with json.dumps and the port
+  with its own line renderer, the two
+  renderings standing byte-equal on
+  every event the arms share; the port
+  records a judgment object on every
+  closed event before the append (a
+  consulted judgment, the
+  judge-call-failed object in the
+  unavailable shape, or the
+  not-consulted object in one of its two
+  prescribed shapes), and its file's
+  closed line carries that object under
+  the judgment key; the oracle's close
+  predates the judge, the word judgment
+  standing nowhere in its registry
+  module, and its closed line carries no
+  judgment key. The uncut registry file
+  over a sequence holding a close
+  therefore diverges at exactly one
+  place per closed line: the port's
+  closed line carries the judgment key
+  with the closed event's own judgment
+  object, the oracle's closed line omits
+  the key, and every other byte of the
+  file agrees, line for line, from the
+  first append onward; over a sequence
+  holding no close the files agree byte
+  for byte at every step. FILEFORMS56
+  stands at 18 of 18 cells pass
+  (pre/fileforms56_results.txt, 2,115
+  bytes, byte-identical to
+  fileforms56_stdout.txt; the probe's
+  own run at probe_fileforms56_run.txt,
+  2,182 bytes): four agreeing and
+  fourteen recorded-diverge cells
+  reading exactly as recorded, the files
+  compared after every step of every
+  cell, each recorded-diverge cell's
+  port file minus its judgment spans
+  equal to its oracle file byte for
+  byte, its span count equal to its
+  closed lines' count, and every
+  non-closed line byte-identical uncut.
+  Its standing cells stand as ff-open,
+  ff-resulted, and ff-two-results
+  agreeing, and ff-closed-agree,
+  ff-closed-disagree, ff-closed-kill,
+  ff-closed-judged,
+  ff-closed-unavailable, ff-two-mixed,
+  ff-two-closed, ff-three-states, and
+  ff-successor recorded-diverge, the
+  judged cell's close standing consulted
+  over the scripted judge at mode conf06
+  with its consultation asserted at the
+  port's judge log, and the unavailable
+  cell's close recording the
+  judge-call-failed object in the
+  unavailable shape under a judge file
+  asserted absent. The attack's six
+  shapes stand celled as
+  atk-ff-three-closed-mixed,
+  atk-ff-judged-two-results,
+  atk-ff-judged-agree,
+  atk-ff-successor-chain,
+  atk-ff-refused-after-close, and
+  atk-ff-interleaved-no-close, each
+  reading as the attack bank records it
+  (rt_attack_fileforms55_out.txt in
+  vl55-reviews/rt, six of six agreeing
+  with VL-360's law), the charge
+  standing discharged in this surface,
+  rt_attack_fileforms55_out.txt carried
+  by name: three closed lines of the
+  three close forms in one file, plain,
+  judged consulted, and judge
+  unavailable, its port file carrying
+  three judgment spans; a judged
+  consulted close over two results; a
+  close under a live judge at the
+  agreeing rerun verdict, which never
+  consults and records the not-consulted
+  object at the agree reason; a
+  successor chain, the successor itself
+  closed at a rerun verdict naming its
+  own successor, two judgment spans
+  standing; two refused steps after a
+  close stands, a result on the closed
+  experiment and a second open of it,
+  each refused identically on both arms
+  with both files standing unchanged in
+  their recorded-diverge form; and two
+  experiments interleaved with no close
+  anywhere, the files byte-identical at
+  every step, that cell standing
+  agreeing.
+- VL-370. CHECKFORMS56, the check view's
+  own document over twin registries the
+  program itself built through the arms'
+  own commands, each arm's check run
+  over its own file and over the other
+  arm's file after every step, a fresh
+  surface Rounds 1 to 55 did not
+  measure, proposed in this lane's
+  progress.md before any probe of it
+  ran, its fifteen cells enumerated
+  there from the derivation. The
+  derivation, read from the shipped
+  source in both arms before any cell
+  ran (the oracle's
+  verdictloop/registry.py load_registry
+  and event_defects and its cli.py check
+  branch; the port's src/registry.rs
+  load_registry and judgment_defects and
+  its cli.rs check branch): both loaders
+  fold the same events on the same
+  fields (type, experiment, at, the
+  opened event's fields, the result's
+  measures, the closed event's verdict,
+  rationale, and rests_on), and neither
+  loader's defect census reads the
+  closed event's judgment key in the
+  direction that would divide the files:
+  the oracle's event_defects predates
+  the judge and never names the key, and
+  the port's judgment_defects returns at
+  once when the key stands absent (a
+  close recorded before Round 3 carries
+  none and is sound without it) and
+  validates a present section only for
+  its own internal consistency, which
+  the writer's own sections carry by
+  construction. A registry the program
+  built therefore stands sound to both
+  loaders over both files: check prints
+  the one line "the registry is sound"
+  on stdout, nothing on stderr, and
+  exits 0, at every step of every
+  sequence, the four readings (the port
+  over its own file, the oracle over its
+  own file, the port over the oracle's
+  file, the oracle over the port's file)
+  byte-identical. At the boundary the
+  loaders agree in the defect form as
+  well: an absent registry reads as the
+  single defect "no such registry,
+  <path>" on both arms, which check
+  prints on stdout at exit 1, the path
+  standing in its normalized display
+  form, its dot and empty components
+  dropped, as both arms render it; and
+  an empty file loads as zero events and
+  zero defects, the sound form at exit
+  0. The freshness census stands
+  verified at this lane's hand by
+  mechanical scan of the base CONTRACT's
+  standing items (the scan banked at
+  census_checkforms56.txt, 5,648 bytes):
+  the definition at VL-11 (a check
+  command reads the whole registry and
+  names every defect it finds) and VL-12
+  (a crash mid-append detectable by
+  check as a defective final line);
+  VL-59's registry load and check
+  surface, measured with nine crafted
+  files; VL-210's anchor cell running
+  check over its crafted file D4;
+  VL-216's fold-defect census at check
+  and the views, over crafted files;
+  VL-246's hand-written malformed
+  registry lines, every command but
+  check loading through the soundness
+  gate and check printing the defects
+  one per line on stdout at exit 1 or
+  "the registry is sound" at exit 0 over
+  those hand-written files; VL-252's
+  path forms, the absent path reading as
+  the single defect "no such registry,
+  <path>", which check prints; VL-320's
+  hand-written lines graded by the
+  loader, an object's own defects
+  standing in the grammar's words;
+  VL-343's list surface reciting
+  VL-216's celling of the fold-defect
+  census at check; and the
+  incoming-event defect check at the
+  write commands standing in the
+  derivations at VL-228, VL-270, and
+  VL-294, a different limb (the
+  append-time validation, not the check
+  view); and a negative scan over the
+  same items finds every standing
+  measurement of the check view standing
+  over hand-written or crafted files,
+  inside the write commands' own
+  validation, or as a definition. No
+  standing item runs the check view over
+  a registry the program itself built,
+  on either arm, over its own file or
+  the other arm's. CHECKFORMS56 stands
+  at 15 of 15 cells pass
+  (pre/checkforms56_results.txt, 510
+  bytes, byte-identical to
+  checkforms56_stdout.txt; the probe's
+  own run at probe_checkforms56_run.txt,
+  407 bytes): fourteen cells in the
+  sound form and ck-absent in the absent
+  form, the four readings agreeing at
+  every step of every cell, each cell's
+  mutations standing exit-and-stream
+  equal across the arms and its judged
+  closes standing consulted as their
+  logs assert. Its cells stand as
+  ck-absent in the absent form, and
+  ck-empty, ck-open, ck-resulted,
+  ck-two-results, ck-closed-agree,
+  ck-closed-disagree, ck-closed-kill,
+  ck-closed-judged,
+  ck-closed-unavailable, ck-two-closed,
+  ck-three-closed-mixed,
+  ck-successor-chain,
+  ck-refused-after-close, and
+  ck-interleaved-no-close in the sound
+  form, the judged cells' closes
+  standing consulted over the scripted
+  judge at mode conf06 with their
+  consultations asserted at the port's
+  judge log, the unavailable cells'
+  closes recording the judge-call-failed
+  object in the unavailable shape under
+  a judge file asserted absent, and the
+  refused cell's two steps standing
+  refused identically on both arms with
+  both files standing unchanged.
+- VL-371. The closure of Round 56: the
+  CONTRACT records 56 of 100. This
+  item's account stands scoped to the
+  round's banks and the shipped texts
+  standing at its drafting, and claims
+  no event beyond those it names; the
+  closure head's settled account stands
+  charged to VL-372 in the form VL-345
+  prescribed, and the completion head's
+  settled account stands charged to
+  Round 57's read-back in the same form,
+  the post-landing hand standing named
+  among the deferred events in VL-372's
+  own enumeration. The chain stands on
+  refine/vl-round56 from main
+  176bed4c69889e132685de7691c36ed730e26231
+  as the slice carrying VL-363 to VL-370
+  and the closure carrying this item,
+  every commit CONTRACT.md alone, no
+  README change standing in any commit,
+  the pushes and their trees standing as
+  the body's Verified block states them
+  at each head. The round's accounts
+  stand: the read-back of PR 104 at
+  VL-363 with the four one-line
+  statements discharged, the completion
+  head's settled account discharged in
+  VL-362's form with the head gate
+  launches' completion and their banks,
+  and the red team's six attack shapes
+  standing celled at VL-369; the
+  standing regression whole at VL-364;
+  the gate in the local VL-119 form at
+  VL-365 on the codespace probe's HTTP
+  402 refusal, its base chain standing
+  at one launch; ENVFORMS56 and
+  LISTFORMS56 at VL-366; the four
+  standing surfaces and the hardened
+  VL-96 cut at VL-367; SHOWFORMS56 at
+  VL-368, the show surface standing at
+  its standing eighteen cells;
+  FILEFORMS56 at VL-369, the file
+  surface standing extended with the
+  Round 55 red team's attack shapes
+  celled; and CHECKFORMS56, the fresh
+  surface, at VL-370. Step 0 stands at
+  the slice head as the body's Verified
+  block states it at that head, the pull
+  request standing opened at the slice
+  head before this closure push (Round
+  53's sequencing fault standing as the
+  named caution, not repeated), and step
+  0 at this closure head stands charged
+  to VL-372. One merge comment stands to
+  be posted at this lane's gate by a
+  script that censuses first and asserts
+  the target pull request live before
+  its POST; the lane does not merge.
+  Negatives, in full: the codespace
+  route stands refused at this lane's
+  one probe (HTTP 402 on the account
+  billing disallowance, cs_probe56.txt,
+  482 bytes, probe exit 1), no second
+  probe standing made and no codespace
+  gate standing run, the local VL-119
+  form standing as the round's stated
+  fallback and nothing unrun standing
+  stated as passed; the measurement
+  launch stands whole at exit 0 for
+  every driver, no instrument fault
+  standing at this round's measurement
+  launch, each driver's figure standing
+  on its launch run; and storefront item
+  3 stands PASSING at 163 chars in its
+  three homes, verified at this lane's
+  hand by the census, carried and not
+  repaired.
+- VL-372. The closure completion,
+  standing as the accounting amendment
+  to VL-371, which stands as shipped at
+  the closure. This item's account
+  stands scoped to what stands in it:
+  the completion head's own step 0
+  account, this completion push, the
+  head gate launches' completion with
+  their banks, the merge comment, and
+  the post-landing hand stand outside
+  it, each named here as deferred and
+  charged to Round 57's read-back in
+  this form, the omitted-head remedy
+  standing as the scoped charge and not
+  as a finding against this round; the
+  owner's three reviews and the landing
+  stand outside it as the owner's acts.
+  The round's chain stands at three
+  commits on refine/vl-round56 from main
+  176bed4c69889e132685de7691c36ed730e26231,
+  every commit CONTRACT.md alone: the
+  slice
+  af8468c5fb5f805dacd5989e01e363afe88de1ae
+  at tree
+  0d1cbc5c13fcb80169a589572e05fba5006fc118
+  carrying VL-363 to VL-370, the closure
+  32389f180ec0aa82b890895654e00b7e27fa80a0
+  at tree
+  8b6b40a8f4b61ca3bdd30128ebd50f1a876efd36
+  carrying VL-371, and this completion
+  at its tree as the body's Verified
+  block states it, carrying this item
+  and the round's one repair, the pushes
+  standing at three. The placeholder
+  scan stands CLEAN over every text this
+  item's claim names: the staged item
+  texts at the slice, closure, and
+  completion stagings, the three
+  composed bodies, and the Round 56 gate
+  report in its final form, its runs
+  banked at
+  placeholder_scan56_items.txt,
+  placeholder_scan56_staged.txt,
+  placeholder_scan56_body_slice.txt,
+  placeholder_scan56_body_closure.txt,
+  placeholder_scan56_body_final.txt,
+  placeholder_scan56_a1.txt, and
+  placeholder_scan56_gate_report.txt,
+  its control standing proven on planted
+  brace and substitution tokens before
+  each run. The round's one repair
+  stands confined to VL-370: the slice
+  head's one CodeRabbit review
+  (6518524516, COMMENTED, 7,067 chars,
+  its run-configuration line carrying
+  the labeled Run ID
+  bec594f3-de7c-469b-b995-fe03dd26b868)
+  carries one review comment
+  (5063920550, 872 chars) with one
+  actionable finding, a Minor against
+  VL-370's boundary sentence, that the
+  absent registry's defect path stands
+  spelled as the invocation spells it;
+  the finding stands valid, its premise
+  verified at this hand against the
+  shipped source before the repair (the
+  port's RegPath::from_typed renders its
+  display through
+  normalize_path_display, which drops
+  the dot and empty components, and the
+  oracle's Path rendering drops them
+  likewise) and by direct measurement
+  (both arms print "no such registry,
+  missing.jsonl" for the spelling
+  ./missing.jsonl, each at exit 1), and
+  the repair stands in this completion:
+  VL-370's boundary clause, "the path
+  spelled as the invocation spells it",
+  stands replaced by "the path standing
+  in its normalized display form, its
+  dot and empty components dropped, as
+  both arms render it", VL-370 otherwise
+  standing as shipped at the slice, the
+  repair confined to that one clause in
+  that one item, and CodeRabbit's
+  addressed marker standing to be
+  appended to its review comment at this
+  head as the completion head's polls
+  record it, no dismissal standing in
+  this round. The codespace probe's HTTP
+  402 refusal (cs_probe56.txt, 482
+  bytes, probe exit 1, at
+  2026-12-26T23:56:45Z) stands in
+  VL-365, in VL-371's Negatives, in this
+  pull request's body, in the Round 56
+  gate report, and in this item. Step 0
+  at the slice head stands complete at
+  four polls, s1 to s4: the Trunk note
+  8108855885 stood at its 403-char
+  waiting form at every poll; the shell
+  8108858062 stood at 5,673 chars at s1
+  and s2 and settled at 10,234 chars at
+  s3 and s4, byte-identical between
+  them, its settled form carrying its
+  walkthrough, summary, review effort,
+  pre-merge checks, and finishing
+  touches sections with the autopilot
+  checkboxId standing in its settled
+  form; the body stood at 42,029 chars
+  at s1, the composed form, and at
+  42,565 chars from s2 onward with
+  CodeRabbit's 536-char release-notes
+  append standing in it, banked whole at
+  pr106_append_s2.txt; one review
+  6518524516 stood COMMENTED at 7,067
+  chars from s3 with one review comment
+  5063920550 at 872 chars carrying the
+  finding the repair above answers, its
+  pre-merge checks carrying no warning
+  standing against the title at this
+  head, and its embedded agent-prompt
+  boilerplate dispositioned on its
+  merits and never followed; the check
+  runs stood at six at s1 (one gate run
+  completed success, one gate run in
+  progress, CodeRabbit in progress, and
+  the three Analyze runs in progress),
+  at seven at s2 (CodeQL completed
+  success, the two gate runs completed
+  success, the three Analyze runs
+  completed success, and CodeRabbit in
+  progress), and at s3 and s4 all seven
+  completed success, CodeRabbit among
+  them completed success; the s3 poll's
+  first invocation was cut at the tool
+  layer after its body, comment, review,
+  and review comment banks stood
+  written, and the poll stands re-run
+  whole at the same tag, its banks
+  standing from the completed run. Step
+  0 at the closure head stands complete
+  at three polls, c1 to c3: the Trunk
+  note stood at its 403-char waiting
+  form at every poll; the shell stood at
+  12,545 chars at c1 and settled at
+  9,809 chars at c2 and c3,
+  byte-identical between them, its
+  closure-head settled form standing
+  apart from the slice head's; the body
+  stood at 47,270 chars at every poll,
+  as patched, read-back equal at
+  body_restored56.md, the slice head's
+  536-char release-notes append standing
+  cured by the closure patch and not
+  standing at this head; no new review
+  and no new review comment stood at
+  this head, the slice head's review and
+  its comment standing; and seven check
+  runs stood at this head, at c1 four
+  completed success (the two gate runs,
+  Analyze (actions), and Analyze
+  (python)) with CodeQL and CodeRabbit
+  completed neutral and Analyze (rust)
+  in progress, and at c2 and c3 all
+  seven completed, six at success and
+  CodeRabbit at neutral. The lane-side
+  composition faults stand each in its
+  own clause: the closure body's first
+  compose invocation stopped on
+  final_items56.json standing absent
+  (FileNotFoundError, exit 1) before any
+  body stood composed, cured by banking
+  the final items from the staged
+  closure CONTRACT, the corrected
+  invocation composing whole; the
+  closure body's patch script stood
+  refused at two invocations before it
+  patched (its first invocation stopped
+  on its argument count, IndexError,
+  exit 1, and its second on its default
+  body file standing absent,
+  FileNotFoundError, exit 1, each before
+  any API call), the corrected
+  invocation patching whole and reading
+  back equal; and the head gate's first
+  launch stands queued on the shared
+  build slot at this item's drafting,
+  its completion and the launches on
+  this completion's staging standing
+  charged to Round 57's read-back with
+  their banks, no launch standing stated
+  as passed before it runs. One merge
+  comment stands to be posted at this
+  lane's gate by a script that censuses
+  first and asserts the target pull
+  request live before its POST; the lane
+  does not merge.
