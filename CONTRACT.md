@@ -30065,3 +30065,690 @@ is the behavioral spec.
   163 chars in its three homes, verified
   at this lane's hand by the census,
   carried and not repaired.
+- VL-396. Read-back of Round 58, PR 110
+  discharged in the standing form of
+  VL-355, drift-aware. The chain stood
+  on refine/vl-round58 from main
+  18d932c3517afe5635e15a0567fc454ff4239531,
+  every commit CONTRACT.md alone in
+  content and mode: the slice
+  cfb351c3723f0e5146402f140848826731c764fd
+  at tree
+  e6168cd638c1de89669ec60a3969b8e07eaac841
+  carrying VL-384 to VL-393, the closure
+  e43f8dc235a64549560b1d3d31c8db294050cb35
+  at tree
+  168879ed62082922458f29079a7fd4cc083ba72c
+  carrying VL-394, and the completion
+  45e7bed37f09cb6a55538d36b03d5fc003a94911
+  at tree
+  604f5a17160943f4948d386b27c98c16bea29ff5
+  carrying the VL-386 repair and VL-395.
+  The round landed as squash
+  1599b57c00048e10415ff284bf21930e4229ee95
+  merged 2026-12-27T13:42:53Z, single
+  parent 18d932c3, its tree 604f5a17
+  identical to the completion head, the
+  lane's final body standing at 67,854
+  chars, the merge comment 8121577644
+  posted at the lane's gate, and the
+  owner's landing comment standing as
+  8124166668 at 782 chars. The owner
+  completion record stands appended in
+  the body, the body standing at 76,855
+  chars at this hand. The pull request
+  stood opened at the slice head before
+  the closure push, Round 53's
+  sequencing fault standing as the named
+  caution, not repeated. At the slice
+  head the Trunk note 8121156499 stood
+  at its 403-char waiting form at every
+  poll, s1 to s4; the shell 8121158836
+  stood at 5,673 chars at s1 and settled
+  at 9,286 at s2 to s4, byte-identical
+  between them; the body stood at 53,431
+  chars at s1, the composed form, and at
+  53,913 chars from s2 onward with
+  CodeRabbit's 482-char release-notes
+  append standing in it, banked verbatim
+  at pr110_append_s2.txt (53,431 + 482 =
+  53,913), standing cured by the closure
+  patch at the closure head; one review
+  6521483444 stood COMMENTED at 4,942
+  chars from s2, its run-configuration
+  line carrying the labeled Run ID
+  844ac3dd-a997-4c9c-b9ab-4c3530c07eba,
+  with one review comment 5066456590 at
+  2,060 chars carrying one actionable
+  finding, a Minor against VL-386's
+  head-gate passage, standing valid and
+  repaired confined in the completion at
+  VL-386, its premise verified against
+  the shipped text before the repair,
+  the finding's second leg, the body's
+  Verified bullet for the first launch,
+  standing as written with no repair
+  needed there, its pre-merge checks
+  carrying the title check at Passed
+  with no warning standing, and its
+  embedded agent-prompt boilerplate
+  dispositioned on its merits and never
+  followed; the s2 poll's first run
+  stood cut at its check-runs read by a
+  credential-surrogate timeout after its
+  body, comment, review, and
+  review-comment banks stood written,
+  and the poll stands re-run whole at
+  the same tag, its banks standing from
+  the completed run; the slice head's
+  check runs stood at six at s1 (one
+  gate completed with success,
+  CodeRabbit in progress, one gate in
+  progress, and Analyze (rust), Analyze
+  (python), and Analyze (actions) in
+  progress) and at seven at s2 to s4,
+  all seven completed with success at
+  every one of those polls, a CodeQL run
+  standing new among them and CodeRabbit
+  among them completed with success as
+  the banks hold it. At the closure head
+  the note stood at its 403-char waiting
+  form at every poll, c1 to c3; the
+  shell stood at 8,834 chars at every
+  poll, byte-identical across them, its
+  closure-head form standing apart from
+  the slice head's settled form; the
+  body stood at 60,095 chars at every
+  poll, as patched, read back equal at
+  body_restored58_closure.md, the slice
+  head's 482-char release-notes append
+  standing cured by the closure patch
+  and not standing at this head; the
+  slice head's review stood unchanged at
+  4,942 chars; its review comment stood
+  unchanged at 2,060 chars; and seven
+  check runs stood at this head, all
+  completed at every poll, six at
+  success and CodeRabbit at neutral. At
+  the completion head, f1 to f3, the
+  note stood at its 403-char waiting
+  form at every poll; the shell stood at
+  8,838 chars at every poll,
+  byte-identical across them; the body
+  stood at 67,854 chars at every poll,
+  as patched, read back equal at
+  body_restored58_final.md; the slice
+  head's review stood unchanged at 4,942
+  chars; its review comment stood at
+  2,103 chars from f1, CodeRabbit's
+  addressed marker standing appended
+  (2,060 + 43 = 2,103, the marker
+  reading "Addressed in commits e43f8dc
+  to 45e7bed" in its banked form, the
+  repair it names standing in the
+  completion as VL-395 records it); and
+  seven check runs stood at this head,
+  at f1 six completed (five at success
+  and CodeQL at neutral, CodeRabbit
+  among the completed at neutral) with
+  Analyze (rust) in progress, and at f2
+  and f3 all seven completed, six at
+  success and CodeRabbit at neutral. The
+  head gate's launches stand complete,
+  discharged here in the form VL-395
+  prescribes: launch 1 on the closure
+  staging acquired the build slot at
+  13:44:21Z, after the landing, and
+  stands at VERIFY_EXIT=1
+  (gate_head_launch1.log, 7,064 bytes,
+  verified on disk at this hand), the
+  shared checkout_head standing
+  re-prepared from stage_final for
+  launch 2 before launch 1's queued run
+  began, its gate block then running
+  green whole over the completion tree's
+  content with TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0, and
+  SCAN_EXIT=0 in that log, done
+  13:49:45Z; launch 2 on the completion
+  staging stands at VERIFY_EXIT=0
+  (gate_head_launch2.log, 6,005 bytes,
+  verified on disk at this hand), done
+  13:50:03Z, standing as the head gate
+  of record on the completion tree; no
+  launch stands as gate of record on the
+  closure tree, stated in exactly those
+  terms at gate_head58_status.txt (276
+  bytes, verified on disk at this hand).
+  The merge comment and the gate stand
+  discharged here: the merge comment
+  script censused first (the PR read
+  live and asserted open at the
+  completion head 45e7bed3, two issue
+  comments standing, the note at 403
+  chars and the shell at 8,838 chars,
+  each banked whole per form at the
+  pre-merge hand) and asserted the
+  target pull request live before its
+  POST, exactly one merge comment
+  standing (8121577644, 12 chars), no
+  lane merging at any hand, the queue
+  landing the PR on its own act. The
+  post-landing hand stands discharged
+  here: at the post-landing polls,
+  landed to landed6, the body stood at
+  67,854 chars at every poll; the note
+  stood at 138 chars in its queued form
+  at landed to landed3 and at 228 chars
+  in its merged form at landed4 to
+  landed6; the shell stood at 8,838
+  chars at landed to landed3 and
+  re-rendered at 8,390 chars at landed4
+  to landed6; the merge comment stood at
+  12 chars at every poll; the review
+  stood unchanged at 4,942 chars and its
+  review comment at 2,103 chars at every
+  poll; and eight check runs stood at
+  every post-landing poll, the queue run
+  standing queued at landed to landed3
+  and completed with success at landed4
+  to landed6, all eight completed at
+  landed4 to landed6, seven at success
+  and CodeRabbit at neutral. The gate's
+  resolution stands in one line: the
+  codespace route refused at the lane's
+  probe (HTTP 402 on the account billing
+  disallowance, its first banking lost
+  at zero bytes under the box's disk at
+  100 percent full at cs_probe58.txt and
+  its re-run banked at
+  cs_probe58_rerun.txt, 367 bytes), both
+  gates running whole in the local
+  VL-119 fallback form, the base gate at
+  one launch of record
+  (gate_base_launch1.log, 6,352 bytes,
+  47 tests at the full test lines 3, 0,
+  24, 20, 0 passed with all exits 0,
+  census58_l1.log at 607 bytes standing
+  CENSUS58: ALL OK, pin_summary_l1.txt
+  at 4,090 bytes standing 241 passing
+  and 0 failed, the chain binary at
+  sha256
+  bcf07bb31b74f0796100e9da376505fb507ac29627a908e6f2ed8e419c84d6c8),
+  and the head gate at its two launches
+  as the completion account above states
+  them. The owner's three reviews of PR
+  110 stand one line each: the spec
+  fidelity axis APPROVE with no
+  findings; the standards axis APPROVE
+  WITHHELD with two Minors; the red team
+  axis APPROVE WITHHELD with one Minor.
+  The three one-line statements owed
+  from Round 58 stand discharged here,
+  each in one line: Round 58's disk
+  recovery, the deletion of regenerable
+  build output from closed Rounds 50 to
+  56 under the box's disk at 100 percent
+  full, stands in VL-386, in PR 110's
+  body, and in the Round 58 gate report,
+  in no clause of VL-395. PR 110's
+  opening summary and its Review
+  readiness Summary state the completion
+  as carrying step 0 at the slice and
+  closure heads in full, where VL-395
+  carries the slice head's step 0 in
+  full and charges the closure head's
+  step 0 in full to Round 59's
+  read-back. Round 58's VL-393 states no
+  view file stands after any refused
+  list step carrying the output flag,
+  where a view file standing on disk
+  before the reading stands untouched
+  after all four readings at both arms,
+  the state standing in no cell. The
+  Round 58 red team's six agreeing
+  attack shapes stand celled at VL-405
+  in the attack bank's own names, its
+  bank (rt_attack_listxforms58_out2.txt
+  in vl58-reviews/rt) carried by name
+  there; its seventh shape stands as the
+  red team's Minor, discharged in the
+  third statement above and not celled.
+  Storefront item 3 stands PASSING at
+  this hand: 163 chars, byte-identical
+  in the repository description, README
+  line 3, and the Cargo.toml
+  description, verified by the census at
+  this lane's seating.
+- VL-397. Standing regression. The
+  standing probe and the standing
+  surfaces stand re-measured whole
+  against the chain binary at the base
+  tree, every figure as measured at this
+  round: the standing probe stands at 28
+  of 28 derivations agreeing and 0
+  diverging (probe53_run.txt, 901 bytes,
+  verified on disk at this hand);
+  BATTERY28 stands at 25 of 25 cells
+  passing (battery59_stdout.txt, 2,358
+  bytes, verified on disk at this hand);
+  WALK13 stands at 10 of 10 cells
+  passing (walk59_stdout.txt, 1,088
+  bytes, verified on disk at this hand);
+  and ORDERFORMS48 stands at 28 of 28
+  cells agreeing
+  (orderforms59_stdout.txt, 858 bytes,
+  verified on disk at this hand). The
+  measurement launch stands whole at one
+  launch (bash measure59.sh, started
+  16:31:59Z, done 17:16:18Z, its
+  transcript at measure59_status.txt,
+  333 bytes, verified on disk at this
+  hand), every driver at exit 0, no bank
+  of any earlier launch standing
+  overwritten, The probe launches stand
+  at two launches: the first (bash
+  probes59.sh, started 17:17:29Z, done
+  17:59:56Z, its transcript at
+  probes59_status.txt, 825 bytes,
+  verified on disk at this hand) stood
+  cut by the box's write fault at its
+  eighth probe, six probes standing
+  complete at exit 0, probe_listforms59
+  standing at exit 1 on a
+  PermissionError writing its work
+  registry with its failed first bank
+  standing as banked at
+  probe_listforms59_run.txt (3,772
+  bytes, verified on disk at this hand,
+  never overwritten), and the seven
+  remaining probes' first banks standing
+  at zero bytes with their shell
+  redirections refused
+  (probe_showforms59_run.txt,
+  probe_fileforms59_run.txt,
+  probe_checkforms59_run.txt,
+  probe_showxforms59_run.txt,
+  probe_listxforms59_run.txt,
+  probe_showoforms59_run.txt, and
+  cut_check59_driver.txt, each 0 bytes,
+  verified on disk at this hand); and
+  the second (bash probes59b.sh, started
+  19:49:04Z, done 20:05:52Z, its
+  transcript at probes59_status2.txt,
+  294 bytes, verified on disk at this
+  hand) relaunched the seven cut probes
+  whole, six standing at exit 0 under
+  their run2 names, its listforms line
+  standing at exit 1 on this lane's own
+  script fault, the line omitting the
+  probe's two arguments, its bank
+  standing as banked at
+  probe_listforms59_run2.txt (246 bytes,
+  verified on disk at this hand, holding
+  the IndexError, never overwritten);
+  and the third (bash probes59c.sh,
+  started 20:07:46Z, done 20:09:40Z, its
+  transcript at probes59_status3.txt, 95
+  bytes, verified on disk at this hand)
+  relaunched the list probe alone with
+  its arguments, standing at exit 0
+  under probe_listforms59_run3.txt
+  (2,618 bytes, verified on disk at this
+  hand), no earlier bank standing
+  overwritten at any launch. No
+  regression stands recorded at this
+  round: every standing figure stands at
+  the figure Round 58 recorded for it,
+  the surfaces standing unmodified since
+  their standing rounds except as
+  VL-405's extension and VL-406's fresh
+  surface record.
+- VL-398. The gate. This item's account
+  covers exactly the banks it names: the
+  codespace probe bank, the base chain's
+  banks, and the head gate's banks named
+  by name with their sizes and exits
+  standing in VL-408's completion
+  account where the launches stand
+  complete. The codespace route stood
+  probed once at this round: the lane's
+  probe of the touchstone codespace
+  route (gh codespace create for
+  david-engelmann/touchstone), at
+  2026-12-27T15:57:53Z, stood refused
+  HTTP 402 on the account billing
+  disallowance, probe exit 1, its
+  banking standing whole at its first
+  banking (cs_probe59.txt, 362 bytes,
+  verified on disk at this hand), and no
+  second probe stands made. Both gates
+  therefore stand in the local VL-119
+  fallback form: the base gate ran whole
+  at the base chain's one launch of
+  record, and the head gate stands at
+  its launches over the closure and
+  completion stagings, their completion
+  standing as VL-408 records it. The
+  base chain stood at one launch of
+  record (sh chain59.sh 1): launched at
+  16:06Z, it stood queued on the shared
+  build slot behind the tetlock lane's
+  standing chain, acquired the slot at
+  16:17:24Z with its probe open at
+  attempt 0, VERIFY_BASE59: ALL OK with
+  the base extraction verified blob by
+  blob against the base tree, the build
+  exit 0, and the gate block standing
+  whole at gate_base_launch1.log (6,454
+  bytes, verified on disk at this hand)
+  at the full test lines 3, 0, 24, 20, 0
+  passed (47 tests) with TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0, and
+  SCAN_EXIT=0 and the whole-tree
+  codepoint scan over 21 of 21 files,
+  the census standing at CENSUS59: ALL
+  OK (census59_l1.log, 607 bytes,
+  verified on disk at this hand), the
+  pin summary standing at 241 passing
+  and 0 failed (pin_summary_l1.txt,
+  4,090 bytes, verified on disk at this
+  hand, its totals summed at this hand
+  from the bank's own test result
+  lines), the chain binary standing
+  installed at cs-bin/touchstone at
+  sha256
+  b3478bb9cc8d5893c07d81d2c6c3794ab0345ee024e8b5d8120dba00c5006113
+  with its hash banked at
+  cs_bin_sha256.txt (84 bytes, verified
+  on disk at this hand) and equal, and
+  the chain's status bank standing at
+  chain59_status.txt (343 bytes,
+  verified on disk at this hand), the
+  launch standing done at 16:28:08Z. The
+  head gate stands at two launches under
+  gate_head59.sh: the first standing to
+  be launched on the closure staging at
+  the closure hand, and the second
+  standing to be launched on the
+  completion staging at the completion
+  hand; each launch's staging stands
+  prepared fresh from the head tree's
+  own staging immediately before the
+  launch under prep_head59.py, so the
+  launch of record stands on the tree it
+  gates, Rounds 57 and 58's launch 1
+  checkout fault (VERIFY_EXIT=1 on the
+  shared checkout re-preparation)
+  standing as the named caution, its
+  status banked at
+  gate_head59_status.txt and its
+  launches' accounts standing in VL-408
+  where they complete before this lane's
+  gate and charged to Round 60's
+  read-back in VL-407's form where they
+  do not.
+- VL-399. The environment and list
+  surfaces. ENVFORMS59 stands at 32 of
+  32 cells passing, 27 in the agreeing
+  form and 5 in the recorded-diverge
+  form (envforms59_stdout.txt, 5,223
+  bytes, verified on disk at this hand,
+  byte-identical to the probe's results
+  bank), and LISTFORMS59 stands at 25 of
+  25 cells passing, 9 in the agreeing
+  form and 16 in the three-and-one split
+  form (listforms59_stdout.txt, 2,522
+  bytes, verified on disk at this hand,
+  byte-identical to the driver's results
+  bank). Both surfaces stand unmodified
+  since their standing rounds:
+  ENVFORMS59 re-runs ENVFORMS58's
+  thirty-two cells and LISTFORMS59
+  re-runs LISTFORMS58's twenty-five
+  cells, the figures standing at the
+  figures Round 58 recorded for them.
+  The probes stand at
+  probe_envforms59_run.txt (5,107 bytes,
+  verified on disk at this hand) and,
+  for the list surface, at the probes'
+  second and third launches after the
+  first launch's write-fault cut
+  (probe_listforms59_run.txt, 3,772
+  bytes, the failed first bank standing
+  as banked; probe_listforms59_run2.txt,
+  246 bytes, the second launch's
+  listforms line standing at exit 1 on
+  this lane's own script fault, its
+  arguments omitted, the bank holding
+  the IndexError and standing as banked;
+  and probe_listforms59_run3.txt, 2,618
+  bytes, verified on disk at this hand),
+  the fault, the script fault, and the
+  relaunches standing in VL-397, in the
+  body, and in the gate report.
+- VL-400. The judgment and text
+  surfaces. JUDGECONF59 stands at 96 of
+  96 cells passing
+  (judgeconf59_stdout.txt, 2,613 bytes,
+  verified on disk at this hand,
+  byte-identical to the probe's results
+  bank), TEXTFORMS59 at 38 of 38 cells
+  passing (textforms59_stdout.txt, 1,080
+  bytes, verified on disk at this hand,
+  byte-identical to the driver's results
+  bank), LINEFORMS59 at 80 of 80 cells
+  passing (lineforms59_stdout.txt, 2,114
+  bytes, verified on disk at this hand,
+  byte-identical to the driver's results
+  bank), and HELPFORMS59 at 62 of 62
+  cells passing (helpforms59_stdout.txt,
+  1,534 bytes, verified on disk at this
+  hand, byte-identical to the driver's
+  results bank), the four surfaces
+  standing unmodified since their
+  standing rounds and their figures
+  standing at the figures Round 58
+  recorded for them. The probes stand at
+  probe_judgeconf59_run.txt (2,636
+  bytes), probe_textforms59_run.txt
+  (1,487 bytes),
+  probe_lineforms59_run.txt (2,941
+  bytes), and probe_helpforms59_run.txt
+  (2,645 bytes), each verified on disk
+  at this hand. The VL-96 cut stands as
+  it stood: at the cells that consult
+  the judge the port's judgment span
+  stands cut by brace match and verified
+  as exactly one of its two prescribed
+  shapes before comparison, and any
+  other shape convicts the cell. The cut
+  check stands at CUT_CHECK59: ALL OK on
+  24 checks at the probes' second launch
+  after the first launch's write-fault
+  cut (cut_check59_driver.txt, 0 bytes,
+  the refused first bank standing as
+  banked, and cut_check59_driver2.txt,
+  1,398 bytes, verified on disk at this
+  hand), the fault and the relaunch
+  standing in VL-397, in the body, and
+  in the gate report.
+- VL-401. The show surface. SHOWFORMS59
+  stands at 18 of 18 cells passing, 4 in
+  the agreeing form and 14 in the
+  three-and-one split form
+  (showforms59_stdout.txt, 2,001 bytes,
+  verified on disk at this hand,
+  byte-identical to the driver's results
+  bank), the surface standing unmodified
+  since its standing round and its
+  figure standing at the figure Round 58
+  recorded for it. The probe stands at
+  the probes' second launch after the
+  first launch's write-fault cut
+  (probe_showforms59_run.txt, 0 bytes,
+  the refused first bank standing as
+  banked, and
+  probe_showforms59_run2.txt, 2,068
+  bytes, verified on disk at this hand),
+  the fault and the relaunch standing in
+  VL-397, in the body, and in the gate
+  report.
+- VL-402. The file surface. FILEFORMS59
+  stands at 18 of 18 cells passing, 4 in
+  the agreeing form and 14 in the
+  three-and-one split form
+  (fileforms59_stdout.txt, 2,115 bytes,
+  verified on disk at this hand,
+  byte-identical to the driver's results
+  bank), the surface standing unmodified
+  since its standing round and its
+  figure standing at the figure Round 58
+  recorded for it. The probe stands at
+  the probes' second launch after the
+  first launch's write-fault cut
+  (probe_fileforms59_run.txt, 0 bytes,
+  the refused first bank standing as
+  banked, and
+  probe_fileforms59_run2.txt, 2,182
+  bytes, verified on disk at this hand),
+  the fault and the relaunch standing in
+  VL-397, in the body, and in the gate
+  report.
+- VL-403. The check surface.
+  CHECKFORMS59 stands at 23 of 23 cells
+  passing, 21 sound and 2 absent
+  (checkforms59_stdout.txt, 767 bytes,
+  verified on disk at this hand,
+  byte-identical to the driver's results
+  bank), the surface standing unmodified
+  since its standing round and its
+  figure standing at the figure Round 58
+  recorded for it. The probe stands at
+  the probes' second launch after the
+  first launch's write-fault cut
+  (probe_checkforms59_run.txt, 0 bytes,
+  the refused first bank standing as
+  banked, and
+  probe_checkforms59_run2.txt, 679
+  bytes, verified on disk at this hand),
+  the fault and the relaunch standing in
+  VL-397, in the body, and in the gate
+  report.
+- VL-404. The cross show surface.
+  SHOWXFORMS59 stands at 26 of 26 cells
+  passing, 6 in the agreeing form and 20
+  in the file-split form
+  (showxforms59_stdout.txt, 4,673 bytes,
+  verified on disk at this hand,
+  byte-identical to the driver's results
+  bank), the surface standing unmodified
+  since its standing round at its
+  standing twenty-six cells and its
+  figure standing at the figure Round 58
+  recorded for it. The probe stands at
+  the probes' second launch after the
+  first launch's write-fault cut
+  (probe_showxforms59_run.txt, 0 bytes,
+  the refused first bank standing as
+  banked, and
+  probe_showxforms59_run2.txt, 4,551
+  bytes, verified on disk at this hand),
+  the fault and the relaunch standing in
+  VL-397, in the body, and in the gate
+  report.
+- VL-405. The cross list surface,
+  extended. LISTXFORMS59 stands at 31 of
+  31 cells passing, 9 in the agreeing
+  form and 22 in the three-and-one split
+  form (listxforms59_stdout.txt, 3,803
+  bytes, verified on disk at this hand,
+  byte-identical to the driver's results
+  bank): the twenty-five standing cells
+  of LISTXFORMS58 standing unmodified,
+  and six extension cells
+  (atk59-lx-asymmetric-absence,
+  atk59-lx-after-refusal,
+  atk59-lx-braced-rationale,
+  atk59-lx-prestanding-view-closed,
+  atk59-lx-judged-successor,
+  atk59-lx-output-twice), each in the
+  split form, celling the Round 58 red
+  team's six agreeing attack shapes at
+  the exact bytes the attack bank holds,
+  the bank standing at
+  rt_attack_listxforms58_out2.txt in
+  vl58-reviews/rt and carried by name
+  here, its seventh shape standing as
+  Round 58's red team Minor and
+  discharged in VL-396's third one-line
+  statement, not celled here. The probe
+  stands at the probes' second launch
+  after the first launch's write-fault
+  cut (probe_listxforms59_run.txt, 0
+  bytes, the refused first bank standing
+  as banked, and
+  probe_listxforms59_run2.txt, 3,677
+  bytes, verified on disk at this hand),
+  the fault and the relaunch standing in
+  VL-397, in the body, and in the gate
+  report.
+- VL-406. The show view document
+  surface, fresh. SHOWOFORMS59 stands at
+  20 of 20 cells passing, 6 in the
+  agreeing form and 14 in the file-split
+  form (showoforms59_stdout.txt, 3,650
+  bytes, verified on disk at this hand,
+  byte-identical to the driver's results
+  bank): SHOWXFORMS59's eighteen
+  standing cells renamed so- with every
+  show step carrying the -o output flag
+  naming view.json, the document
+  captured from the view file after each
+  of the four readings and removed
+  before the next, the readings' streams
+  empty at a successful reading, and two
+  refusal cells under -o
+  (so-absent-file-o at the absent-file
+  refusal form and so-empty-file-o at
+  the absent-experiment form, no view
+  file standing after any reading in
+  either), the six agreeing cells
+  standing as the derivation held (the
+  four sound agreeing cells of the
+  standing eighteen and the two refusal
+  cells) and the fourteen split cells
+  standing as the derivation held. The
+  surface stood proposed in progress.md
+  before any probe of it ran, and its
+  freshness census stands banked at
+  census_showoforms59.txt (21,768 bytes,
+  verified on disk at this hand) over
+  the base CONTRACT's 395 standing
+  items, verified by mechanical scan:
+  the show lineage at VL-351, VL-359,
+  VL-368, VL-378, and VL-389, the
+  cross-read items VL-381 and VL-392,
+  the views items VL-10 and VL-26, the
+  -o write seam items VL-40 and VL-55,
+  the output path walk items VL-89,
+  VL-95, and VL-101, the list view's -o
+  items VL-343, VL-387, and VL-393, the
+  check cross items VL-370, VL-380, and
+  VL-391, and the differential harness
+  item VL-18 standing named, no standing
+  item reading the show view's document
+  as it stands in the view file at -o
+  readings over the other arm's file,
+  the surface standing fresh in that
+  form. The probe stands at the probes'
+  second launch after the first launch's
+  write-fault cut
+  (probe_showoforms59_run.txt, 0 bytes,
+  the refused first bank standing as
+  banked, and
+  probe_showoforms59_run2.txt, 3,502
+  bytes, verified on disk at this hand),
+  the fault and the relaunch standing in
+  VL-397, in the body, and in the gate
+  report.
