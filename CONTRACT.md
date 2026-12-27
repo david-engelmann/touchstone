@@ -28296,3 +28296,178 @@ is the behavioral spec.
   arms), and atk-sx-judged-two-results
   and atk-sx-repeat-show in the
   file-split form.
+- VL-382. The closure of Round 57: the
+  CONTRACT records 57 of 100. This
+  item's account stands scoped to the
+  round's banks and the shipped texts
+  standing at its drafting, and claims
+  no event beyond those it names; the
+  closure head's settled account stands
+  charged to VL-383 in the form VL-345
+  prescribed, and the completion head's
+  settled account stands charged to
+  Round 58's read-back in the same form,
+  the post-landing hand standing named
+  among the deferred events in VL-383's
+  own enumeration. The chain stands at
+  two commits on refine/vl-round57 from
+  main
+  d3ffc5b81e462280961ad80c41fd94489c4668b0:
+  the slice
+  1660aa36d237695e9640a8a82ddcec0c7ef90ed7
+  at tree
+  de8e13648f06c1f5e73ffc864fc49326c57c9c0c
+  carrying VL-373 to VL-381, and this
+  closure at its own tree as the body's
+  Verified block states it, every commit
+  CONTRACT.md alone, no README change
+  standing in any commit, the pushes and
+  their trees standing as the body's
+  Verified block states them at each
+  head. The round's accounts stand: the
+  read-back of PR 106 at VL-373 with the
+  three one-line statements discharged,
+  the completion head's settled account
+  discharged in VL-372's form with the
+  head gate launches' completion and
+  their banks, and the red team's eight
+  attack shapes standing celled at
+  VL-380; the standing regression whole
+  at VL-374; the gate in the local
+  VL-119 form at VL-375 on the codespace
+  probe's HTTP 402 refusal, its base
+  chain standing at one launch of record
+  after its first launch stood queued on
+  the build slot for the whole of its
+  life and was killed in a runtime
+  restart before any bank stood;
+  ENVFORMS57 and LISTFORMS57 at VL-376;
+  the four standing surfaces and the
+  hardened VL-96 cut at VL-377;
+  SHOWFORMS57 at VL-378; FILEFORMS57 at
+  VL-379; CHECKFORMS57 extended at
+  VL-380; and SHOWXFORMS57, the fresh
+  surface, at VL-381. Step 0 stands
+  settled at the slice head: the Trunk
+  note 8116002447 stood at its 403-char
+  waiting form at every poll, s1 to s4;
+  the shell 8116004012 stood at 5,673
+  chars at s1 and s2 and settled at
+  10,990 at s3 and s4, byte-identical
+  between them; the body stood at 48,261
+  chars at s1, the composed form, and at
+  48,734 chars from s2 onward with
+  CodeRabbit's 473-char release-notes
+  append standing in it, banked whole at
+  pr108_append_s2.txt, standing cured by
+  the closure patch at this head; one
+  review 6520194053 stood COMMENTED at
+  8,263 chars from s3, its
+  run-configuration line carrying the
+  labeled Run ID
+  a624ae8a-b23e-4630-bbf3-e271a2269870,
+  with one review comment 5065330733 at
+  836 chars carrying one actionable
+  finding, a Minor against VL-375's
+  fallback sentence, standing valid and
+  repaired confined in the completion at
+  VL-375, its premise verified against
+  the shipped text before the repair,
+  its pre-merge checks carrying a
+  warning standing against the title at
+  this head, and its embedded
+  agent-prompt boilerplate dispositioned
+  on its merits and never followed; the
+  slice head's check runs stood at six
+  at s1 (one gate run completed success,
+  one gate run in progress, CodeRabbit
+  in progress, Analyze (actions) queued,
+  and Analyze (rust) and Analyze
+  (python) in progress), at seven at s2
+  (CodeQL completed success standing new
+  among them, the two gate runs
+  completed success, the three Analyze
+  runs completed success, and CodeRabbit
+  in progress), and at s3 and s4 all
+  seven completed success, CodeRabbit
+  among them completed success. The pull
+  request stood opened at the slice head
+  before this closure push (Round 53's
+  sequencing fault standing as the named
+  caution, not repeated), and step 0 at
+  this closure head stands charged to
+  VL-383. The events standing deferred
+  at this head stand enumerated here,
+  each by name: the closure head's own
+  step 0 polls, standing in VL-383; the
+  completion amendment, carrying the
+  VL-375 repair and VL-383, and its
+  push, standing in VL-383; the head
+  gate's launches' completion, standing
+  in VL-383 where they complete and
+  charged to Round 58's read-back where
+  they do not; the one merge comment and
+  the gate, standing in VL-383; and the
+  post-landing hand itself, standing in
+  VL-383. No placeholder or
+  unsubstituted token stands in any text
+  this round ships at this head: the
+  scan stands run over the items draft
+  (placeholder_scan57_items.txt), over
+  the staged CONTRACT texts at the slice
+  and closure stagings
+  (placeholder_scan57_staged.txt), over
+  the body as composed at the slice head
+  (placeholder_scan57_body_slice.txt),
+  over the body as composed at this
+  closure head
+  (placeholder_scan57_body_closure.txt),
+  and over the gate report at the slice
+  and closure heads
+  (placeholder_scan57_gate_closure.txt),
+  each run standing PLACEHOLDER_SCAN57:
+  CLEAN with the scan's control
+  standing; an earlier run of the staged
+  scan stands banked at
+  placeholder_scan57_staged_run1.txt at
+  two failures on the scan's own
+  vocabulary, the base text's standing
+  instrument names standing admitted to
+  the scan's expected set after
+  verification against the landed items,
+  no hard hit standing in any run. One
+  merge comment stands to be posted at
+  this lane's gate by a script that
+  censuses first and asserts the target
+  pull request live before its POST; the
+  lane does not merge. Negatives, in
+  full: the codespace route stands
+  refused at this lane's one probe (HTTP
+  402 on the account billing
+  disallowance, cs_probe57.txt, 482
+  bytes, probe exit 1), no second probe
+  standing made and no codespace gate
+  standing run, the local VL-119 form
+  standing as the round's stated
+  fallback and nothing unrun standing
+  stated as passed; the base chain's
+  first launch stands killed in a
+  runtime restart before any bank stood,
+  its relaunch standing as the launch of
+  record at VL-375; the measurement
+  launch stands whole at exit 0 for
+  every driver, no instrument fault
+  standing at this round's measurement
+  launch, each driver's figure standing
+  on its launch run; the head gate's
+  first launch stands queued on the
+  build slot at this item's drafting,
+  launched on this closure staging with
+  its checkout re-prepared from the
+  final staging under prep_head57.py,
+  its completion standing charged as the
+  enumeration above states it; and
+  storefront item 3 stands PASSING at
+  163 chars in its three homes, verified
+  at this lane's hand by the census,
+  carried and not repaired.
