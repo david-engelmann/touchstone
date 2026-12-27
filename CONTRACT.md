@@ -29747,3 +29747,136 @@ is the behavioral spec.
   whose verdict agrees records the
   prescribed not-consulted shape with
   the log standing empty.
+- VL-394. The closure of Round 58: the
+  CONTRACT records 58 of 100. This
+  item's account stands scoped to the
+  round's banks and the shipped texts
+  standing at its drafting, and claims
+  no event beyond those it names; the
+  closure head's settled account stands
+  charged to VL-395 in the form VL-345
+  prescribed, and the completion head's
+  settled account stands charged to
+  Round 59's read-back in the same form,
+  the post-landing hand standing named
+  among the deferred events in VL-395's
+  own enumeration. The chain stands at
+  two commits on refine/vl-round58 from
+  main
+  18d932c3517afe5635e15a0567fc454ff4239531:
+  the slice at its tree as the body's
+  Verified block states it, carrying
+  VL-384 to VL-393, and this closure at
+  its own tree as the body's Verified
+  block states it, every commit
+  CONTRACT.md alone, no README change
+  standing in any commit, the pushes and
+  their trees standing as the body's
+  Verified block states them at each
+  head. The round's accounts stand: the
+  read-back of PR 108 at VL-384 with the
+  two one-line statements discharged,
+  the completion head's settled account
+  discharged in VL-383's form with the
+  head gate launches' completion and
+  their banks, and the red team's eight
+  attack shapes standing celled at
+  VL-392; the standing regression whole
+  at VL-385, the measurement launch's
+  restart cut standing recorded there;
+  the gate in the local VL-119 form at
+  VL-386 on the codespace probe's HTTP
+  402 refusal, its probe's first banking
+  standing lost under the box's full
+  disk and the probe standing re-run
+  once to bank it; ENVFORMS58 and
+  LISTFORMS58 at VL-387; the four
+  standing surfaces and the hardened
+  VL-96 cut at VL-388; SHOWFORMS58 at
+  VL-389; FILEFORMS58 at VL-390;
+  CHECKFORMS58 at its standing cells at
+  VL-391; SHOWXFORMS58 extended at
+  VL-392; and LISTXFORMS58, the fresh
+  surface, at VL-393. Step 0 at the
+  slice head stands settled in VL-395's
+  account, charged there in the form
+  VL-345 prescribed, and step 0 at this
+  closure head stands charged to VL-395
+  in the same form. The events standing
+  deferred at this head stand enumerated
+  here, each by name: the closure head's
+  own step 0 polls, standing in VL-395;
+  the completion amendment, carrying any
+  repair standing confined and VL-395,
+  and its push, standing in VL-395; the
+  head gate's launches' completion,
+  standing in VL-395 where they complete
+  and charged to Round 59's read-back
+  where they do not; the one merge
+  comment and the gate, standing in
+  VL-395; and the post-landing hand
+  itself, standing in VL-395. No
+  placeholder or unsubstituted token
+  stands in any text this round ships at
+  this head: the scan stands run over
+  the items draft
+  (placeholder_scan58_items.txt), over
+  the staged CONTRACT texts at the slice
+  and closure stagings
+  (placeholder_scan58_staged.txt), over
+  the body as composed at the slice head
+  (placeholder_scan58_body_slice.txt),
+  over the body as composed at this
+  closure head
+  (placeholder_scan58_body_closure.txt),
+  and over the gate report at the slice
+  and closure heads
+  (placeholder_scan58_gate_closure.txt),
+  each run standing PLACEHOLDER_SCAN58:
+  CLEAN with the scan's control
+  standing; the staged scan's first
+  banked run stands preserved at
+  placeholder_scan58_staged_run1.txt at
+  two failures on the scan's own
+  vocabulary, the base text's standing
+  instrument names VERIFY_BASE57 and
+  PLACEHOLDER_SCAN57 standing admitted
+  to the scan's expected set after
+  verification against the landed items,
+  no hard hit standing in any run. One
+  merge comment stands to be posted at
+  this lane's gate by a script that
+  censuses first and asserts the target
+  pull request live before its POST; the
+  lane does not merge. Negatives, in
+  full: the codespace route stands
+  refused at this lane's probe (HTTP 402
+  on the account billing disallowance),
+  its first banking standing lost under
+  the box's disk at 100 percent full and
+  its re-run standing banked at
+  cs_probe58_rerun.txt (367 bytes), the
+  first bank standing at cs_probe58.txt
+  (0 bytes), no codespace gate standing
+  run, the local VL-119 form standing as
+  the round's stated fallback and
+  nothing unrun standing stated as
+  passed; the base chain stood queued on
+  the build slot behind the tetlock
+  lane's standing chain before its
+  launch of record, its account standing
+  at VL-386; the measurement launch
+  stands cut by a runtime restart after
+  fileforms58, its remaining three
+  drivers standing relaunched whole as a
+  second launch with no bank of the
+  first launch overwritten, the event
+  standing at VL-385; the head gate's
+  launches stand as VL-386 states them
+  at this item's drafting, their
+  completion standing charged as the
+  enumeration above states it; and
+  storefront item 3 stands PASSING at
+  163 chars in its three homes, verified
+  at this lane's hand by the census,
+  carried and not repaired.
