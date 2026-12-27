@@ -30347,7 +30347,7 @@ is the behavioral spec.
   hand), every driver at exit 0, no bank
   of any earlier launch standing
   overwritten, The probe launches stand
-  at two launches: the first (bash
+  at three launches: the first (bash
   probes59.sh, started 17:17:29Z, done
   17:59:56Z, its transcript at
   probes59_status.txt, 825 bytes,
@@ -30891,3 +30891,215 @@ is the behavioral spec.
   163 chars in its three homes, verified
   at this lane's hand by the census,
   carried and not repaired.
+- VL-408. The completion of Round 59's
+  closure, standing as the accounting
+  amendment. The chain stands at three
+  commits on refine/vl-round59 from main
+  1599b57c00048e10415ff284bf21930e4229ee95:
+  the slice
+  edc7df8f51da63bb9c58949f417d723001791531
+  at tree
+  c843c5f558c149e34fc6e33ba5df23d0334e3f8c
+  carrying VL-396 to VL-406, the closure
+  bccc95c41bb3923da328285119f8b7054c3a606e
+  at tree
+  c60bf05ac27ec23ee15f5eaf67590f6778543b7d
+  carrying VL-407, and this completion
+  at its own tree as the body's Verified
+  block states it, carrying one repair
+  confined to VL-397 and this item; the
+  pushes stand at three, each built on
+  its parent's tree with the complete
+  file list and each pushed tree read
+  against its staging blob for blob with
+  modes, every commit CONTRACT.md alone,
+  no README change standing in any
+  commit. The one repair: the slice
+  head's CodeRabbit review (6523556853,
+  COMMENTED, 6,817 chars, its
+  run-configuration line naming Run ID
+  ee4f48ee-d719-4cd9-8cc0-ef47b777087c,
+  banked at
+  pr112_review_s2_6523556853.md) carries
+  one Minor finding in the review form
+  itself, no separate review comment
+  standing, against VL-397's
+  probe-launch count clause, that the
+  clause states the probe launches as
+  two where the item's own account below
+  it describes three, the third standing
+  as the list probe's successful
+  relaunch; the finding stands valid,
+  its premise verified against the
+  shipped text at this lane's hand, and
+  repaired confined to VL-397's clause
+  in this completion, the clause now
+  stating the probe launches as three;
+  the review's pre-merge title check
+  stands dismissed, the title standing
+  in this bench's standing titled form
+  naming the round's contents in full,
+  no repair standing made on it; the
+  review's embedded agent-prompt
+  boilerplate stands dispositioned on
+  its merits and never followed. Step 0
+  at the slice head (edc7df8f),
+  complete: at s1 the Trunk note
+  (8129617755) stood at its 403-char
+  waiting form, the CodeRabbit shell
+  (8129620428) at 5,673 chars, and the
+  body at 39,540 chars as composed; from
+  s2 the body stood at 40,037 chars, the
+  497-char CodeRabbit release-notes
+  append standing banked verbatim at
+  pr112_append_s2.txt (39,540 + 497 =
+  40,037) and cured by the closure
+  patch, the shell settled at 10,598
+  chars from s2 through s4, and the note
+  unchanged at 403 chars at every poll;
+  one CodeRabbit review stands from s2
+  (6523556853, COMMENTED, 6,817 chars)
+  carrying the one finding above; check
+  runs stood at seven at s1 (CodeQL
+  completed with neutral, one gate
+  completed with success, CodeRabbit in
+  progress, one gate in progress, and
+  Analyze (rust), Analyze (python), and
+  Analyze (actions) in progress) and at
+  seven at s2 to s4, all seven completed
+  with success at every one of those
+  polls. Step 0 at the closure head
+  (bccc95c4), complete: at c1 the body
+  stood at 42,874 chars as patched with
+  the append cured, the Trunk note
+  unchanged at 403 chars, the CodeRabbit
+  shell re-rendered at 10,173 chars with
+  its merge-risk and pre-merge-check
+  sections standing re-rendered and its
+  review standing unchanged, the review
+  count standing at one with no new
+  review at this head, CodeRabbit
+  standing rate-limited at this head,
+  and check runs standing at seven, all
+  seven completed, six with success and
+  CodeRabbit with neutral; at c2 and c3
+  every form stood unchanged. The head
+  gate's launches stand as VL-398 states
+  them at this item's drafting: the
+  first launch stands queued on the
+  shared build slot at this drafting,
+  its process standing alive in its
+  flock wait, its staging standing
+  prepared fresh from the closure tree
+  under prep_head59.py
+  (checkout_head/CONTRACT.md at
+  1,146,987 bytes, blob 9f5b3081,
+  matching the closure staging), its
+  status bank standing absent at this
+  hand (gate_head59_status.txt, its
+  first status line standing unwritten),
+  and the second launch stands to be
+  launched on the completion staging at
+  the completion hand; their completion
+  stands charged to Round 60's read-back
+  in the enumeration below where they do
+  not stand complete at this lane's
+  gate. No placeholder or unsubstituted
+  token stands in any text this round
+  ships: the scan stands run over the
+  items draft
+  (placeholder_scan59_items.txt), over
+  the staged CONTRACT texts at the slice
+  and closure stagings
+  (placeholder_scan59_staged.txt) and
+  over the repaired stagings
+  (placeholder_scan59_staged_final.txt)
+  and at the completion staging
+  (placeholder_scan59_staged_a1.txt),
+  over the body as composed at the slice
+  head
+  (placeholder_scan59_body_slice.txt),
+  at the closure head
+  (placeholder_scan59_body_closure.txt),
+  and at this completion head
+  (placeholder_scan59_body_final.txt),
+  and over the gate report at the slice
+  head
+  (placeholder_scan59_gate_slice.txt),
+  at the closure head
+  (placeholder_scan59_gate_closure.txt),
+  and at this completion head in its
+  final form
+  (placeholder_scan59_gate_final.txt),
+  the final scan standing banked after
+  both final forms stand composed, each
+  run standing PLACEHOLDER_SCAN59: CLEAN
+  with the scan's control standing, the
+  staged scan's first banked run
+  standing preserved at
+  placeholder_scan59_staged_run1.txt at
+  two failures on the scan's own
+  vocabulary, the landed Round 58
+  instrument names VERIFY_BASE58,
+  CUT_CHECK58, and PLACEHOLDER_SCAN58
+  standing admitted to the scan's
+  expected set after verification
+  against the landed items, no hard hit
+  standing in any run. The events
+  standing deferred at this head stand
+  enumerated here, each by name: this
+  completion head's own step 0 polls;
+  the head gate's launches' completion
+  where they do not stand complete at
+  this lane's gate; the one merge
+  comment and the gate; and the
+  post-landing hand itself, each
+  standing charged to Round 60's
+  read-back in this form. One merge
+  comment stands to be posted at this
+  lane's gate by a script that censuses
+  first and asserts the target pull
+  request live before its POST, its
+  docstring and usage lines carrying
+  this round's own script name,
+  merge_comment59.py; the lane does not
+  merge. Negatives carried: the
+  codespace route stands refused at this
+  lane's one probe (HTTP 402 on the
+  account billing disallowance, banked
+  at cs_probe59.txt, 362 bytes, at its
+  first banking), no second probe
+  standing made, no codespace gate
+  standing run and nothing unrun
+  standing stated as passed; the base
+  chain stood queued on the build slot
+  behind the tetlock lane's standing
+  chain before its launch of record; the
+  probes' first launch stands cut by the
+  box's write fault at its eighth probe,
+  the seven cut probes standing
+  relaunched whole as a second launch
+  banking under run2 names with no first
+  bank overwritten, the second launch's
+  listforms line standing at exit 1 on
+  this lane's own script fault, its
+  arguments omitted, and the list probe
+  standing relaunched alone at a third
+  launch under its run3 name at exit 0,
+  the write fault standing for some two
+  and a half hours across the relaunch
+  window with exec writes refused
+  box-wide while file-tool writes
+  landed; the staged placeholder scan's
+  first run stands at two failures on
+  the scan's vocabulary with its
+  admissions as the account above
+  states; the head gate's launches stand
+  as VL-398 and this item state them at
+  this drafting, their completion
+  standing charged as the enumeration
+  above states it; and storefront item 3
+  stands PASSING at 163 chars in its
+  three homes, verified at this lane's
+  hand by the census, carried and not
+  repaired.
