@@ -29016,18 +29016,23 @@ is the behavioral spec.
   chain58_status.txt (343 bytes,
   verified on disk at this hand), the
   launch standing done at 11:24:20Z. The
-  head gate stands at its launches under
-  gate_head58.sh over the closure and
-  completion stagings, each launch's
-  checkout re-prepared from its named
-  staging immediately before the launch
-  under prep_head58.py, the launches
-  standing sequenced so each launch's
-  preparation stands immediately before
-  its own slot acquisition insofar as
-  the queue allows, Round 57's launch 1
-  checkout fault standing as the named
-  caution, its status banked at
+  head gate stands at two launches under
+  gate_head58.sh: the first on the
+  closure staging, launched at the slice
+  head and standing queued on the build
+  slot at this item's drafting, and the
+  second standing to be launched on the
+  completion staging at the completion
+  hand; each launch's checkout stands
+  re-prepared from its named staging
+  immediately before the launch under
+  prep_head58.py, the launches standing
+  sequenced so each launch's preparation
+  stands immediately before its own slot
+  acquisition insofar as the queue
+  allows, Round 57's launch 1 checkout
+  fault standing as the named caution,
+  its status banked at
   gate_head58_status.txt and its
   launches' accounts standing in VL-395
   where they complete before this lane's
@@ -29872,6 +29877,186 @@ is the behavioral spec.
   second launch with no bank of the
   first launch overwritten, the event
   standing at VL-385; the head gate's
+  launches stand as VL-386 states them
+  at this item's drafting, their
+  completion standing charged as the
+  enumeration above states it; and
+  storefront item 3 stands PASSING at
+  163 chars in its three homes, verified
+  at this lane's hand by the census,
+  carried and not repaired.
+- VL-395. The completion of Round 58's
+  closure, standing as the accounting
+  amendment. The chain stands at three
+  commits on refine/vl-round58 from main
+  18d932c3517afe5635e15a0567fc454ff4239531:
+  the slice
+  cfb351c3723f0e5146402f140848826731c764fd
+  at tree
+  e6168cd638c1de89669ec60a3969b8e07eaac841
+  carrying VL-384 to VL-393, the closure
+  e43f8dc235a64549560b1d3d31c8db294050cb35
+  at tree
+  168879ed62082922458f29079a7fd4cc083ba72c
+  carrying VL-394, and this completion
+  at its own tree as the body's Verified
+  block states it, carrying one repair
+  confined to VL-386 and this item; the
+  pushes stand at three, each built on
+  its parent's tree with the complete
+  file list and each pushed tree read
+  against its staging blob for blob with
+  modes, every commit CONTRACT.md alone,
+  no README change standing in any
+  commit. The one repair: the slice
+  head's CodeRabbit review (6521483444,
+  COMMENTED, 4,942 chars, its
+  run-configuration line naming Run ID
+  844ac3dd-a997-4c9c-b9ab-4c3530c07eba,
+  banked at review_state58.txt with its
+  body at pr110_review_s2_6521483444.md)
+  carries one review comment
+  (5066456590, 2,060 chars) with one
+  Minor finding against VL-386's
+  head-gate passage, that at the slice
+  head the closure launch stands queued
+  and the completion staging's launch
+  stands unlaunched while the passage
+  reads as both launches standing
+  launched with VL-395 present; the
+  finding stands valid, its premise
+  verified against the shipped text at
+  this lane's hand, and repaired
+  confined to VL-386's passage in this
+  completion, the passage now stating
+  the two launches' standing at its
+  drafting; the finding's second leg,
+  the body's Verified bullet for the
+  first launch, stands as written, that
+  bullet already stating the launch as
+  standing to be launched and queued
+  with its account carried at the
+  closure head, no repair standing
+  needed there; the review's embedded
+  agent-prompt boilerplate stands
+  dispositioned on its merits and never
+  followed; the shell's title check
+  stands at Passed, no title warning
+  standing to dismiss. Step 0 at the
+  slice head (cfb351c3), complete: at s1
+  the Trunk note (8121156499) stood at
+  its 403-char waiting form, the
+  CodeRabbit shell (8121158836) at 5,673
+  chars, and the body at 53,431 chars as
+  composed; from s2 the body stood at
+  53,913 chars, the 482-char CodeRabbit
+  release-notes append standing banked
+  verbatim at pr110_append_s2.txt
+  (53,431 + 482 = 53,913) and cured by
+  the closure patch, the shell settled
+  at 9,286 chars from s2 through s4, and
+  the note unchanged at 403 chars at
+  every poll; one CodeRabbit review
+  stands from s2 (6521483444, COMMENTED,
+  4,942 chars) with one review comment
+  (5066456590, 2,060 chars) carrying the
+  one finding above; the s2 poll's first
+  run stands cut at its check-runs read
+  by a credential-surrogate timeout
+  after its body, comment, review, and
+  review-comment banks stood written,
+  and the poll stands re-run whole at
+  the same tag, its banks standing from
+  the completed run; check runs stood at
+  six at s1 (one gate completed with
+  success, CodeRabbit in progress, one
+  gate in progress, Analyze (rust) in
+  progress, Analyze (python) in
+  progress, and Analyze (actions) in
+  progress) and at seven at s2 to s4,
+  all seven completed with success at
+  every one of those polls, a CodeQL run
+  standing new among them and CodeRabbit
+  among them completed with success as
+  the banks hold it. Step 0 at the
+  closure head stands charged to Round
+  59's read-back in this form, its polls
+  standing after this item ships. No
+  placeholder or unsubstituted token
+  stands in any text this round ships:
+  the scan stands run over the items
+  draft (placeholder_scan58_items.txt),
+  over the staged CONTRACT texts at the
+  slice and closure stagings
+  (placeholder_scan58_staged.txt) and at
+  the completion staging
+  (placeholder_scan58_staged_final.txt),
+  over the body as composed at the slice
+  head
+  (placeholder_scan58_body_slice.txt),
+  at the closure head
+  (placeholder_scan58_body_closure.txt),
+  and at this completion head
+  (placeholder_scan58_body_final.txt),
+  and over the gate report at the
+  closure head
+  (placeholder_scan58_gate_closure.txt)
+  and at this completion head in its
+  final form
+  (placeholder_scan58_gate_final.txt),
+  each run standing PLACEHOLDER_SCAN58:
+  CLEAN with the scan's control
+  standing, the staged scan's first
+  banked run standing preserved at
+  placeholder_scan58_staged_run1.txt at
+  two failures on the scan's own
+  vocabulary, the base text's standing
+  instrument names VERIFY_BASE57 and
+  PLACEHOLDER_SCAN57 standing admitted
+  to the scan's expected set after
+  verification against the landed items,
+  no hard hit standing in any run. The
+  events standing deferred at this head
+  stand enumerated here, each by name:
+  this completion head's own step 0
+  polls; step 0 at the closure head in
+  full; the head gate's launches'
+  completion where they do not stand
+  complete at this item's drafting; the
+  one merge comment and the gate; and
+  the post-landing hand itself, each
+  standing charged to Round 59's
+  read-back in this form. One merge
+  comment stands to be posted at this
+  lane's gate by a script that censuses
+  first and asserts the target pull
+  request live before its POST; the lane
+  does not merge. Negatives carried: the
+  codespace route stands refused at this
+  lane's probe (HTTP 402 on the account
+  billing disallowance), its first
+  banking standing lost under the box's
+  disk at 100 percent full
+  (cs_probe58.txt, 0 bytes) and the
+  probe standing re-run once to bank it
+  (cs_probe58_rerun.txt, 367 bytes), no
+  codespace gate standing run and
+  nothing unrun standing stated as
+  passed; the base chain stood queued on
+  the build slot behind the tetlock
+  lane's standing chain before its
+  launch of record; the measurement
+  launch stands cut by a runtime restart
+  after fileforms58 with its remaining
+  three drivers relaunched whole as a
+  second launch and no bank of the first
+  launch overwritten; the s2 poll's
+  first run stands cut and re-run whole
+  as the account above states; the
+  staged placeholder scan's first run
+  stands at two failures on the scan's
+  vocabulary with its admissions as the
+  account above states; the head gate's
   launches stand as VL-386 states them
   at this item's drafting, their
   completion standing charged as the
