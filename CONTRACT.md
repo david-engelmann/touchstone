@@ -32132,34 +32132,36 @@ is the behavioral spec.
   completed with success, the CodeQL and
   CodeRabbit checks completed neutral,
   and Analyze (rust) in progress, and at
-  c2 and c3 all seven completed, six
-  with success and the CodeRabbit check
-  completed neutral, Round 60's VL-422
-  c2 sentence standing corrected in the
-  one-line statements below. The
-  completion head's own step 0 account,
-  charged by VL-422 to this read-back
-  and discharged here in its form: at
-  f1, f2, and f3 the pull request stood
-  open at head 285a51fe, its body at
-  54,609 chars; the note stood at its
-  403-char waiting form; the shell stood
-  at 12,413 chars at f1 and settled at
-  9,715 chars at f2 and f3; the review
-  stood unchanged at 3,591 chars; the
-  check runs stood at seven at every
-  poll, at f1 with six completed, five
-  with success and the CodeRabbit check
+  c2 with six completed, five with
+  success and the CodeRabbit check
   completed neutral, and Analyze (rust)
-  in progress, and at f2 and f3 all
-  seven completed, six with success and
-  the CodeRabbit check completed
-  neutral. The head gate launches'
-  completion, charged by VL-422 to this
+  in progress, and at c3 all seven
+  completed, six with success and the
+  CodeRabbit check completed neutral.
+  The completion head's own step 0
+  account, charged by VL-422 to this
   read-back and discharged here in its
-  form, read at this lane's hand from
-  the Round 60 banks: the first launch
-  completed on the closure staging
+  form: at f1, f2, and f3 the pull
+  request stood open at head 285a51fe,
+  its body at 54,609 chars; the note
+  stood at its 403-char waiting form;
+  the shell stood at 12,413 chars at f1
+  and settled at 9,715 chars at f2 and
+  f3; the review stood unchanged at
+  3,591 chars; the check runs stood at
+  seven at every poll, at f1 with six
+  completed, five with success and the
+  CodeRabbit check completed neutral,
+  and Analyze (rust) in progress, and at
+  f2 and f3 all seven completed, six
+  with success and the CodeRabbit check
+  completed neutral. The head gate
+  launches' completion, charged by
+  VL-422 to this read-back and
+  discharged here in its form, read at
+  this lane's hand from the Round 60
+  banks: the first launch completed on
+  the closure staging
   (gate_head60_status.txt standing at
   276 bytes at the round's close, its
   first launch's block standing at three
@@ -32349,33 +32351,37 @@ is the behavioral spec.
   HTTP 402 billing disallowance
   (cs_probe61.txt, 362 bytes, probe exit
   1); no second launch stands made, and
-  both gates run whole as the local
-  VL-119 fallback in its standing form.
-  The base gate ran whole at one launch
-  (chain61_status.txt, 343 bytes, slot
-  acquired at 09:48:40Z with no queue
-  standing, the write-fault probe open
-  at attempt 0 at 09:48:43Z, base
-  verification done at 09:48:45Z, build
-  done at 09:50:53Z, the gate block done
-  at 09:52:49Z, the binary hashed at
-  09:52:50Z, census done at 09:53:09Z,
-  the pin suite done at 09:57:39Z, and
-  the launch done at 09:57:39Z): on the
-  base tree the full test lines stand at
-  3, 0, 24, 20, and 0 passed (47 tests),
-  TEST_EXIT=0, CLIPPY_EXIT=0,
-  FMT_EXIT=0, SCAN_EXIT=0 over 21 of 21
-  files (gate_base_launch1.log, 6,350
-  bytes); the base census stands
-  CENSUS61: ALL OK with the pin tree's
-  50 blobs at commit 74a83298 standing
-  whole and the storefront item 3 check
-  standing in its instrument
-  (census61_l1.log, 607 bytes); the pin
-  suite stands at 241 passing, 0 failed
-  (pin_summary_l1.txt, 4,089 bytes); and
-  the chain binary stands at sha256
+  the gates stand in the local VL-119
+  fallback in its standing form, the
+  base gate's execution standing in this
+  item and the head gate's launches
+  standing in VL-437 where they
+  complete. The base gate ran whole at
+  one launch (chain61_status.txt, 343
+  bytes, slot acquired at 09:48:40Z with
+  no queue standing, the write-fault
+  probe open at attempt 0 at 09:48:43Z,
+  base verification done at 09:48:45Z,
+  build done at 09:50:53Z, the gate
+  block done at 09:52:49Z, the binary
+  hashed at 09:52:50Z, census done at
+  09:53:09Z, the pin suite done at
+  09:57:39Z, and the launch done at
+  09:57:39Z): on the base tree the full
+  test lines stand at 3, 0, 24, 20, and
+  0 passed (47 tests), TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0, SCAN_EXIT=0
+  over 21 of 21 files
+  (gate_base_launch1.log, 6,350 bytes);
+  the base census stands CENSUS61: ALL
+  OK with the pin tree's 50 blobs at
+  commit 74a83298 standing whole and the
+  storefront item 3 check standing in
+  its instrument (census61_l1.log, 607
+  bytes); the pin suite stands at 241
+  passing, 0 failed (pin_summary_l1.txt,
+  4,089 bytes); and the chain binary
+  stands at sha256
   7567bf670bbb3419893694eb79a772ef838fd75f2573e20d1e4e01516336f452
   (chain_binary_l1.sha256, 142 bytes;
   cs_bin_sha256.txt, 84 bytes). The head
@@ -32415,7 +32421,7 @@ is the behavioral spec.
   removal checks standing as they stood.
 - VL-428. SHOWFORMS61, the show view's
   own document compared uncut across the
-  arms, standing as derived in VL-287
+  arms, standing as derived in VL-351
   and re-derived whole at this round: 18
   of 18 cells pass, 4 agreeing and 14
   recorded-diverge cells reading exactly
@@ -32433,7 +32439,7 @@ is the behavioral spec.
 - VL-429. FILEFORMS61, the registry
   file's own bytes as the program
   appends them compared uncut across the
-  arms, standing as derived in VL-299
+  arms, standing as derived in VL-360
   and re-derived whole at this round: 18
   of 18 cells pass, 4 agreeing and 14
   recorded-diverge cells reading exactly
@@ -32451,7 +32457,7 @@ is the behavioral spec.
 - VL-430. CHECKFORMS61, the check view's
   own document over twin registries the
   program itself built, standing as
-  derived in VL-341 and re-derived whole
+  derived in VL-370 and re-derived whole
   at this round: 23 of 23 cells pass, 21
   in the sound form and 2 in the absent
   form, the four readings agreeing at
@@ -32481,7 +32487,7 @@ is the behavioral spec.
   bytes) naming the cross-reading items
   standing in the CONTRACT at its run,
   the surface standing first measured in
-  VL-353. The census's first run in this
+  VL-381. The census's first run in this
   round stood unbanked, its output
   standing in the lane's tool record
   alone, the banked run standing as the
@@ -32502,12 +32508,12 @@ is the behavioral spec.
   probe_listxforms61.py's output at the
   hand of pre/listxforms61.py), the
   surface standing first measured in
-  VL-366.
+  VL-393.
 - VL-433. SHOWOFORMS61, the show view's
   own document standing in the view file
   at -o readings across twin registries
   the other arm built, standing as
-  derived in VL-420 and re-derived whole
+  derived in VL-419 and re-derived whole
   at this round: 29 of 29 cells pass, 10
   in the agreeing form and 19 in the
   file-split form
@@ -32516,7 +32522,7 @@ is the behavioral spec.
   probe_showoforms61.py's output at the
   hand of pre/showoforms61.py), the
   surface standing first measured in
-  VL-380. The surface's first launch in
+  VL-406. The surface's first launch in
   this round's measurement chain stood
   cut on a lane-side instrument fault
   (showoforms61_stdout.txt standing as
@@ -32536,7 +32542,7 @@ is the behavioral spec.
   command's own step read as a
   document-producing step over twin
   registries the other arm built,
-  standing as derived in VL-419 and
+  standing as derived in VL-420 and
   extended at this round: 24 of 24 cells
   pass, 11 in the agreeing form, 5 in
   the file-split form, and 8 in the
@@ -32546,7 +32552,7 @@ is the behavioral spec.
   probe_openxforms61.py's output at the
   hand of pre/openxforms61.py), the
   surface standing first measured in
-  VL-391. OPENXFORMS60's fourteen cells
+  VL-420. OPENXFORMS60's fourteen cells
   stand among the twenty-four as they
   stood: six in the agreeing form
   (ox-absent-file, ox-empty-file,
@@ -32950,3 +32956,133 @@ is the behavioral spec.
   hand itself, in the form VL-422
   prescribed and VL-423 discharged for
   Round 60.
+- VL-437. Closure completion, the
+  accounting amendment. This item's
+  account stands scoped to the events
+  that stand in it: the round's pushes
+  standing at three (the slice and the
+  closure standing in VL-436 and in this
+  body's Commits section, and this
+  completion), the repairs standing
+  below, the closure head's step 0
+  account, the head gate's first launch,
+  and the final placeholder scan's
+  result standing stated in this item at
+  its close; the completion head's own
+  step 0 polls, the head gate's second
+  launch, the merge comment and the
+  gate, and the post-landing hand itself
+  stand charged to Round 62's read-back
+  in the form VL-436 prescribes. The
+  CodeRabbit review's repairs stand
+  confined to CONTRACT.md in this
+  completion, each premise verified
+  against the shipped text and the banks
+  before the repair: VL-423's
+  closure-head runs sentence stands
+  repaired to the c2 form
+  pr114_checkruns_c2.json holds (six
+  completed at c2, five with success and
+  the CodeRabbit check completed
+  neutral, and Analyze (rust) in
+  progress, all seven completed only at
+  c3), the sentence standing in its
+  slice form in the slice and closure
+  stagings; VL-425's gate sentence
+  stands repaired to the form
+  distinction (the gates standing in the
+  local VL-119 fallback, the base gate's
+  execution standing in VL-425 and the
+  head gate's launches standing in this
+  item), the sentence standing in its
+  slice form in the slice and closure
+  stagings; and the surface provenance
+  references in VL-428 to VL-434 stand
+  repaired, nine references across seven
+  items, each verified against the
+  CONTRACT's standing items at this
+  lane's hand (VL-428's derivation
+  standing at VL-351, SHOWFORMS54, where
+  the slice form named VL-287, a gate
+  item; VL-429's at VL-360, FILEFORMS55,
+  where the slice form named VL-299, a
+  gate item; VL-430's at VL-370,
+  CHECKFORMS56, where the slice form
+  named VL-341, the ENVFORMS53 item;
+  VL-431's first measuring at VL-381,
+  SHOWXFORMS57, where the slice form
+  named VL-353, a closure accounting
+  amendment; VL-432's first measuring at
+  VL-393, LISTXFORMS58, where the slice
+  form named VL-366, the ENVFORMS56 and
+  LISTFORMS56 item; VL-433's derivation
+  at VL-419, SHOWOFORMS60, where the
+  slice form named VL-420, the
+  OPENXFORMS60 item, and its first
+  measuring at VL-406, SHOWOFORMS59,
+  where the slice form named VL-380, the
+  CHECKFORMS57 item; and VL-434's
+  derivation at VL-420, OPENXFORMS60,
+  where the slice form named VL-419, the
+  SHOWOFORMS60 item, and its first
+  measuring at VL-420, where the slice
+  form named VL-391, the CHECKFORMS58
+  item), the items standing in their
+  slice forms in the slice and closure
+  stagings and in their repaired forms
+  in this completion and in this body's
+  Items section. At the closure head the
+  Trunk note 8147739382 stood at its
+  403-char waiting form at every poll,
+  c1 to c3; the shell 8147743646 stood
+  re-rendered at 13,879 chars at c1 and
+  settled at 11,143 chars at c2 and c3;
+  the body stood at 43,079 chars as
+  patched, the closure patch carrying
+  VL-436 and the 527-char append
+  standing removed; the review stood
+  unchanged at 8,693 chars, no new
+  review standing at this head; the
+  closure head's check runs stood at
+  seven at every poll, at c1 with four
+  completed with success, the CodeQL and
+  CodeRabbit checks completed neutral,
+  and Analyze (rust) in progress, and at
+  c2 and c3 all seven completed, six
+  with success and the CodeRabbit check
+  completed neutral. The head gate's
+  first launch completed on the closure
+  staging (gate_head_launch1.log, 6,984
+  bytes, VERIFY_EXIT=0, the full test
+  lines standing at 3, 0, 24, 20, and 0
+  passed (47 tests), TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0, SCAN_EXIT=0
+  over 21 of 21 files, on the closure
+  staging prepared fresh under
+  prep_head61.py,
+  checkout_head/CONTRACT.md at 1,222,708
+  bytes, blob 02630057, matching the
+  closure staging;
+  gate_head61_status.txt standing at 138
+  bytes at this item's writing, its
+  second launch's block standing to
+  append at the completion hand),
+  standing as the head gate of record on
+  the closure tree; the second launch
+  stands on the completion staging at
+  the completion hand, its account
+  standing charged to Round 62's
+  read-back in VL-436's form where it
+  does not stand complete at this lane's
+  gate. The placeholder scan stands run
+  over the final items as staged
+  (placeholder_scan61_items_run5.txt),
+  over the final body as composed
+  (placeholder_scan61_body_run3.txt),
+  and over the gate report's final form
+  (placeholder_scan61_gate_run2.txt),
+  the final scan standing banked after
+  both final forms stand composed:
+  PLACEHOLDER_SCAN61: CLEAN on the final
+  body and on the gate report's final
+  form.
