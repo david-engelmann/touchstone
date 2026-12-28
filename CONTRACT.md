@@ -31297,42 +31297,44 @@ is the behavioral spec.
   the codespace route refused at the
   lane's one probe on the HTTP 402
   billing disallowance (cs_probe59.txt,
-  362 bytes) and both gates resolved
+  362 bytes), the base gate resolved
   whole in the local VL-119 fallback at
-  the base tree at one launch
-  (gate_base_launch1.log, 6,454 bytes;
-  census59_l1.log, 607 bytes;
-  pin_summary_l1.txt, 4,090 bytes;
-  cs_bin_sha256.txt, 84 bytes;
+  one launch (gate_base_launch1.log,
+  6,454 bytes; census59_l1.log, 607
+  bytes; pin_summary_l1.txt, 4,090
+  bytes; cs_bin_sha256.txt, 84 bytes;
   chain59_status.txt, 343 bytes), the
   measurements standing whole at one
   launch (measure59_status.txt, 333
   bytes; census_showoforms59.txt, 21,768
   bytes), and the head gate standing at
-  the launches' account above. The three
-  verdicts stand one line each: the spec
-  axis APPROVE WITHHELD with one Minor;
-  the standards axis APPROVE with no
-  findings; the red team APPROVE
-  WITHHELD with one Minor. The spec
-  Minor's charge stands discharged in
-  one line: Round 59's VL-396 states the
-  no-gate-of-record sentence as standing
-  in exactly those terms at
-  gate_head58_status.txt, where that
-  bank holds the launches' six timing
-  lines alone and the sentence stands in
-  the Round 58 gate report. The red team
-  Minor's charge stands discharged in
-  one line: Round 59's VL-406 states no
-  view file stands after any refused
-  show step carrying the output flag,
-  where a view file standing on disk
-  before the reading stands untouched
-  after all four readings at both arms
-  under both refusal forms, the state
-  standing in no cell. Storefront item 3
-  stands PASSING.
+  the launches' account above, its first
+  launch completing on the closure tree
+  after the landing and its second never
+  launching. The three verdicts stand
+  one line each: the spec axis APPROVE
+  WITHHELD with one Minor; the standards
+  axis APPROVE with no findings; the red
+  team APPROVE WITHHELD with one Minor.
+  The spec Minor's charge stands
+  discharged in one line: Round 59's
+  VL-396 states the no-gate-of-record
+  sentence as standing in exactly those
+  terms at gate_head58_status.txt, where
+  that bank holds the launches' six
+  timing lines alone and the sentence
+  stands in the Round 58 gate report.
+  The red team Minor's charge stands
+  discharged in one line: Round 59's
+  VL-406 states no view file stands
+  after any refused show step carrying
+  the output flag, where a view file
+  standing on disk before the reading
+  stands untouched after all four
+  readings at both arms under both
+  refusal forms, the state standing in
+  no cell. Storefront item 3 stands
+  PASSING.
 - VL-410. The standing regression. The
   standing probe stands at 28 of 28
   derivations agreeing (probe53_run.txt,
@@ -31776,6 +31778,256 @@ is the behavioral spec.
   states them at this item's drafting,
   their completion standing charged as
   the enumeration above states it; and
+  storefront item 3 stands PASSING at
+  163 chars in its three homes, verified
+  at this lane's hand by the census,
+  carried and not repaired.
+- VL-422. The completion of Round 60's
+  closure, standing as the accounting
+  amendment. The chain stands at three
+  commits on refine/vl-round60 from main
+  fcd720247e4eaa26e46641e14f87b94b31c92b8b:
+  the slice
+  21a1f6b03cc75979abea321e9f8254f57bf6d19b
+  at tree
+  eb7439b89497616e91e84ac584d57a203cdf240b
+  carrying VL-409 to VL-420, the closure
+  a9023c8e693a2d9bf4b590657b5d5992ed799f46
+  at tree
+  931d5016bfdf86b0a59ff9a900f5d1e579a6d556
+  carrying VL-421, and this completion
+  at its own tree as the body's Verified
+  block states it, carrying one repair
+  confined to VL-409 and this item; the
+  pushes stand at three, each built on
+  its parent's tree with the complete
+  file list and each pushed tree read
+  against its staging blob for blob with
+  modes, every commit CONTRACT.md alone,
+  no README change standing in any
+  commit. The one repair: the slice
+  head's CodeRabbit review (6525382630,
+  COMMENTED, 3,591 chars, its
+  run-configuration line naming Run ID
+  c4d91883-cd4c-4dfa-b2c9-1b773ce6a218,
+  banked at
+  pr114_review_s3_6525382630.md) carries
+  one review comment (5069878658, 1,211
+  chars, banked at
+  pr114_reviewcomment_s3_5069878658.md)
+  with one Minor finding against
+  VL-409's gate-resolution sentence,
+  that the sentence's
+  both-gates-resolved phrasing can be
+  taken as completed head gates where
+  the same item's launches account
+  records the first head launch
+  completing on the closure tree after
+  the landing and the second never
+  launching; the finding stands valid,
+  its premise verified against the
+  shipped text at this lane's hand, and
+  repaired confined to VL-409's
+  gate-resolution sentence in this
+  completion, the sentence now stating
+  the base gate's completion and the
+  head gate's launches' standing in
+  their own terms; no other finding
+  stands in the review, no pre-merge
+  title check standing in its body, and
+  its embedded agent-prompt boilerplate
+  stands dispositioned on its merits and
+  never followed. Step 0 at the slice
+  head (21a1f6b0), complete: at s1 the
+  Trunk note (8136998268) stood at its
+  403-char waiting form, the body at
+  35,305 chars as composed, the comments
+  standing at one, and check runs at
+  five (one gate completed with success,
+  one gate in progress, and Analyze
+  (rust), Analyze (python), and Analyze
+  (actions) queued); at s2 the shell
+  (8137003975) stood at 5,673 chars, the
+  body at 35,836 chars with the 531-char
+  CodeRabbit release-notes append
+  standing in it, banked verbatim at
+  pr114_append_s2.txt (35,305 + 531 =
+  35,836) and cured by the closure
+  patch, and check runs at seven (CodeQL
+  completed neutral, CodeRabbit in
+  progress, Analyze (rust) in progress,
+  and four completed with success); from
+  s3 the shell settled at 10,136 chars,
+  one CodeRabbit review stands
+  (6525382630, COMMENTED, 3,591 chars)
+  carrying the one finding above, and
+  check runs stood at seven at s3 and
+  s4, all seven completed with success
+  at every one of those polls; the note
+  stood unchanged at 403 chars at every
+  poll. Step 0 at the closure head
+  (a9023c8e), complete: at c1 the body
+  stood at 43,365 chars as patched with
+  the append cured, the Trunk note
+  unchanged at 403 chars, the CodeRabbit
+  shell re-rendered at 12,447 chars, the
+  review standing unchanged at 3,591
+  chars with its review comment
+  unchanged at 1,211 chars, no new
+  review standing at this head, and
+  check runs standing at seven (four
+  completed with success, the CodeQL and
+  CodeRabbit checks completed neutral,
+  and Analyze (rust) in progress); at c2
+  the shell re-rendered at 9,711 chars
+  and check runs stood at seven, all
+  seven completed, six with success and
+  the CodeRabbit check completed
+  neutral; at c3 every form stood
+  unchanged. The head gate's launches:
+  the first launch completed on the
+  closure staging
+  (gate_head60_status.txt, 138 bytes:
+  the slot acquired at 02:46:11Z, the
+  write-fault probe open at attempt 0 at
+  02:46:13Z, the launch done at
+  02:47:00Z; gate_head_launch1.log,
+  6,984 bytes, VERIFY_EXIT=0 over the
+  closure staging prepared fresh under
+  prep_head60.py,
+  checkout_head/CONTRACT.md at 1,179,715
+  bytes, blob 125da85d, matching the
+  closure staging, the full test lines
+  standing at 3, 0, 24, 20, and 0 passed
+  (47 tests), TEST_EXIT=0,
+  CLIPPY_EXIT=0, FMT_EXIT=0, SCAN_EXIT=0
+  over 21 of 21 files), standing as the
+  head gate of record on the closure
+  tree; the second launch stands
+  launched on the completion staging at
+  this completion hand in the standing
+  form, its staging standing prepared
+  fresh under prep_head60.py, and its
+  completion stands charged to Round
+  61's read-back in the enumeration
+  below where it does not stand complete
+  at this lane's gate. The polls'
+  per-form banks stand complete at every
+  poll (body, every comment per form,
+  the review and its review comment per
+  form, and the check-runs JSON); the
+  poll scripts' census output stands
+  banked under its poll name at every
+  poll from the closure head
+  (poll_c1_stdout.txt to
+  poll_c3_stdout.txt and onward), and at
+  the slice head the census output
+  stands in this lane's record unbanked
+  as files, a lane-side banking fault
+  standing in the open in this item, in
+  the body, and in the gate report. No
+  placeholder or unsubstituted token
+  stands in any text this round ships:
+  the scan stands run over the items
+  draft (placeholder_scan60_items.txt),
+  over the staged CONTRACT texts at the
+  slice and closure stagings
+  (placeholder_scan60_staged.txt) and at
+  the completion staging
+  (placeholder_scan60_staged_final.txt),
+  over the body as composed at the slice
+  head
+  (placeholder_scan60_body_slice.txt),
+  at the closure head
+  (placeholder_scan60_body_closure.txt),
+  and at this completion head
+  (placeholder_scan60_body_final.txt),
+  and over the gate report at the slice
+  head
+  (placeholder_scan60_gate_slice.txt),
+  at the closure head
+  (placeholder_scan60_gate_closure.txt),
+  and at this completion head in its
+  final form
+  (placeholder_scan60_gate_final.txt),
+  the final scan standing banked after
+  both final forms stand composed, each
+  run standing PLACEHOLDER_SCAN60: CLEAN
+  with the scan's control standing, the
+  items scan's first banked run standing
+  preserved at
+  placeholder_scan60_items_run1.txt at
+  one failure on the scan's own
+  vocabulary (the base cli.rs constant
+  names CHECK_SPEC and HELP_OPT admitted
+  after verification against the base
+  source) and the staged scan's first
+  banked run standing preserved at
+  placeholder_scan60_staged_run1.txt at
+  two failures on the scan's own
+  vocabulary (the landed Round 59
+  instrument names VERIFY_BASE59,
+  CUT_CHECK59, and PLACEHOLDER_SCAN59
+  admitted after verification against
+  the landed items), no hard hit
+  standing in any run. The events
+  standing deferred at this head stand
+  enumerated here, each by name: this
+  completion head's own step 0 polls;
+  any amendment push after this
+  completion head; the head gate's
+  second launch's completion where it
+  does not stand complete at this lane's
+  gate; the one merge comment and the
+  gate; and the post-landing hand
+  itself, each standing charged to Round
+  61's read-back in this form. One merge
+  comment stands to be posted at this
+  lane's gate by merge_comment60.py, the
+  script censusing first and asserting
+  the target pull request live before
+  its POST, its docstring and usage
+  lines carrying merge_comment60.py; the
+  lane does not merge. Negatives
+  carried: the codespace route stands
+  refused at this lane's one probe (HTTP
+  402 on the account billing
+  disallowance, banked at
+  cs_probe60.txt, 362 bytes, at its
+  first banking), no second probe
+  standing made, no codespace gate
+  standing run and nothing unrun
+  standing stated as passed; the base
+  chain stood queued on the build slot
+  behind another lane's standing work
+  from its launch at 00:35Z to its slot
+  acquisition at 02:21:19Z; the
+  seating's first run read PR 110's
+  record in place of PR 112's, its
+  faulty bank standing preserved at
+  seating60_fault1.json (231,234 bytes)
+  and the seating standing re-run whole;
+  the measurement instruments'
+  drafting-fault launches stand as
+  VL-419 and VL-420 state them, the
+  SHOWOFORMS60 surface standing whole at
+  its second launch and the OPENXFORMS60
+  surface at its sixth, no earlier bank
+  standing overwritten; the freshness
+  census's first bank stands at 407
+  items scanned by its parser's fault
+  with its hit list standing identical
+  to the corrected run's at 408; the
+  slice head polls' census output stands
+  unbanked as files as the account above
+  states; the placeholder scans' first
+  runs stand at their vocabulary
+  failures with their admissions as the
+  account above states; the head gate's
+  second launch stands as this item
+  states it at this drafting, its
+  completion standing charged as the
+  enumeration above states it; and
   storefront item 3 stands PASSING at
   163 chars in its three homes, verified
   at this lane's hand by the census,
