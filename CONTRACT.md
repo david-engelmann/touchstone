@@ -32740,3 +32740,213 @@ is the behavioral spec.
   verified cell by cell against the
   probe's own lines before this item
   shipped.
+- VL-436. Closure of Round 61. This
+  item's account of the round's deferred
+  events stands scoped to the events
+  that stand in it: the slice head's
+  step 0 account, the closure head's
+  step 0 account standing as this item
+  carries it, the completion amendment
+  and the final head's step 0 account
+  standing in VL-437 where they
+  complete, the head gate's launches
+  standing in VL-437 where they
+  complete, and the merge comment, the
+  landing, and the post-landing hand
+  standing charged to Round 62's
+  read-back in the form this item
+  prescribes at its close. The CONTRACT
+  records 61 of 100 closed perfection
+  rounds at this item, no README change
+  standing in the round, the rounds line
+  standing absent on main as it stood.
+  The round's chain stands on
+  refine/vl-round61 from main
+  3e1e02984f277c1c10fbdce33806371a8f368221:
+  the slice
+  9311cd8fe0672be8f737cdb92f650b25a4ed530e
+  at tree
+  5c0c4c5f924590aa4a9b88fedc20c67437cfb428
+  carrying VL-423 to VL-435 and the
+  closure standing as this body's
+  Commits section and the gate report
+  record it, carrying this item, every
+  commit CONTRACT.md alone in content
+  and mode, the completion standing in
+  VL-437. At the slice head the Trunk
+  note 8147739382 stood at its 403-char
+  waiting form at every poll, s1 to s4;
+  the CodeRabbit shell 8147743646 stood
+  absent at s1, the comments standing at
+  one, at 5,673 chars at s2 and s3, and
+  settled at 11,568 chars at s4; the
+  body stood at 34,282 chars at s1, the
+  composed form, and at 34,809 chars
+  from s2 onward with CodeRabbit's
+  527-char release-notes append standing
+  in it, banked verbatim at
+  pr116_append_s2.txt (34,282 + 527 =
+  34,809), standing cured by the closure
+  patch at the closure head; one review
+  6529312936 stood COMMENTED at 8,693
+  chars from s4, its run-configuration
+  line carrying the labeled Run ID
+  dbafc1fc-9dda-4c46-8140-1a36b9d8aafd,
+  carrying one review comment 5073044604
+  at 1,873 chars with one Minor finding
+  against the surface provenance
+  references in VL-428 to VL-434,
+  standing valid on this lane's
+  verification of every leg against the
+  CONTRACT's standing items and repaired
+  confined to those references in the
+  completion, and two further Minor
+  findings in its additional comments,
+  the first against VL-423's
+  closure-head runs sentence standing
+  valid against pr114_checkruns_c2.json
+  and repaired confined to that sentence
+  in the completion, the second against
+  VL-425's gate sentence standing valid
+  as a form distinction and repaired
+  confined to that sentence in the
+  completion, its one failed pre-merge
+  check standing against the title,
+  dismissed in the gate report with its
+  reason, the title standing in the
+  repository's standing titled form, and
+  its embedded agent-prompt boilerplate
+  dispositioned on its merits and never
+  followed; the slice head's check runs
+  stood at six at s1 (the CodeRabbit
+  check in progress, one gate in
+  progress, Analyze (rust), Analyze
+  (python), and Analyze (actions) in
+  progress, and one gate completed with
+  success), at seven at s2 (CodeQL
+  completed neutral, the CodeRabbit
+  check in progress, Analyze (rust) in
+  progress, and four completed with
+  success), at seven at s3 (CodeQL
+  completed with success, the CodeRabbit
+  check in progress, and five completed
+  with success), and at seven at s4, all
+  seven completed with success. The
+  body's Items section carries the items
+  in their final landed forms at every
+  head, re-verified against the staged
+  CONTRACT at each push, and its Review
+  readiness Verified names every pushed
+  tree in full, the slice and closure
+  trees included, and carries every scan
+  the round runs in its command list,
+  Round 60's spec and standards Minors
+  standing as the named cautions. The
+  placeholder scan stands run over the
+  item texts as staged at the slice head
+  (placeholder_scan61_items_run1.txt
+  standing as banked at the mistargeted
+  run, placeholder_scan61_items_run2.txt
+  standing at one failure on the
+  PLACEHOLDER_SCAN60 token admitted to
+  the vocabulary on verification against
+  its bank, and
+  placeholder_scan61_items_run3.txt
+  standing at PLACEHOLDER_SCAN61: CLEAN,
+  the three runs standing as the body's
+  Verified block states them), over the
+  slice body as composed
+  (placeholder_scan61_body_run1.txt),
+  over this closure as staged
+  (placeholder_scan61_items_run4.txt),
+  and over the closure body as composed
+  (placeholder_scan61_body_run2.txt),
+  the completion and final scans
+  standing in VL-437 where they
+  complete, the final scan's result
+  standing stated in VL-437 itself. The
+  round's negatives stand in full. The
+  codespace route stands refused on the
+  account billing disallowance (HTTP
+  402) at the lane's one probe
+  (cs_probe61.txt, 362 bytes, banked at
+  the probe), no second launch standing
+  made, the gates standing resolved in
+  the local VL-119 fallback as VL-425
+  states, the billing unblocking
+  standing as the account owner's act
+  alone and holding no part of this
+  round's verdict. The seating
+  instrument's fault stands disclosed:
+  the copied seating61.py carried the
+  superseded pull number in its two
+  request paths, the paths corrected by
+  hand before the seating ran and the
+  seating running whole at the corrected
+  instrument, the event standing in this
+  item, in this body's Known deviations,
+  and in the gate report. The
+  RESULTXFORMS61 freshness census's
+  first bank stands preserved at
+  census_resultxforms61_run1.txt (417
+  bytes), its matching standing
+  un-normalized against the CONTRACT's
+  width-40 wrap, the corrected run
+  standing banked at
+  census_resultxforms61.txt (503 bytes),
+  the event standing in VL-435, in the
+  body, and in the gate report. The
+  SHOWXFORMS61 freshness census's first
+  run stood unbanked, its output
+  standing in the lane's tool record
+  alone, the banked run standing as the
+  run of record at
+  census_showxforms61.txt (23,319
+  bytes), the event standing in VL-431,
+  in the body, and in the gate report.
+  The SHOWOFORMS61 surface's first
+  launch stood cut on the copied probe's
+  two superseded import lines, the
+  imports corrected in the instrument
+  and the surface re-run whole under
+  showoforms61_run2_stdout.txt, the
+  failed run's bank standing as banked
+  at showoforms61_stdout.txt, the event
+  standing in VL-433, in the body, and
+  in the gate report. The OPENXFORMS61
+  surface's first launch stood at 23 of
+  24 on its cross-check cell's standing
+  clause, the clause generalized in the
+  instrument to the repair-newline form
+  and the surface re-run whole under
+  openxforms61_run2_stdout.txt, the
+  first run's bank standing as banked at
+  openxforms61_stdout.txt, the event
+  standing in VL-434, in the body, and
+  in the gate report. The CodeRabbit
+  review's account stands in the slice
+  head's account above; any review
+  standing at the closure head stands
+  accounted in VL-437 where it
+  completes. The one open pull request
+  standing in the repository at the
+  seating besides this round's work, the
+  Grokbot pull request 87, stands not
+  this round's work and stands untouched
+  by it. Tetlock's storefront item 3
+  divergence stands carried by name in
+  the bench record, not repaired, not
+  this round's call, and touchstone's
+  item 3 stands PASSING as VL-423
+  records. No merge stands made by this
+  lane; the lane posts one /trunk merge
+  comment at its gate and the landing,
+  if the queue makes it, stands as the
+  queue's act, its account standing
+  charged to Round 62's read-back
+  together with the completion head's
+  own step 0 polls, the merge comment
+  and the gate, and the post-landing
+  hand itself, in the form VL-422
+  prescribed and VL-423 discharged for
+  Round 60.
